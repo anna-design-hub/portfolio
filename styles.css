@@ -1359,6 +1359,17 @@ html[lang="ko"] .project-grid .project-card h3 { letter-spacing: -.02em; }
   .project-grid { grid-template-columns: 1fr; }
 }
 
+/* ---- v19: section hero = full 16:9 cover ---- */
+.category-panel .project-feature {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+@media (max-width: 540px) {
+  .category-panel .project-feature { display: none; }
+}
+
 @keyframes reveal {
   to { opacity: 1; transform: translateY(0) scale(1); }
 }

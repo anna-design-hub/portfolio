@@ -14,8 +14,8 @@ def main(feed_ko, nav_ko, fill):
  ('content="Visual systems, key visuals, motion and web for B2B and tech brands. Open to project work."',
   'content="B2B·테크 브랜드를 위한 비주얼 시스템, 키비주얼, 모션, 웹. 프로젝트 협업 가능."'),
  ('<title>Anna Kuzina — Art Director</title>', '<title>Anna Kuzina — 아트 디렉터</title>'),
- ('<link rel="stylesheet" href="./styles.css?v=18" />',
-  '<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />\n    <link rel="stylesheet" href="../styles.css?v=18" />'),
+ ('<link rel="stylesheet" href="./styles.css?v=19" />',
+  '<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />\n    <link rel="stylesheet" href="../styles.css?v=19" />'),
  ('<a href="#about">ABOUT</a>', '<a href="#about">소개</a>'),
  ('<a href="./assets/Anna_Kuzina_Resume_EN.pdf" target="_blank" rel="noreferrer">CV</a>',
   '<a href="../assets/Anna_Kuzina_Resume_KO.pdf" target="_blank" rel="noreferrer">이력서</a>'),
@@ -51,7 +51,7 @@ def main(feed_ko, nav_ko, fill):
  ('<a href="#top">BACK TO TOP ↑</a>', '<a href="#top">맨 위로 ↑</a>'),
  ('aria-label="Close project details">CLOSE ×</button>', 'aria-label="닫기">닫기 ×</button>'),
  ('VIEW PROJECT ↗</a>', '프로젝트 보기 ↗</a>'),
- ('<script src="./script.js?v=18"></script>', '<script src="../script.js?v=18"></script>'),
+ ('<script src="./script.js?v=19"></script>', '<script src="../script.js?v=19"></script>'),
 ]
   T += [
    ('<a href="#category-korea" data-category="korea">KOREA / SELF-INITIATED</a>', '<a href="#category-korea" data-category="korea">KOREA / 자체 프로젝트</a>'),

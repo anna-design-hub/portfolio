@@ -7,7 +7,7 @@ SBER = 'https://sber.pro/special/'
 CATEGORIES = [
     {
         'id': 'category-digital', 'index': '01', 'title': 'DIGITAL / WEB',
-        'feature': ('web-overview.webp', 'SberPro web experience overview'),
+        'feature': ('cover-architecture.webp', 'Designing the Business of the Future cover'),
         'cards': [
             ('case', 'architecture', 'portrait', 'web-business-architecture.png',
              'DESIGNING THE BUSINESS OF THE FUTURE', '미래 비즈니스 설계',
@@ -46,7 +46,7 @@ CATEGORIES = [
     },
     {
         'id': 'category-brand', 'index': '02', 'title': 'BRAND SYSTEMS',
-        'feature': ('guide-video-feature.png', 'Video content production guide overview'),
+        'feature': ('cover-telegram-guide.webp', 'Telegram channel visual system cover'),
         'cards': [
             ('case', 'video-system', 'portrait', 'video-system.webp',
              'VIDEO CONTENT PRODUCTION SYSTEM', '영상 콘텐츠 제작 시스템',
@@ -67,7 +67,7 @@ CATEGORIES = [
     },
     {
         'id': 'category-art', 'index': '03', 'title': 'ART DIRECTION &amp; MOTION',
-        'feature': ('motion-feature.webp', 'SberBusiness forum identity across formats'),
+        'feature': ('cover-forum.webp', 'SberBusiness Forums 2023 cover'),
         'cards': [
             ('case', 'forum', 'landscape', 'motion-forum.webp',
              'SBERBUSINESS FORUMS 2023', 'SberBusiness 포럼 2023',
