@@ -127,6 +127,9 @@ KOREA_NOTE = ('Concept work, not client commissions — made to show how I would
               '클라이언트 의뢰가 아닌 콘셉트 작업입니다. 한국 브랜드라면 어떻게 접근할지 보여주기 위해 만들었습니다.')
 
 
+COVERS = {'mortgage': 'cover-mortgage.webp', 'credit-card': 'cover-credit-card.webp', 'spasibo': 'cover-spasibo.webp', 'law-115': 'cover-law-115.webp', 'ai-photo-guide': 'cover-ai-photo-guide.webp', 'succession': 'cover-succession.webp', 'architecture': 'cover-architecture.webp', 'cdto': 'cover-cdto.webp', 'photo-guide': 'cover-photo-guide.webp', 'presentation': 'cover-presentation.webp', 'forum': 'cover-forum.webp', 'treasury': 'cover-treasury.webp', 'telegram-guide': 'cover-telegram-guide.webp', 'video-system': 'cover-video-system.webp'}
+
+
 def build_feed(lang):
     ko = lang == 'ko'
     a = '../assets/' if ko else './assets/'
@@ -142,6 +145,8 @@ def build_feed(lang):
         out.append(f'          <div class="project-grid" aria-label="{cat["title"]}">')
         for i, (kind, ref, shape, img, t_en, t_ko, g_en, g_ko) in enumerate(cat['cards']):
             title, tags = (t_ko, g_ko) if ko else (t_en, g_en)
+            if kind == 'case' and ref in COVERS:
+                img = COVERS[ref]
             meta = f'<div class="project-card__meta"><h3>{title}</h3><p class="project-card__tags">{tags}</p></div>'
             pic = f'<img src="{a}{img}" alt="{title}" loading="lazy" />'
             if kind == 'case':
