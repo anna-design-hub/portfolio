@@ -546,6 +546,20 @@ const caseStudiesEn = {
       ["02 / APPROACH", "Keep the system, renew the look.", "I art-directed the shoot style, the graphic system and the promo materials, from set to web page."],
       ["03 / RESULT", "A season with its own identity.", "Two seasons share one system and each has its own character."]
     ]
+  },
+  tsifra: {
+    eyebrow: "SBERPRO / VIDEO SERIES · 2 SEASONS",
+    intro: "A two-season video series for SberPro on how technology and AI change big business, art-directed end to end, from the studio set to the website.",
+    role: "Art direction · Studio design · On-set direction · Opening storyboard · Video graphics · Web & banners",
+    output: "2 seasons · Studio set · Opening · Graphics for every episode · Landing pages · Announcement banners",
+    gallery: ['tsifra-s2-cover.webp', 'tsifra-titles.webp', 'tsifra-graphics.webp', 'tsifra-storyboard.webp', 'tsifra-announces.webp', 'tsifra-s2-landing.webp', 'page-tsifra-s1.webp'],
+    details: ['tsifra-studio-lamps.webp', 'tsifra-studio-palette.webp'],
+    links: [{ label: 'SEASON 1 ↗', href: 'https://sber.pro/special/tsifra-v-dele-episode-1/' }, { label: 'SEASON 2 ↗', href: 'https://sber.pro/special/tsifra-v-dele-2-sezon/' }],
+    story: [
+      ["01 / SET", "Design the studio first.", "I developed the studio concept (light lines, colour palette, table and props) so every frame of the series looks the same, whoever is on camera."],
+      ["02 / SHOOT & GRAPHICS", "Direct the shoot, build the graphics.", "I controlled framing and light on set, storyboarded the opening and designed all on-screen graphics for both seasons: speaker titles, numbers, data charts and transitions."],
+      ["03 / WEB", "Carry it to the web.", "Landing pages for both seasons, episode announcements and banners continue the same visual system, so shoot, motion and web read as one media product."]
+    ]
   }
 };
 
@@ -903,6 +917,20 @@ const caseStudiesKo = {
       ["02 / 접근", "시스템은 유지, 룩은 새롭게.", "촬영 스타일, 그래픽 시스템, 프로모션 자료를 촬영장부터 웹페이지까지 아트 디렉팅했습니다."],
       ["03 / 결과", "자기만의 정체성을 가진 시즌.", "두 시즌이 하나의 시스템을 공유하면서 각자의 개성을 가집니다."]
     ]
+  },
+  tsifra: {
+    eyebrow: "SBERPRO / VIDEO SERIES · 2 SEASONS",
+    intro: "기술과 AI가 대기업을 어떻게 바꾸는지 다룬 SberPro의 2개 시즌 영상 시리즈입니다. 스튜디오 세트부터 웹사이트까지 전 과정을 아트 디렉팅했습니다.",
+    role: "아트 디렉션 · 스튜디오 디자인 · 현장 디렉션 · 오프닝 스토리보드 · 영상 그래픽 · 웹·배너",
+    output: "시즌 2개 · 스튜디오 세트 · 오프닝 · 전 에피소드 그래픽 · 랜딩페이지 · 공지 배너",
+    gallery: ['tsifra-s2-cover.webp', 'tsifra-titles.webp', 'tsifra-graphics.webp', 'tsifra-storyboard.webp', 'tsifra-announces.webp', 'tsifra-s2-landing.webp', 'page-tsifra-s1.webp'],
+    details: ['tsifra-studio-lamps.webp', 'tsifra-studio-palette.webp'],
+    links: [{ label: '시즌 1 ↗', href: 'https://sber.pro/special/tsifra-v-dele-episode-1/' }, { label: '시즌 2 ↗', href: 'https://sber.pro/special/tsifra-v-dele-2-sezon/' }],
+    story: [
+      ["01 / 세트", "스튜디오부터 디자인.", "조명 라인, 컬러 팔레트, 테이블과 소품까지 스튜디오 콘셉트를 만들어 누가 출연하든 시리즈의 모든 장면이 같은 룩을 갖도록 했습니다."],
+      ["02 / 촬영·그래픽", "촬영을 디렉팅하고 그래픽을 설계.", "현장에서 구도와 조명을 관리하고, 오프닝 스토리보드와 두 시즌의 모든 화면 그래픽(출연자 자막, 숫자, 데이터 차트, 전환)을 디자인했습니다."],
+      ["03 / 웹", "웹까지 하나로.", "두 시즌의 랜딩페이지, 에피소드 공지, 배너가 같은 비주얼 시스템을 이어가 촬영, 모션, 웹이 하나의 미디어 제품으로 읽힙니다."]
+    ]
   }
 };
 
@@ -974,7 +1002,23 @@ function openProjectCase(card) {
     casePanelDetails.hidden = crops.length === 0;
   }
 
-  if (data.link) {
+  document.querySelectorAll('.case-panel__link--extra').forEach((node) => node.remove());
+  const viewLabel = casePanelLink.dataset.label || (casePanelLink.dataset.label = casePanelLink.textContent);
+  casePanelLink.textContent = viewLabel;
+  if (data.links && data.links.length) {
+    casePanelLink.href = data.links[0].href;
+    casePanelLink.textContent = data.links[0].label;
+    casePanelLink.hidden = false;
+    let anchor = casePanelLink;
+    data.links.slice(1).forEach((item) => {
+      const extra = casePanelLink.cloneNode(false);
+      extra.classList.add('case-panel__link--extra');
+      extra.href = item.href;
+      extra.textContent = item.label;
+      anchor.after(extra);
+      anchor = extra;
+    });
+  } else if (data.link) {
     casePanelLink.href = data.link;
     casePanelLink.hidden = false;
   } else {

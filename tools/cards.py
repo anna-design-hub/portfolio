@@ -75,12 +75,9 @@ CATEGORIES = [
             ('case', 'law-115', 'portrait', 'motion-115.webp',
              '115-FZ EDUCATIONAL VIDEO SERIES', '115-FZ 교육 영상 시리즈',
              '9 EPISODES · ON-SET DIRECTION', '9편 · 현장 디렉션'),
-            ('live', SBER + 'tsifra-v-dele-episode-1/', 'landscape', 'cover-live-tsifra-s1.webp',
-             'TSIFRA V DELE · SEASON 1', 'Цифра в деле · 시즌 1',
-             'VIDEO PODCAST · ART DIRECTION', '영상 팟캐스트 · 아트 디렉션'),
-            ('live', SBER + 'tsifra-v-dele-2-sezon/', 'landscape', 'cover-live-tsifra-s2.webp',
-             'TSIFRA V DELE · SEASON 2', 'Цифра в деле · 시즌 2',
-             'VIDEO SERIES · ART DIRECTION', '영상 시리즈 · 아트 디렉션'),
+            ('case', 'tsifra', 'landscape', 'cover-live-tsifra-s2.webp',
+             'TSIFRA V DELE · SEASONS 1–2', 'Цифра в деле · 시즌 1–2',
+             'STUDIO · SHOOT · GRAPHICS · WEB', '스튜디오 · 촬영 · 그래픽 · 웹'),
             ('case', 'credit-card', 'portrait', 'motion-credit-card.png',
              'SBERBUSINESS CREDIT CARD', 'SberBusiness 신용카드',
              '3D VIDEO · CREATIVE LEAD', '3D 영상 · 크리에이티브 리드'),
@@ -193,8 +190,7 @@ def nav_links(lang):
 # ---- Ordering by importance (strongest first). Keys: case id, or a unique part of a live URL.
 SECTION_ORDER = ['category-art', 'category-digital', 'category-brand', 'category-korea']
 CARD_ORDER = {
-    'category-art': ['law-115', 'forum', 'spasibo', 'treasury', 'tsifra-v-dele-2-sezon', 'tsifra-v-dele-episode-1',
-                     'credit-card', 'mortgage'],
+    'category-art': ['tsifra', 'law-115', 'forum', 'spasibo', 'treasury', 'credit-card', 'mortgage'],
     'category-digital': ['cdto', 'architecture', 'biblioteka-promptov', 'succession', 'stsenarii-rosta',
                          'novie-ii-professii', 'vzaimodeistvie-cheloveka', 'sberprotech-2026', 'bezopasnie-sdelki',
                          'konstruktor-doveriya', 'ustoichivogo-razvitiya'],

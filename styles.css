@@ -1447,6 +1447,8 @@ html[lang="ko"] .project-grid .project-card h3 { letter-spacing: -.02em; }
   vertical-align: 1px;
 }
 
+.case-panel__link--extra { margin-left: 28px; }
+
 @keyframes reveal {
   to { opacity: 1; transform: translateY(0) scale(1); }
 }
