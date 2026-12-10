@@ -7,7 +7,9 @@ const works = [...document.querySelectorAll('.work')];
 const categoryLinks = [...document.querySelectorAll('[data-category]')];
 const categoryPanels = [...document.querySelectorAll('.category-panel')];
 const categoryWorks = [...document.querySelectorAll('.project-feature, .project-card')];
-const projectCards = [...document.querySelectorAll('.project-card')];
+const projectCards = [...document.querySelectorAll('.project-card[data-case]')];
+const casePanelGallery = document.querySelector('.case-panel__gallery');
+const assetBase = document.documentElement.lang === 'ko' ? '../assets/' : './assets/';
 const projectIndexLinks = [...document.querySelectorAll('.project-index__nav a')];
 const contactLinks = [...document.querySelectorAll('.topbar__contacts a')];
 const projectIndexCount = document.querySelector('.project-index__count');
@@ -226,6 +228,7 @@ const caseStudiesEn = {
     intro: 'An editorial digital experience about business succession.',
     role: 'Content flow · Web design · Editorial layout',
     output: 'Responsive editorial pages · Supplied photography integration',
+    link: 'https://sber.pro/generation/',
     story: [
       ['01 / BRIEF', 'Give a human story a clear digital rhythm.', 'The project needed to present business succession through long-form editorial content and photography.'],
       ['02 / APPROACH', 'Let real people and real numbers lead.', 'I structured the long read, designed the web layouts around photographs of the real people in the stories, and connected their stories with data.'],
@@ -358,6 +361,43 @@ const caseStudiesEn = {
       ['02 / APPROACH', 'Direct the process end to end.', 'I selected the film crew, developed the concept and storyboards, art-directed the shoot, designed the video graphics and reviewed post-production.'],
       ['03 / RESULT', 'One coherent nine-episode series.', 'The finished series made a difficult subject easier to navigate through one consistent visual language.']
     ]
+  },
+  'korea-ai-photo': {
+    eyebrow: 'SELF-INITIATED / KOREA',
+    intro: 'An AI photography series for the Korean market — B2B, editorial, lifestyle and travel — where the visual direction comes first and the prompt comes last.',
+    role: 'Concept · Visual direction · Prompt direction · Curation',
+    output: 'Image series · Character, light and camera rules · Repeatable direction system',
+    gallery: ['korea-ai-office.webp', 'korea-ai-team.webp', 'korea-ai-editorial.webp', 'korea-ai-travel.webp', 'korea-ai-portrait-01.webp', 'korea-ai-portrait-02.webp', 'korea-ai-portrait-03.webp', 'korea-ai-portrait-04.webp'],
+    story: [
+      ['01 / IDEA', 'Define why the image works before making it.', 'I start with who is in the frame, what situation they are in and what the viewer should feel, then set each character’s age, profession, style, clothing and behaviour.'],
+      ['02 / DIRECTION', 'Direct it like a shoot.', 'I set the light, camera height and distance, framing and depth, and check materials, shadows, proportions and realism. The prompt only translates a finished direction into the model’s language.'],
+      ['03 / RESULT', 'A system, not single pictures.', 'Repeatable rules keep the series consistent across different people and situations.']
+    ]
+  },
+  'concept-product': {
+    eyebrow: 'SELF-INITIATED / CONCEPT',
+    intro: 'Concept campaign images for beauty, drinks, tech and home products, made to test how far AI visuals can go while keeping the product true to shape.',
+    role: 'Concept · Art direction · AI visuals · Curation',
+    output: '12 campaign frames · Product preservation · Light and material studies',
+    gallery: ['concept-product-05.webp', 'concept-product-01.webp', 'concept-product-11.webp', 'concept-product-12.webp', 'concept-product-04.webp', 'concept-product-09.webp', 'concept-product-03.webp', 'concept-product-10.webp'],
+    story: [
+      ['01 / IDEA', 'One product, one clear idea.', 'Each frame starts from a single campaign thought rather than from a pretty picture.'],
+      ['02 / DIRECTION', 'Keep the product true.', 'I control the product’s shape and label, the light, materials and composition so the item stays believable inside the scene.'],
+      ['03 / RESULT', 'A pilot for real briefs.', 'The series shows the kind of product imagery I can direct for Korean beauty, food and tech brands.']
+    ]
+  },
+  'anu-day1': {
+    eyebrow: 'OWN PRODUCT / ANU',
+    intro: 'A mobile-first guide that gets travellers through their first 24 hours in Korea, launched in English under my own brand, ANU.',
+    role: 'Research · Content strategy · UX writing · Visual identity · Launch',
+    output: 'Interactive Figma guide · Clickable PDF · Notion version',
+    link: 'https://anukorea.gumroad.com/l/day1',
+    gallery: ['anu-day1.webp', 'anu-day1-design.webp'],
+    story: [
+      ['01 / PROBLEM', 'Day one without overload.', 'People landing in Korea need to sort out the airport exit, transport, payment and a first meal fast, without reading a whole travel blog.'],
+      ['02 / SYSTEM', 'Routes, not articles.', 'I designed step-by-step routes, options for different levels of social energy and an emergency section, all in a mobile-first structure.'],
+      ['03 / RESULT', 'A product on sale.', 'Research, content, UX writing, identity and three formats were made end to end. The guide is sold on Gumroad.']
+    ]
   }
 };
 
@@ -390,6 +430,7 @@ const caseStudiesKo = {
     intro: '기업 승계를 다룬 에디토리얼 디지털 프로젝트입니다.',
     role: '콘텐츠 흐름 · 웹 디자인 · 에디토리얼 레이아웃',
     output: '반응형 에디토리얼 페이지 · 제공된 사진 활용',
+    link: 'https://sber.pro/generation/',
     story: [
       ['01 / 과제', '사람의 이야기에 명확한 리듬을.', '기업 승계라는 복잡한 주제를 긴 에디토리얼 콘텐츠와 사진으로 전달해야 했습니다.'],
       ['02 / 접근', '실제 인물과 숫자가 이끄는 구성.', '긴 원고를 명확한 흐름으로 재구성하고, 실제 주인공들의 사진을 중심으로 레이아웃을 설계해 인물의 이야기와 데이터를 연결했습니다.'],
@@ -522,6 +563,43 @@ const caseStudiesKo = {
       ['02 / 접근', '전 과정을 직접 디렉팅.', '촬영팀을 선정하고 콘셉트와 스토리보드를 만든 뒤, 촬영 현장을 디렉팅하고 영상 그래픽을 디자인했으며 후반 제작을 검수했습니다.'],
       ['03 / 결과', '하나의 언어로 이어진 9편.', '9편 모두에 같은 비주얼 언어를 적용해 어려운 주제를 따라가기 쉽게 만들었습니다.']
     ]
+  },
+  'korea-ai-photo': {
+    eyebrow: 'SELF-INITIATED / KOREA',
+    intro: '한국 시장을 위한 B2B·에디토리얼·라이프스타일·여행 AI 포토그래피 시리즈입니다. 비주얼 방향을 먼저 정하고, 프롬프트는 마지막에 씁니다.',
+    role: '콘셉트 · 비주얼 디렉션 · 프롬프트 디렉션 · 큐레이션',
+    output: '이미지 시리즈 · 인물·조명·카메라 기준 · 반복 가능한 디렉션 체계',
+    gallery: ['korea-ai-office.webp', 'korea-ai-team.webp', 'korea-ai-editorial.webp', 'korea-ai-travel.webp', 'korea-ai-portrait-01.webp', 'korea-ai-portrait-02.webp', 'korea-ai-portrait-03.webp', 'korea-ai-portrait-04.webp'],
+    story: [
+      ['01 / 아이디어', '이미지보다 이유를 먼저.', '누가 등장하는지, 어떤 상황에 있는지, 보는 사람이 무엇을 느껴야 하는지부터 정합니다. 인물마다 연령, 직업, 스타일, 의상과 태도를 설정합니다.'],
+      ['02 / 디렉션', '촬영처럼 디렉팅.', '빛, 카메라 높이와 거리, 프레이밍과 심도를 설계하고 재질, 그림자, 비율과 사실감을 검수합니다. 프롬프트는 완성된 비주얼 디렉션을 모델이 이해하는 언어로 옮긴 결과일 뿐입니다.'],
+      ['03 / 결과', '한 장이 아닌 시스템.', '반복 가능한 기준 덕분에 다양한 인물과 상황에서도 시리즈의 일관성이 유지됩니다.']
+    ]
+  },
+  'concept-product': {
+    eyebrow: 'SELF-INITIATED / CONCEPT',
+    intro: '뷰티, 음료, 테크, 리빙 제품을 위한 콘셉트 캠페인 이미지입니다. 제품의 형태를 지키면서 AI 비주얼이 어디까지 갈 수 있는지 실험했습니다.',
+    role: '콘셉트 · 아트 디렉션 · AI 비주얼 · 큐레이션',
+    output: '캠페인 프레임 12장 · 제품 형태 유지 · 빛과 재질 연구',
+    gallery: ['concept-product-05.webp', 'concept-product-01.webp', 'concept-product-11.webp', 'concept-product-12.webp', 'concept-product-04.webp', 'concept-product-09.webp', 'concept-product-03.webp', 'concept-product-10.webp'],
+    story: [
+      ['01 / 아이디어', '제품 하나, 메시지 하나.', '보기 좋은 그림이 아니라 하나의 캠페인 메시지에서 출발했습니다.'],
+      ['02 / 디렉션', '제품은 그대로.', '제품의 형태와 라벨, 빛, 재질과 구도를 관리해 장면 안에서도 제품이 믿음직하게 보이도록 했습니다.'],
+      ['03 / 결과', '실제 브리프를 위한 파일럿.', '한국 뷰티·푸드·테크 브랜드를 위해 어떤 제품 이미지를 디렉팅할 수 있는지 보여주는 시리즈입니다.']
+    ]
+  },
+  'anu-day1': {
+    eyebrow: 'OWN PRODUCT / ANU',
+    intro: '여행자가 한국에서의 첫 24시간을 헤매지 않도록 만든 모바일 퍼스트 가이드입니다. 제 브랜드 ANU로 영어권 여행자를 위해 출시했습니다.',
+    role: '리서치 · 콘텐츠 전략 · UX 라이팅 · 비주얼 아이덴티티 · 출시',
+    output: '인터랙티브 Figma 가이드 · 클릭형 PDF · Notion 버전',
+    link: 'https://anukorea.gumroad.com/l/day1',
+    gallery: ['anu-day1.webp', 'anu-day1-design.webp'],
+    story: [
+      ['01 / 문제', '정보 과부하 없는 첫날.', '한국에 도착한 여행자는 공항 출구, 교통, 결제, 첫 끼니를 빠르게 해결해야 하지만 긴 여행 블로그를 읽을 여유가 없습니다.'],
+      ['02 / 시스템', '글이 아닌 경로로.', '단계별 경로, 소셜 에너지 수준에 따른 선택지, 비상 상황 정보를 모바일 퍼스트 구조로 설계했습니다.'],
+      ['03 / 결과', '판매 중인 제품.', '리서치부터 콘텐츠, UX 라이팅, 아이덴티티, 세 가지 포맷까지 직접 만들었고 Gumroad에서 판매하고 있습니다.']
+    ]
   }
 };
 
@@ -553,6 +631,18 @@ function openProjectCase(card) {
     section.querySelector('h3').textContent = part[1];
     section.querySelector('p').textContent = part[2];
   });
+
+  if (casePanelGallery) {
+    const shots = data.gallery || [];
+    casePanelGallery.replaceChildren(...shots.map((file) => {
+      const img = new Image();
+      img.src = assetBase + file;
+      img.alt = '';
+      img.loading = 'lazy';
+      return img;
+    }));
+    casePanelGallery.hidden = shots.length === 0;
+  }
 
   if (data.link) {
     casePanelLink.href = data.link;
@@ -622,7 +712,7 @@ function activateProjectIndex(panel) {
   projectIndexLinks.forEach((link) => {
     link.classList.toggle('is-active', link.getAttribute('href') === `#${id}`);
   });
-  if (projectIndexCount) projectIndexCount.textContent = `${panel.dataset.index || '01'} / 03`;
+  if (projectIndexCount) projectIndexCount.textContent = `${panel.dataset.index || '01'} / ${String(categoryPanels.length).padStart(2, '0')}`;
 }
 
 if ('IntersectionObserver' in window) {

@@ -1,0 +1,165 @@
+"""Single source for the project feed (cards) in both languages.
+build_feed(lang) returns the HTML between <!-- FEED:START --> and <!-- FEED:END -->.
+Card kinds: 'case' opens the case panel (data in script.js), 'live' links straight to the site."""
+
+SBER = 'https://sber.pro/special/'
+
+CATEGORIES = [
+    {
+        'id': 'category-digital', 'index': '01', 'title': 'DIGITAL / WEB',
+        'feature': ('web-overview.webp', 'SberPro web experience overview'),
+        'cards': [
+            ('case', 'architecture', 'portrait', 'web-business-architecture.png',
+             'DESIGNING THE BUSINESS OF THE FUTURE', '미래 비즈니스 설계',
+             'INFORMATION DESIGN · WEB · AI VISUALS', '정보 디자인 · 웹 · AI 비주얼'),
+            ('case', 'cdto', 'landscape', 'web-cdto.png',
+             'THE CDTO ROLE', 'CDTO 역할 연구',
+             'RESEARCH · DATA · WEB', '리서치 · 데이터 · 웹'),
+            ('case', 'succession', 'portrait', 'web-succession.png',
+             'GENERATIONS: FAMILY BUSINESS', '세대: 가업 승계 이야기',
+             'EDITORIAL · PHOTO · WEB', '에디토리얼 · 사진 · 웹'),
+            ('live', SBER + 'stsenarii-rosta/', 'landscape', 'live-growth.webp',
+             'GROWTH SCENARIOS', '성장 시나리오',
+             'DATA STORY · INTERACTIVE TEST', '데이터 스토리 · 인터랙티브 테스트'),
+            ('live', SBER + 'biblioteka-promptov-dlya-gigachat/', 'landscape', 'live-prompts.webp',
+             'GIGACHAT PROMPT LIBRARY', 'GigaChat 프롬프트 라이브러리',
+             'INTERACTIVE TOOL · WEB', '인터랙티브 도구 · 웹'),
+            ('live', 'https://sber.pro/events/sberprotech-2026-online/', 'landscape', 'live-tech2026.webp',
+             'SBERPRO TECH 2026', 'SberPro Tech 2026',
+             'EVENT · WEB', '이벤트 · 웹'),
+            ('live', SBER + 'kak-proektirovat-vzaimodeistvie-cheloveka-i-ii/', 'landscape', 'live-human-ai.webp',
+             'DESIGNING HUMAN–AI INTERACTION', '인간과 AI의 상호작용 설계',
+             'EDITORIAL · WEB', '에디토리얼 · 웹'),
+            ('live', SBER + 'novie-ii-professii-kak-rukovoditelyu-upravlyat-gibridnimi-komandami/', 'landscape', 'live-ai-roles.webp',
+             'NEW AI ROLES &amp; HYBRID TEAMS', '새로운 AI 직무와 하이브리드 팀',
+             'EDITORIAL · DATA VIZ · TEST', '에디토리얼 · 데이터 시각화 · 테스트'),
+            ('live', SBER + 'servis-bezopasnie-sdelki-sbera/', 'landscape', 'live-safe-deals.webp',
+             'SBER SAFE DEALS', 'Sber 안전 거래 서비스',
+             'PRODUCT STORY · FINTECH', '제품 스토리 · 핀테크'),
+            ('live', SBER + 'konstruktor-doveriya/', 'landscape', 'live-trust.webp',
+             'TRUST BUILDER', '신뢰 구축 도구',
+             'INTERACTIVE STORY · WEB', '인터랙티브 스토리 · 웹'),
+            ('live', SBER + 'ii-resheniya-dlya-ustoichivogo-razvitiya/', 'landscape', 'live-sustainability.webp',
+             'AI FOR SUSTAINABLE DEVELOPMENT', '지속가능한 발전을 위한 AI',
+             'B2B PRODUCT PAGE · MODULAR', 'B2B 제품 페이지 · 모듈형'),
+        ],
+    },
+    {
+        'id': 'category-brand', 'index': '02', 'title': 'BRAND SYSTEMS',
+        'feature': ('guide-video-feature.png', 'Video content production guide overview'),
+        'cards': [
+            ('case', 'video-system', 'portrait', 'video-system.webp',
+             'VIDEO CONTENT PRODUCTION SYSTEM', '영상 콘텐츠 제작 시스템',
+             'PRODUCTION SYSTEM · GUIDE', '제작 시스템 · 가이드'),
+            ('case', 'telegram-guide', 'landscape', 'guide-telegram.png',
+             'TELEGRAM CHANNEL VISUAL SYSTEM', '텔레그램 채널 비주얼 시스템',
+             '3D · VISUAL SYSTEM', '3D · 비주얼 시스템'),
+            ('case', 'ai-photo-guide', 'portrait', 'guide-ai-photo.png',
+             'AI PHOTO GENERATION GUIDE', 'AI 비주얼 제작 가이드',
+             'AI · PROMPT SYSTEM', 'AI · 프롬프트 체계'),
+            ('case', 'photo-guide', 'landscape', 'guide-photo-selection.png',
+             'PHOTO SELECTION GUIDE', '에디토리얼 사진 선택 가이드',
+             'PHOTO DIRECTION · GUIDE', '포토 디렉션 · 가이드'),
+            ('case', 'presentation', 'portrait', 'presentation-strategy.png',
+             'EXECUTIVE PRESENTATIONS', '경영진 프레젠테이션',
+             'EXECUTIVE DECKS · DATA STORY', '경영진 자료 · 데이터 스토리'),
+        ],
+    },
+    {
+        'id': 'category-art', 'index': '03', 'title': 'ART DIRECTION &amp; MOTION',
+        'feature': ('motion-feature.webp', 'SberBusiness forum identity across formats'),
+        'cards': [
+            ('case', 'forum', 'landscape', 'motion-forum.webp',
+             'SBERBUSINESS FORUMS 2023', 'SberBusiness 포럼 2023',
+             'EVENT IDENTITY · BROADCAST', '행사 아이덴티티 · 방송 그래픽'),
+            ('case', 'law-115', 'portrait', 'motion-115.webp',
+             '115-FZ EDUCATIONAL VIDEO SERIES', '115-FZ 교육 영상 시리즈',
+             '9 EPISODES · ON-SET DIRECTION', '9편 · 현장 디렉션'),
+            ('live', SBER + 'tsifra-v-dele-episode-1/', 'landscape', 'live-tsifra-s1.webp',
+             'TSIFRA V DELE · SEASON 1', 'Цифра в деле · 시즌 1',
+             'VIDEO PODCAST · ART DIRECTION', '영상 팟캐스트 · 아트 디렉션'),
+            ('live', SBER + 'tsifra-v-dele-2-sezon/', 'landscape', 'live-tsifra-s2.webp',
+             'TSIFRA V DELE · SEASON 2', 'Цифра в деле · 시즌 2',
+             'VIDEO SERIES · ART DIRECTION', '영상 시리즈 · 아트 디렉션'),
+            ('case', 'credit-card', 'portrait', 'motion-credit-card.png',
+             'SBERBUSINESS CREDIT CARD', 'SberBusiness 신용카드',
+             '3D VIDEO · CREATIVE LEAD', '3D 영상 · 크리에이티브 리드'),
+            ('case', 'treasury', 'landscape', 'motion-treasury.png',
+             'SBERTREASURY', 'SberTreasury',
+             'PROMO FILM · CREATIVE DIRECTION', '프로모션 영상 · 크리에이티브 디렉션'),
+            ('case', 'spasibo', 'portrait', 'motion-spasibo.png',
+             'SBER BUSINESS SPASIBO', 'Sber Business Spasibo',
+             'BRAND MOTION · CREATIVE DIRECTION', '브랜드 모션 · 크리에이티브 디렉션'),
+            ('case', 'mortgage', 'landscape', 'motion-mortgage.png',
+             'MORTGAGE LOANS FOR ORGANISATIONS', '법인 모기지 대출',
+             '3D VIDEO · CLIENT-SIDE CURATION', '3D 영상 · 클라이언트 측 큐레이션'),
+        ],
+    },
+    {
+        'id': 'category-korea', 'index': '04', 'title': 'KOREA / SELF-INITIATED',
+        'feature': None,
+        'cards': [
+            ('case', 'korea-ai-photo', 'portrait', 'korea-ai-business.webp',
+             'AI PHOTOGRAPHY FOR THE KOREAN MARKET', '한국 시장을 위한 AI 포토그래피',
+             'CONCEPT · VISUAL DIRECTION · AI', '콘셉트 · 비주얼 디렉션 · AI'),
+            ('case', 'concept-product', 'landscape', 'concept-product-08.webp',
+             'AI PRODUCT CAMPAIGNS', 'AI 제품 캠페인',
+             'CONCEPT · PRODUCT · AI', '콘셉트 · 제품 · AI'),
+            ('case', 'anu-day1', 'landscape', 'anu-day1-final.webp',
+             'ANU · DAY 1 SURVIVAL OS', 'ANU · DAY 1 SURVIVAL OS',
+             'OWN PRODUCT · UX WRITING · LAUNCH', '자체 제품 · UX 라이팅 · 출시'),
+        ],
+    },
+]
+
+DESC = {
+    'category-digital': ('13 published SberPro web projects, from content structure to final interface.',
+                         'SberPro에서 공개한 웹 프로젝트 — 콘텐츠 구조부터 최종 인터페이스까지.'),
+    'category-brand': ('Practical guides and an executive presentation system for repeat production.',
+                       '반복 제작을 위한 실무형 가이드와 경영진 프레젠테이션 시스템.'),
+    'category-art': ('Events, video series and promo films I art-directed.',
+                     '아트 디렉션을 맡은 행사, 영상 시리즈, 프로모션 영상.'),
+    'category-korea': ('Self-initiated work for the Korean market: concepts and my own product.',
+                       '한국 시장을 위한 자체 프로젝트 — 콘셉트 작업과 직접 만든 제품.'),
+}
+
+KOREA_NOTE = ('Concept work, not client commissions — made to show how I would approach Korean brands.',
+              '클라이언트 의뢰가 아닌 콘셉트 작업입니다. 한국 브랜드라면 어떻게 접근할지 보여주기 위해 만들었습니다.')
+
+
+def build_feed(lang):
+    ko = lang == 'ko'
+    a = '../assets/' if ko else './assets/'
+    out = []
+    for cat in CATEGORIES:
+        out.append(f'        <article class="category-panel" id="{cat["id"]}" data-index="{cat["index"]}" data-title="{cat["title"]}">')
+        out.append(f'          <header class="category-panel__header"><h2>{cat["title"]}</h2><span>{cat["index"]}</span></header>')
+        if cat['feature']:
+            img, alt = cat['feature']
+            out.append(f'          <figure class="project-feature" tabindex="0"><img src="{a}{img}" alt="{alt}" /></figure>')
+        if cat['id'] == 'category-korea':
+            out.append(f'          <p class="category-panel__note">{KOREA_NOTE[1 if ko else 0]}</p>')
+        out.append(f'          <div class="project-grid" aria-label="{cat["title"]}">')
+        for i, (kind, ref, shape, img, t_en, t_ko, g_en, g_ko) in enumerate(cat['cards']):
+            title, tags = (t_ko, g_ko) if ko else (t_en, g_en)
+            meta = f'<div class="project-card__meta"><h3>{title}</h3><p class="project-card__tags">{tags}</p></div>'
+            pic = f'<img src="{a}{img}" alt="{title}" loading="lazy" />'
+            if kind == 'case':
+                out.append(f'            <article class="project-card project-card--{shape}" data-case="{ref}" tabindex="0" style="--card-index: {i}">{meta}{pic}</article>')
+            else:
+                live = '<span class="project-card__live">LIVE ↗</span>'
+                out.append(f'            <a class="project-card project-card--{shape} project-card--live" href="{ref}" target="_blank" rel="noreferrer" style="--card-index: {i}">{meta.replace("</h3>", "</h3>" + live, 1)}{pic}</a>')
+        out.append('          </div>')
+        out.append('        </article>')
+        out.append('')
+    return '\n'.join(out).rstrip() + '\n'
+
+
+def nav_links(lang):
+    ko = lang == 'ko'
+    rows = []
+    for n, cat in enumerate(CATEGORIES):
+        desc = DESC[cat['id']][1 if ko else 0]
+        active = ' class="is-active"' if n == 0 else ''
+        rows.append(f'          <a{active} href="#{cat["id"]}" data-description="{desc}"><span>{cat["title"]}</span><b>{cat["index"]}</b></a>')
+    return '\n'.join(rows) + '\n'
