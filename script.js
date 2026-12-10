@@ -197,10 +197,10 @@ categoryWorks.forEach((work, index) => {
   });
 });
 
-const caseStudies = {
+const caseStudiesEn = {
   architecture: {
     eyebrow: 'SBERPRO / DIGITAL WEB',
-    intro: 'A responsive digital experience on how modelling and AI are changing strategic planning.',
+    intro: 'A responsive web experience on how modelling and AI are changing strategic planning, built as one clear reading path.',
     role: 'Information design · Web design · AI visuals',
     output: 'Responsive landing page · Desktop and mobile layouts · AI visuals for the hero and key sections',
     story: [
@@ -217,7 +217,7 @@ const caseStudies = {
     link: 'https://sber.pro/special/portret-cdto/',
     story: [
       ['01 / BRIEF', 'Turn research into a readable experience.', 'The joint SberPro and TAdviser study needed a digital structure that could hold expert material without feeling heavy.'],
-      ['02 / APPROACH', 'Shape the hierarchy before styling.', 'I designed the content structure and interface and created the AI visual for the first screen.'],
+      ['02 / APPROACH', 'Shape the hierarchy before styling.', 'I restructured the study into a data-led long-page flow, set the information hierarchy, designed the interface and created the AI visual for the first screen.'],
       ['03 / OUTPUT', 'A launched research website.', 'The result is a responsive research experience with one clear editorial rhythm from the hero to the detailed content.']
     ]
   },
@@ -228,63 +228,63 @@ const caseStudies = {
     output: 'Responsive editorial pages · Supplied photography integration',
     story: [
       ['01 / BRIEF', 'Give a human story a clear digital rhythm.', 'The project needed to present business succession through long-form editorial content and photography.'],
-      ['02 / APPROACH', 'Let real people and real numbers lead.', 'I structured the long read, designed the web layouts around photographs of the real founders and heirs, and connected their stories with data.'],
+      ['02 / APPROACH', 'Let real people and real numbers lead.', 'I structured the long read, designed the web layouts around photographs of the real people in the stories, and connected their stories with data.'],
       ['03 / OUTPUT', 'A focused editorial web experience.', 'The final layouts connect narrative text and supplied imagery in a consistent responsive structure.']
     ]
   },
   'video-system': {
-    eyebrow: 'SBERPRO / BRAND SYSTEM',
+    eyebrow: 'SBER / PRODUCTION SYSTEM',
     intro: 'A content system that turns many video formats into one set of production principles, templates and references.',
     role: 'Art direction · Visual system design · Interactive guide · Team and partner leadership',
     output: '2023 · Approx. 6 months · Production system · Reusable assets · Filming, graphics and sound standards',
     story: [
       ['01 / CHALLENGE', 'Many makers, inconsistent interpretation.', 'Managers, designers, internal production and external partners interpreted intros, filming, subtitles, graphics and sound differently, so quality varied by project.'],
       ['02 / APPROACH', 'Build one browsable production system.', 'I consolidated the visual language, format-specific color, lighting, music and graphic standards, plus reusable assets from logos to a packshot.'],
-      ['03 / RESULT', 'One shared standard for production.', 'One editor, two graphic designers, one motion designer, two managers and external production teams could work from the same standards.']
+      ['03 / RESULT', 'One shared standard for production.', 'One editor, two graphic designers, one motion designer, two managers and external production teams could work from the same standards. I owned the ideas, storyboards, style and final result.']
     ]
   },
   'telegram-guide': {
-    eyebrow: 'SBERPRO / BRAND SYSTEM',
+    eyebrow: 'SBER / VISUAL SYSTEM',
     intro: 'A reusable visual system for consistent Telegram content production.',
     role: 'Visual system design · Art direction · Documentation',
     output: 'Banner layouts · 3D object rules · Color, material and lighting principles',
     story: [
       ['01 / NEED', 'Make fast content feel like one brand.', 'Recurring channel content needed a system that could stay recognizable across changing topics and makers.'],
-      ['02 / SYSTEM', 'Define the repeatable visual decisions.', 'I documented banner composition, 3D object use, color, material and lighting principles.'],
-      ['03 / OUTPUT', 'A practical production guide.', 'The guide gives the team a reusable framework for producing new channel visuals consistently.']
+      ['02 / SYSTEM', 'Define the repeatable visual decisions.', 'I documented 3D object form, materials, lighting, color, banner composition and rules for adapting them to new topics.'],
+      ['03 / OUTPUT', 'A practical production guide.', 'New topics can be produced quickly without losing recognisability.']
     ]
   },
   'ai-photo-guide': {
-    eyebrow: 'SBERPRO / BRAND SYSTEM',
-    intro: 'A practical guide for generating consistent business photography with AI.',
+    eyebrow: 'SBER / VISUAL GUIDE',
+    intro: 'A guide that lets internal teams and external partners generate business imagery with AI to one shared standard.',
     role: 'AI visual direction · Prompt system design · Image curation',
     output: 'Prompt structure · People, space, action and angle variations · Selection criteria',
     story: [
       ['01 / NEED', 'Move from random prompts to repeatable results.', 'The team needed a shared way to generate business imagery across different people, spaces, actions and camera angles.'],
       ['02 / SYSTEM', 'Document both generation and selection.', 'I structured prompt components, useful variations and review criteria for keeping the visual tone consistent.'],
-      ['03 / OUTPUT', 'A reusable AI photography guide.', 'The final document connects prompt construction with clear curation standards for recurring production.']
+      ['03 / OUTPUT', 'A reusable AI photography guide.', 'Different makers, inside the team and outside it, could produce images to the same standard.']
     ]
   },
   'photo-guide': {
-    eyebrow: 'SBERPRO / BRAND SYSTEM',
+    eyebrow: 'SBER / VISUAL GUIDE',
     intro: 'A framework for judging stock and AI imagery by light, color, people, spaces and real usage criteria.',
     role: 'Photo direction · Image curation · Documentation',
-    output: 'Selection criteria · Style references · Stock and AI image checklist',
+    output: 'Selection criteria · Style references · Good and bad examples',
     story: [
       ['01 / NEED', 'Make image selection less subjective.', 'Teams needed a faster shared way to judge whether an image matched the desired quality and tone.'],
-      ['02 / SYSTEM', 'Turn visual taste into explicit criteria.', 'I organized the guide around light, color, people, spaces, authenticity and practical usage.'],
-      ['03 / OUTPUT', 'A clear photo selection standard.', 'The guide supports consistent decisions across both stock photography and AI-generated images.']
+      ['02 / SYSTEM', 'Turn visual taste into explicit criteria.', 'I organized the guide around light, color, people’s expressions and actions, space, composition, technology imagery and the use of AI photos.'],
+      ['03 / OUTPUT', 'A clear photo selection standard.', 'Editors and designers got clear criteria for choosing and judging photos.']
     ]
   },
   presentation: {
-    eyebrow: 'PRESENTATION / BRAND SYSTEM',
-    intro: 'A presentation framework for clear, repeatable business storytelling.',
-    role: 'Information architecture · Presentation design · Visual hierarchy',
+    eyebrow: 'B2B / EXECUTIVE PRESENTATIONS',
+    intro: 'A presentation framework that helps executives and key stakeholders read strategy, research and data quickly.',
+    role: 'Information architecture · Data storytelling · Presentation design',
     output: 'Reusable slide templates · Layout rules · Narrative structure',
     story: [
-      ['01 / NEED', 'Keep complex decks clear and consistent.', 'Business presentations needed a repeatable structure that could hold dense information without losing hierarchy.'],
-      ['02 / SYSTEM', 'Design the rules behind the slides.', 'I organized page hierarchy, layout patterns and narrative flow into a reusable presentation framework.'],
-      ['03 / OUTPUT', 'One adaptable presentation system.', 'The result is a set of templates and principles for building consistent decks across different topics.']
+      ['01 / NEED', 'Keep complex decks clear and consistent.', 'Decks for leadership mixed strategy, research, data and technical detail. The key message and the important numbers had to read in minutes.'],
+      ['02 / SYSTEM', 'Design the rules behind the slides.', 'I set priorities around the key message and connected text, data, charts and diagrams into one logical flow, with reusable layouts and visual rules.'],
+      ['03 / OUTPUT', 'One adaptable presentation system.', 'Templates and information-design principles that work across strategy, research and performance reporting.']
     ]
   },
   forum: {
@@ -295,8 +295,8 @@ const caseStudies = {
     link: 'https://www.behance.net/gallery/180906977/Promo-for-live-event',
     story: [
       ['01 / CHALLENGE', 'One brand across cities and channels.', 'Connect a business forum running across several cities and channels into one distinctive brand experience.'],
-      ['02 / APPROACH', 'Direct the system, not isolated assets.', 'I created the core visual language and 3D graphic principles, then expanded them across stage, broadcast, digital and print formats.'],
-      ['03 / RESULT', 'A reusable event language.', 'A large multi-city identity worked consistently from promotion through the physical event and live broadcast.']
+      ['02 / APPROACH', 'Direct the system, not isolated assets.', 'I set the visual direction and connected video, broadcast graphics, digital communications and print into one system, keeping it consistent from city to city.'],
+      ['03 / RESULT', 'A reusable event language.', 'One brand experience across every offline and online touchpoint.']
     ]
   },
   'credit-card': {
@@ -350,16 +350,182 @@ const caseStudies = {
   'law-115': {
     eyebrow: 'SBERBUSINESS / 9-EPISODE SERIES',
     intro: 'A nine-part educational video series about 115-FZ.',
-    role: 'Art direction · Production partner selection · On-set direction · Video graphic design',
+    role: 'Art direction · Film crew selection · On-set direction · Video graphic design',
     output: '9 videos · Concept · Storyboards · Filming · Graphics · Post-production',
     link: 'https://sberbusiness.live/spetsproekty/video-115-fz',
     story: [
       ['01 / CHALLENGE', 'Make a sensitive subject clear and trustworthy.', 'Turn complex financial regulation into a video series that a non-specialist audience could understand.'],
-      ['02 / APPROACH', 'Direct the process end to end.', 'I selected the production partner, developed the concept and storyboards, art-directed the shoot, designed the video graphics and reviewed post-production.'],
+      ['02 / APPROACH', 'Direct the process end to end.', 'I selected the film crew, developed the concept and storyboards, art-directed the shoot, designed the video graphics and reviewed post-production.'],
       ['03 / RESULT', 'One coherent nine-episode series.', 'The finished series made a difficult subject easier to navigate through one consistent visual language.']
     ]
   }
 };
+
+const caseStudiesKo = {
+  architecture: {
+    eyebrow: 'SBERPRO / DIGITAL WEB',
+    intro: '모델링과 AI가 전략 기획을 어떻게 바꾸는지 다룬 반응형 웹 프로젝트입니다. 추상적인 주제를 하나의 읽기 흐름으로 정리했습니다.',
+    role: '정보 디자인 · 웹 디자인 · AI 비주얼',
+    output: '반응형 랜딩페이지 · 데스크톱·모바일 레이아웃 · 첫 화면과 주요 섹션의 AI 비주얼',
+    story: [
+      ['01 / 과제', '추상적인 전략을 쉽게 읽히도록.', '밀도 높고 추상적인 주제를 사용자가 빠르게 이해할 수 있는 페이지 구조와 강한 첫인상이 필요했습니다.'],
+      ['02 / 접근', '구조와 비주얼을 함께 설계.', '콘텐츠를 하나의 읽기 시나리오로 재구성하고 반응형 레이아웃을 설계했습니다. 첫 화면과 주요 섹션의 AI 비주얼도 직접 제작했습니다.'],
+      ['03 / 결과', '완성된 반응형 웹 경험.', '복잡한 전략 콘텐츠를 명확한 정보 구조와 일관된 비주얼 언어를 가진 웹 경험으로 바꿨습니다.']
+    ]
+  },
+  cdto: {
+    eyebrow: 'SBERPRO × TADVISER / DIGITAL WEB',
+    intro: 'SberPro와 TAdviser가 함께 진행한 CDTO 역할 연구를 위한 웹 프로젝트입니다.',
+    role: '콘텐츠 구조 · 웹 디자인 · AI 메인 비주얼',
+    output: '리서치 랜딩페이지 · 반응형 인터페이스 · 첫 화면 비주얼',
+    link: 'https://sber.pro/special/portret-cdto/',
+    story: [
+      ['01 / 과제', '연구 결과를 읽히는 경험으로.', '정보량이 많고 구조가 복잡한 연구를 무겁지 않게, 처음부터 끝까지 자연스럽게 탐색할 수 있는 구조로 바꿔야 했습니다.'],
+      ['02 / 접근', '스타일보다 위계를 먼저.', '긴 연구 내용을 데이터 중심의 흐름으로 재구성하고 정보 위계와 인터페이스를 설계했습니다. 첫 화면의 AI 비주얼도 직접 제작했습니다.'],
+      ['03 / 결과', '공개된 리서치 웹사이트.', '첫 화면부터 상세 내용까지 하나의 에디토리얼 리듬으로 이어지는 반응형 리서치 페이지를 완성했습니다.']
+    ]
+  },
+  succession: {
+    eyebrow: 'SBERPRO / EDITORIAL WEB',
+    intro: '기업 승계를 다룬 에디토리얼 디지털 프로젝트입니다.',
+    role: '콘텐츠 흐름 · 웹 디자인 · 에디토리얼 레이아웃',
+    output: '반응형 에디토리얼 페이지 · 제공된 사진 활용',
+    story: [
+      ['01 / 과제', '사람의 이야기에 명확한 리듬을.', '기업 승계라는 복잡한 주제를 긴 에디토리얼 콘텐츠와 사진으로 전달해야 했습니다.'],
+      ['02 / 접근', '실제 인물과 숫자가 이끄는 구성.', '긴 원고를 명확한 흐름으로 재구성하고, 실제 주인공들의 사진을 중심으로 레이아웃을 설계해 인물의 이야기와 데이터를 연결했습니다.'],
+      ['03 / 결과', '집중해서 읽히는 에디토리얼 웹.', '텍스트와 사진이 일관된 반응형 구조 안에서 자연스럽게 이어지는 에디토리얼 웹을 완성했습니다.']
+    ]
+  },
+  'video-system': {
+    eyebrow: 'SBER / PRODUCTION SYSTEM',
+    intro: '다양한 영상 포맷을 하나의 제작 원칙, 템플릿, 레퍼런스 체계로 정리한 콘텐츠 시스템입니다.',
+    role: '아트 디렉션 · 비주얼 시스템 설계 · 인터랙티브 가이드 · 팀·외부 프로덕션 총괄',
+    output: '2023 · 약 6개월 · 영상 제작 시스템 · 재사용 에셋 · 촬영·그래픽·사운드 기준',
+    story: [
+      ['01 / 과제', '같은 요청, 서로 다른 해석.', '매니저, 디자이너, 내부 프로덕션과 외부 제작사마다 오프닝, 촬영, 자막, 그래픽과 사운드를 다르게 해석해 프로젝트마다 품질이 달라졌습니다.'],
+      ['02 / 접근', '하나의 탐색형 제작 시스템.', '포맷별 컬러·조명·음악·그래픽 기준과 로고·팩샷 같은 재사용 에셋을 하나의 인터랙티브 가이드로 정리했습니다.'],
+      ['03 / 결과', '모두가 같은 기준으로.', '에디터 1명, 그래픽 디자이너 2명, 모션 디자이너 1명, 매니저 2명과 외부 제작팀이 같은 기준으로 작업하게 됐습니다. 아이디어, 스토리보드, 스타일과 최종 결과는 제가 총괄했습니다.']
+    ]
+  },
+  'telegram-guide': {
+    eyebrow: 'SBER / VISUAL SYSTEM',
+    intro: '반복 제작되는 텔레그램 콘텐츠를 위한 비주얼 시스템입니다.',
+    role: '비주얼 시스템 설계 · 아트 디렉션 · 문서화',
+    output: '배너 레이아웃 · 3D 오브젝트 규칙 · 컬러·재질·조명 원칙',
+    story: [
+      ['01 / 과제', '빠르게 만들어도 하나의 브랜드처럼.', '주제와 제작자가 계속 바뀌는 채널 콘텐츠에서도 같은 인상을 유지할 수 있는 시스템이 필요했습니다.'],
+      ['02 / 시스템', '반복되는 결정을 규칙으로.', '3D 오브젝트의 형태, 재질, 조명, 컬러와 배너 구성, 그리고 새로운 주제에 맞게 변형하는 원칙을 정리했습니다.'],
+      ['03 / 결과', '실무형 제작 가이드.', '새로운 주제도 채널의 인상을 잃지 않고 빠르게 제작할 수 있게 됐습니다.']
+    ]
+  },
+  'ai-photo-guide': {
+    eyebrow: 'SBER / VISUAL GUIDE',
+    intro: '내부 팀과 외부 파트너가 같은 기준으로 AI 비즈니스 이미지를 만들 수 있도록 정리한 가이드입니다.',
+    role: 'AI 비주얼 디렉션 · 프롬프트 체계 설계 · 이미지 큐레이션',
+    output: '프롬프트 구조 · 인물·공간·행동·앵글 기준 · 검수 원칙',
+    story: [
+      ['01 / 과제', '즉흥적인 프롬프트에서 일관된 결과로.', 'AI 이미지를 만드는 사람마다 결과물의 품질과 스타일이 달라지는 문제가 있었습니다.'],
+      ['02 / 시스템', '생성과 선택을 함께 문서화.', '프롬프트 구조, 비주얼 스타일, 인물·공간·행동·앵글 선택 기준과 검수 원칙을 정리했습니다.'],
+      ['03 / 결과', '함께 쓰는 제작 기준.', '내부 팀과 외부 파트너가 같은 기준으로 이미지를 만들 수 있게 됐습니다.']
+    ]
+  },
+  'photo-guide': {
+    eyebrow: 'SBER / VISUAL GUIDE',
+    intro: '빛, 색감, 인물, 공간과 실제 사용 맥락으로 스톡·AI 이미지를 판단하는 에디토리얼 사진 선택 가이드입니다.',
+    role: '포토 디렉션 · 이미지 큐레이션 · 문서화',
+    output: '선택 기준 · 스타일 레퍼런스 · 적합·부적합 사례',
+    story: [
+      ['01 / 과제', '이미지 선택을 덜 주관적으로.', '사진의 출처와 제작 방식이 달라도 하나의 에디토리얼 톤을 유지할 수 있는 공통 기준이 필요했습니다.'],
+      ['02 / 시스템', '감각을 명확한 기준으로.', '빛, 색감, 인물의 표정과 행동, 공간, 구도, 기술 이미지와 AI 사진 사용 기준을 정리하고 적합·부적합 사례를 비교했습니다.'],
+      ['03 / 결과', '명확한 사진 선택 기준.', '에디터와 디자이너가 사진을 빠르게 고르고 품질을 판단할 수 있게 됐습니다.']
+    ]
+  },
+  presentation: {
+    eyebrow: 'B2B / EXECUTIVE PRESENTATIONS',
+    intro: '전략, 리서치, 데이터를 경영진과 주요 이해관계자가 빠르게 이해할 수 있도록 설계한 B2B 프레젠테이션 체계입니다.',
+    role: '정보 구조 · 데이터 스토리텔링 · 프레젠테이션 디자인',
+    output: '재사용 템플릿 · 레이아웃 규칙 · 내러티브 구조',
+    story: [
+      ['01 / 과제', '짧은 시간 안에 핵심을.', '전략, 리서치, 데이터와 기술 정보가 한꺼번에 담긴 자료에서 핵심 메시지와 중요한 숫자가 바로 읽혀야 했습니다.'],
+      ['02 / 시스템', '슬라이드 뒤의 규칙을 설계.', '핵심 메시지를 중심으로 우선순위를 정리하고 텍스트, 데이터, 그래프와 다이어그램을 하나의 논리적 흐름으로 연결했습니다. 반복해서 쓸 수 있는 레이아웃과 시각 원칙도 만들었습니다.'],
+      ['03 / 결과', '여러 주제에 쓰는 하나의 체계.', '전략, 리서치, 성과 보고 등 다양한 B2B 주제에 적용할 수 있는 템플릿과 정보 디자인 원칙입니다.']
+    ]
+  },
+  forum: {
+    eyebrow: 'BEHANCE CASE / SBERBUSINESS',
+    intro: '여러 도시에서 열린 비즈니스 포럼 시리즈를 하나의 비주얼 시스템으로 연결한 프로젝트입니다.',
+    role: '아트 디렉션 · 이벤트 아이덴티티 · 영상 프로덕션 총괄 · 팀 리드',
+    output: '약 6개월 · 여러 도시 · 방송 패키지 · 인쇄물 · 디지털 캠페인',
+    link: 'https://www.behance.net/gallery/180906977/Promo-for-live-event',
+    story: [
+      ['01 / 과제', '여러 도시, 하나의 브랜드.', '여러 도시와 채널에서 열리는 포럼을 하나의 행사 브랜드 경험으로 묶어야 했습니다.'],
+      ['02 / 접근', '개별 결과물이 아닌 시스템을 디렉팅.', '행사의 비주얼 방향을 정하고 영상, 방송 그래픽, 디지털 커뮤니케이션과 인쇄물을 하나의 시스템으로 연결했습니다. 도시가 바뀌어도 시스템이 흔들리지 않도록 관리했습니다.'],
+      ['03 / 결과', '반복 적용할 수 있는 행사 언어.', '온·오프라인의 모든 접점에서 하나의 브랜드 경험을 유지했습니다.']
+    ]
+  },
+  'credit-card': {
+    eyebrow: 'BEHANCE CASE / SBERBUSINESS',
+    intro: 'SberBusiness 신용카드를 위한 3D 프로모션 영상입니다.',
+    role: '크리에이티브 리드 · 콘셉트·비주얼 디렉션',
+    output: '3D 프로모션 영상 · 캠페인 프레임 · Behance 조회수 5K+ · 좋아요 320+',
+    link: 'https://www.behance.net/gallery/180911795/SberBusiness-Credit-Card',
+    story: [
+      ['01 / 역할', '비주얼 방향을 리드.', '프로젝트의 크리에이티브 방향과 비주얼 결정을 이끌었습니다.'],
+      ['02 / 디렉션', '제품을 중심에 둔 스토리.', '제품 중심의 3D 이미지와 명확한 브랜드 구도로 모션 언어를 만들었습니다.'],
+      ['03 / 결과', '완성된 프로모션 영상.', '최종 영상과 선별한 캠페인 프레임을 Behance에서 볼 수 있습니다.']
+    ]
+  },
+  treasury: {
+    eyebrow: 'BEHANCE CASE / SBERBUSINESS',
+    intro: 'SberTreasury 서비스를 위한 프로모션 영상입니다.',
+    role: '크리에이티브 디렉션',
+    output: '프로모션 영상 · 비주얼·모션 디렉션 · Behance 조회수 7K+ · 좋아요 850',
+    link: 'https://www.behance.net/gallery/197925245/SberTreasury-promotional-video',
+    story: [
+      ['01 / 역할', '크리에이티브 방향 설정.', '복잡한 금융 서비스를 다룬 프로모션 영상의 비주얼 방향을 디렉팅했습니다.'],
+      ['02 / 디렉션', '서비스를 모션으로 번역.', '구조화된 그래픽 장면의 흐름으로 메시지를 명확하게 전달했습니다.'],
+      ['03 / 결과', '완성된 프로모션 영상.', 'Behance 케이스에서 최종 모션 작업과 비주얼 시스템을 볼 수 있습니다.']
+    ]
+  },
+  spasibo: {
+    eyebrow: 'BEHANCE CASE / SBERBUSINESS',
+    intro: 'Sber Business Spasibo를 위한 브랜드 모션 프로젝트입니다.',
+    role: '크리에이티브 디렉션',
+    output: '브랜드 프로모션 영상 · 모션 디렉션 · Behance 조회수 9.8K · 좋아요 1,000+',
+    link: 'https://www.behance.net/gallery/199125553/Sber-Business-Spasibo',
+    story: [
+      ['01 / 역할', '브랜드 스토리를 디렉팅.', '영상 프로젝트의 크리에이티브 디렉션을 맡았습니다.'],
+      ['02 / 디렉션', '메시지와 모션을 하나로.', '브랜드 그래픽과 간결한 프로모션 내러티브를 하나의 비주얼 언어로 연결했습니다.'],
+      ['03 / 결과', '완성된 모션 케이스.', 'Behance 케이스에서 최종 영상과 선별 프레임을 볼 수 있습니다.']
+    ]
+  },
+  mortgage: {
+    eyebrow: 'BEHANCE CASE / SBERBUSINESS',
+    intro: '법인 대상 모기지 대출 상품을 위한 3D 프로모션 영상입니다.',
+    role: '클라이언트 측 큐레이션',
+    output: '3D 프로모션 영상 · 클라이언트 측 크리에이티브 리뷰',
+    link: 'https://www.behance.net/gallery/206036515/SBER-Mortgage-loans-for-organisations',
+    story: [
+      ['01 / 역할', '클라이언트 측 큐레이션.', '클라이언트 측 크리에이티브 큐레이터로서 방향을 잡고 결과물을 검토했습니다.'],
+      ['02 / 디렉션', '명확성과 브랜드 일관성.', '3D 내러티브, 브랜드 에셋과 최종 완성도가 하나로 맞도록 관리했습니다.'],
+      ['03 / 결과', '완성된 프로모션 영상.', 'Behance 케이스에서 최종 모션 프로젝트를 볼 수 있습니다.']
+    ]
+  },
+  'law-115': {
+    eyebrow: 'SBERBUSINESS / 9-EPISODE SERIES',
+    intro: '러시아 금융 규제 115-FZ를 설명하는 9편의 교육 영상 시리즈입니다.',
+    role: '아트 디렉션 · 촬영팀 선정 · 현장 디렉션 · 영상 그래픽 디자인',
+    output: '영상 9편 · 콘셉트 · 스토리보드 · 촬영 · 그래픽 · 후반 제작',
+    link: 'https://sberbusiness.live/spetsproekty/video-115-fz',
+    story: [
+      ['01 / 과제', '민감한 주제를 명확하고 신뢰감 있게.', '복잡한 금융 규제를 비전문가도 이해할 수 있는 영상 시리즈로 만들어야 했습니다.'],
+      ['02 / 접근', '전 과정을 직접 디렉팅.', '촬영팀을 선정하고 콘셉트와 스토리보드를 만든 뒤, 촬영 현장을 디렉팅하고 영상 그래픽을 디자인했으며 후반 제작을 검수했습니다.'],
+      ['03 / 결과', '하나의 언어로 이어진 9편.', '9편 모두에 같은 비주얼 언어를 적용해 어려운 주제를 따라가기 쉽게 만들었습니다.']
+    ]
+  }
+};
+
+const caseStudies = document.documentElement.lang === 'ko' ? caseStudiesKo : caseStudiesEn;
 
 function openProjectCase(card) {
   if (!casePanel || !categoriesSection) return;

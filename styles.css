@@ -1100,6 +1100,153 @@ a {
   .about__facts div { grid-template-columns: 96px 1fr; }
 }
 
+/* ---- v14: language switch, live projects, Korean typography ---- */
+.topbar__end {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.lang {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(11, 11, 12, .45);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.lang a {
+  padding: 6px 10px 5px;
+  border-radius: 999px;
+  color: var(--grey);
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-decoration: none;
+  transition: color .25s ease, background .25s ease;
+}
+
+.lang a:hover,
+.lang a:focus-visible {
+  color: var(--white);
+  outline: 0;
+}
+
+.lang a[aria-current="page"] {
+  background: var(--white);
+  color: var(--black);
+}
+
+.live-list {
+  margin-top: 4px;
+  padding: clamp(16px, 1.6vw, 24px) clamp(14px, 1.35vw, 22px) 8px;
+  border-top: 1px solid var(--line);
+}
+
+.live-list__label {
+  margin: 0 0 12px;
+  color: var(--grey);
+  font-size: 9px;
+  letter-spacing: .16em;
+}
+
+.live-list ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(16px, 2vw, 32px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.live-list a {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--white);
+  text-decoration: none;
+}
+
+.live-list span {
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.live-list small {
+  grid-column: 1;
+  margin-top: 4px;
+  color: var(--grey);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.live-list b {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  align-self: center;
+  color: var(--grey);
+  font-weight: 400;
+  transition: color .25s ease, transform .25s ease;
+}
+
+.live-list a:hover b,
+.live-list a:focus-visible b {
+  color: var(--white);
+  transform: translate(2px, -2px);
+}
+
+.live-list a:focus-visible {
+  outline: 1px solid var(--grey);
+  outline-offset: 2px;
+}
+
+html[lang="ko"] {
+  font-family: Inter, Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+}
+
+html[lang="ko"] body {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+html[lang="ko"] .about__head h2 {
+  max-width: 20ch;
+  letter-spacing: -.02em;
+  line-height: 1.12;
+}
+
+html[lang="ko"] .index__lead,
+html[lang="ko"] .about__text p,
+html[lang="ko"] .case-panel__intro,
+html[lang="ko"] .case-panel__story p {
+  line-height: 1.7;
+}
+
+html[lang="ko"] .topbar__contacts a,
+html[lang="ko"] .index .index__cta,
+html[lang="ko"] .footerline__scroll,
+html[lang="ko"] .about__button,
+html[lang="ko"] .about__footer a,
+html[lang="ko"] .case-panel__close,
+html[lang="ko"] .case-panel__link {
+  letter-spacing: .03em;
+}
+
+@media (max-width: 800px) {
+  .topbar__end { gap: 10px; }
+  .lang a { padding: 5px 8px 4px; font-size: 9px; }
+  .live-list ul { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 540px) {
+  .topbar .sound { display: none; }
+}
+
 @keyframes reveal {
   to { opacity: 1; transform: translateY(0) scale(1); }
 }
