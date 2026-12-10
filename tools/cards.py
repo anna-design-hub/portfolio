@@ -168,3 +168,31 @@ def nav_links(lang):
         active = ' class="is-active"' if n == 0 else ''
         rows.append(f'          <a{active} href="#{cat["id"]}" data-description="{desc}"><span>{cat["title"]}</span><b>{cat["index"]}</b></a>')
     return '\n'.join(rows) + '\n'
+
+
+# ---- Ordering by importance (strongest first). Keys: case id, or a unique part of a live URL.
+SECTION_ORDER = ['category-art', 'category-digital', 'category-brand', 'category-korea']
+CARD_ORDER = {
+    'category-art': ['law-115', 'forum', 'spasibo', 'treasury', 'tsifra-v-dele-2-sezon', 'tsifra-v-dele-episode-1',
+                     'credit-card', 'mortgage'],
+    'category-digital': ['cdto', 'architecture', 'biblioteka-promptov', 'succession', 'stsenarii-rosta',
+                         'novie-ii-professii', 'vzaimodeistvie-cheloveka', 'sberprotech-2026', 'bezopasnie-sdelki',
+                         'konstruktor-doveriya', 'ustoichivogo-razvitiya'],
+    'category-brand': ['video-system', 'telegram-guide', 'ai-photo-guide', 'presentation', 'photo-guide'],
+    'category-korea': ['korea-ai-photo', 'concept-product', 'anu-day1'],
+}
+
+
+def _key_rank(cat_id, card):
+    keys = CARD_ORDER[cat_id]
+    ref = card[1]
+    for i, k in enumerate(keys):
+        if ref == k or (card[0] == 'live' and k in ref):
+            return i
+    raise KeyError(f'{cat_id}: no order for {ref}')
+
+
+CATEGORIES.sort(key=lambda c: SECTION_ORDER.index(c['id']))
+for _n, _cat in enumerate(CATEGORIES, 1):
+    _cat['index'] = f'{_n:02d}'
+    _cat['cards'].sort(key=lambda card, cid=_cat['id']: _key_rank(cid, card))
