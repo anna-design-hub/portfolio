@@ -9,6 +9,7 @@ const categoryPanels = [...document.querySelectorAll('.category-panel')];
 const categoryWorks = [...document.querySelectorAll('.project-feature, .project-card')];
 const projectCards = [...document.querySelectorAll('.project-card[data-case]')];
 const casePanelGallery = document.querySelector('.case-panel__gallery');
+const casePanelDetails = document.querySelector('.case-panel__details');
 const assetBase = document.documentElement.lang === 'ko' ? '../assets/' : './assets/';
 const projectIndexLinks = [...document.querySelectorAll('.project-index__nav a')];
 const contactLinks = [...document.querySelectorAll('.topbar__contacts a')];
@@ -205,6 +206,7 @@ const caseStudiesEn = {
     intro: 'A responsive web experience on how modelling and AI are changing strategic planning, built as one clear reading path.',
     role: 'Information design · Web design · AI visuals',
     output: 'Responsive landing page · Desktop and mobile layouts · AI visuals for the hero and key sections',
+    details: ['d-architecture-1.webp', 'd-architecture-2.webp'],
     gallery: ['web-business-architecture.png', 'g-arch.webp'],
     story: [
       ['01 / BRIEF', 'Make abstract strategy easy to enter.', 'A dense, abstract subject about future business models needed a clear page structure and a strong visual entry point.'],
@@ -217,6 +219,7 @@ const caseStudiesEn = {
     intro: 'A web experience for a joint study on the role of the CDTO.',
     role: 'Content structure · Web design · AI hero visual',
     output: 'Research landing page · Responsive interface · Hero image',
+    details: ['d-cdto-1.webp', 'd-cdto-2.webp'],
     gallery: ['web-cdto.png', 'g-cdto.webp'],
     link: 'https://sber.pro/special/portret-cdto/',
     story: [
@@ -230,6 +233,7 @@ const caseStudiesEn = {
     intro: 'An editorial digital experience about business succession.',
     role: 'Content flow · Web design · Editorial layout',
     output: 'Responsive editorial pages · Supplied photography integration',
+    details: ['d-succession-1.webp', 'd-succession-3.webp'],
     gallery: ['web-succession.png', 'g-succ.webp'],
     link: 'https://sber.pro/generation/',
     story: [
@@ -256,6 +260,7 @@ const caseStudiesEn = {
     intro: 'A reusable visual system for consistent Telegram content production.',
     role: 'Visual system design · Art direction · Documentation',
     output: 'Banner layouts · 3D object rules · Color, material and lighting principles',
+    details: ['d-telegram-guide-1.webp', 'd-telegram-guide-2.webp', 'd-telegram-guide-3.webp', 'd-telegram-guide-4.webp', 'd-telegram-guide-5.webp', 'd-telegram-guide-6.webp'],
     gallery: ['guide-telegram.png', 'g-tg-01.webp', 'g-tg-02.webp', 'g-tg-03.webp'],
     story: [
       ['01 / NEED', 'Make fast content feel like one brand.', 'Recurring channel content needed a system that could stay recognizable across changing topics and makers.'],
@@ -306,6 +311,7 @@ const caseStudiesEn = {
     intro: 'A unified visual system for a series of business forums held across multiple cities and channels.',
     role: 'Art direction · Event identity · Video production leadership · Team direction',
     output: 'Approx. 6 months · Multiple cities · Broadcast package · Print · Digital campaign',
+    details: ['d-forum-1.webp', 'd-forum-4.webp', 'd-forum-3.webp', 'd-forum-5.webp', 'd-forum-6.webp'],
     gallery: ['motion-forum.webp', 'g-forum-kv.webp'],
     link: 'https://www.behance.net/gallery/180906977/Promo-for-live-event',
     story: [
@@ -371,6 +377,7 @@ const caseStudiesEn = {
     intro: 'A nine-part educational video series about 115-FZ.',
     role: 'Art direction · Film crew selection · On-set direction · Video graphic design',
     output: '9 videos · Concept · Storyboards · Filming · Graphics · Post-production',
+    details: ['d-law-115-1.webp', 'd-law-115-2.webp', 'd-law-115-3.webp', 'd-law-115-4.webp'],
     gallery: ['motion-115.webp', 'g-115-concept.webp', 'g-115-process.webp', 'g-115-final.webp'],
     link: 'https://sberbusiness.live/spetsproekty/video-115-fz',
     story: [
@@ -426,6 +433,7 @@ const caseStudiesKo = {
     intro: '모델링과 AI가 전략 기획을 어떻게 바꾸는지 다룬 반응형 웹 프로젝트입니다. 추상적인 주제를 하나의 읽기 흐름으로 정리했습니다.',
     role: '정보 디자인 · 웹 디자인 · AI 비주얼',
     output: '반응형 랜딩페이지 · 데스크톱·모바일 레이아웃 · 첫 화면과 주요 섹션의 AI 비주얼',
+    details: ['d-architecture-1.webp', 'd-architecture-2.webp'],
     gallery: ['web-business-architecture.png', 'g-arch.webp'],
     story: [
       ['01 / 과제', '추상적인 전략을 쉽게 읽히도록.', '밀도 높고 추상적인 주제를 사용자가 빠르게 이해할 수 있는 페이지 구조와 강한 첫인상이 필요했습니다.'],
@@ -438,6 +446,7 @@ const caseStudiesKo = {
     intro: 'SberPro와 TAdviser가 함께 진행한 CDTO 역할 연구를 위한 웹 프로젝트입니다.',
     role: '콘텐츠 구조 · 웹 디자인 · AI 메인 비주얼',
     output: '리서치 랜딩페이지 · 반응형 인터페이스 · 첫 화면 비주얼',
+    details: ['d-cdto-1.webp', 'd-cdto-2.webp'],
     gallery: ['web-cdto.png', 'g-cdto.webp'],
     link: 'https://sber.pro/special/portret-cdto/',
     story: [
@@ -451,6 +460,7 @@ const caseStudiesKo = {
     intro: '기업 승계를 다룬 에디토리얼 디지털 프로젝트입니다.',
     role: '콘텐츠 흐름 · 웹 디자인 · 에디토리얼 레이아웃',
     output: '반응형 에디토리얼 페이지 · 제공된 사진 활용',
+    details: ['d-succession-1.webp', 'd-succession-3.webp'],
     gallery: ['web-succession.png', 'g-succ.webp'],
     link: 'https://sber.pro/generation/',
     story: [
@@ -477,6 +487,7 @@ const caseStudiesKo = {
     intro: '반복 제작되는 텔레그램 콘텐츠를 위한 비주얼 시스템입니다.',
     role: '비주얼 시스템 설계 · 아트 디렉션 · 문서화',
     output: '배너 레이아웃 · 3D 오브젝트 규칙 · 컬러·재질·조명 원칙',
+    details: ['d-telegram-guide-1.webp', 'd-telegram-guide-2.webp', 'd-telegram-guide-3.webp', 'd-telegram-guide-4.webp', 'd-telegram-guide-5.webp', 'd-telegram-guide-6.webp'],
     gallery: ['guide-telegram.png', 'g-tg-01.webp', 'g-tg-02.webp', 'g-tg-03.webp'],
     story: [
       ['01 / 과제', '빠르게 만들어도 하나의 브랜드처럼.', '주제와 제작자가 계속 바뀌는 채널 콘텐츠에서도 같은 인상을 유지할 수 있는 시스템이 필요했습니다.'],
@@ -527,6 +538,7 @@ const caseStudiesKo = {
     intro: '여러 도시에서 열린 비즈니스 포럼 시리즈를 하나의 비주얼 시스템으로 연결한 프로젝트입니다.',
     role: '아트 디렉션 · 이벤트 아이덴티티 · 영상 프로덕션 총괄 · 팀 리드',
     output: '약 6개월 · 여러 도시 · 방송 패키지 · 인쇄물 · 디지털 캠페인',
+    details: ['d-forum-1.webp', 'd-forum-4.webp', 'd-forum-3.webp', 'd-forum-5.webp', 'd-forum-6.webp'],
     gallery: ['motion-forum.webp', 'g-forum-kv.webp'],
     link: 'https://www.behance.net/gallery/180906977/Promo-for-live-event',
     story: [
@@ -592,6 +604,7 @@ const caseStudiesKo = {
     intro: '러시아 금융 규제 115-FZ를 설명하는 9편의 교육 영상 시리즈입니다.',
     role: '아트 디렉션 · 촬영팀 선정 · 현장 디렉션 · 영상 그래픽 디자인',
     output: '영상 9편 · 콘셉트 · 스토리보드 · 촬영 · 그래픽 · 후반 제작',
+    details: ['d-law-115-1.webp', 'd-law-115-2.webp', 'd-law-115-3.webp', 'd-law-115-4.webp'],
     gallery: ['motion-115.webp', 'g-115-concept.webp', 'g-115-process.webp', 'g-115-final.webp'],
     link: 'https://sberbusiness.live/spetsproekty/video-115-fz',
     story: [
@@ -681,6 +694,21 @@ function openProjectCase(card) {
     }));
     casePanelGallery.hidden = shots.length === 0;
     casePanelGallery.classList.toggle('is-grid', Boolean(data.galleryGrid));
+  }
+
+  if (casePanelDetails) {
+    const crops = data.details || [];
+    casePanelDetails.querySelector('.case-panel__details-grid').replaceChildren(...crops.map((file) => {
+      const img = new Image();
+      img.src = assetBase + file;
+      img.alt = '';
+      img.loading = 'lazy';
+      img.addEventListener('load', () => {
+        if (img.naturalWidth / img.naturalHeight > 1.7) img.classList.add('is-wide');
+      });
+      return img;
+    }));
+    casePanelDetails.hidden = crops.length === 0;
   }
 
   if (data.link) {

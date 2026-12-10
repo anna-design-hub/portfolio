@@ -1366,6 +1366,33 @@ html[lang="ko"] .project-grid .project-card h3 { letter-spacing: -.02em; }
   overflow: hidden;
 }
 
+/* ---- v21: detail crops in case panel ---- */
+.case-panel__details { margin: 32px 0 0; }
+.case-panel__details[hidden] { display: none; }
+.case-panel__details-label {
+  margin: 0 0 10px;
+  color: var(--grey);
+  font-size: 9px;
+  letter-spacing: .16em;
+}
+.case-panel__details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 6px;
+}
+.case-panel__details-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+  background: #151516;
+}
+.case-panel__details-grid img.is-wide {
+  grid-column: 1 / -1;
+  height: auto;
+  aspect-ratio: auto;
+}
+
 @keyframes reveal {
   to { opacity: 1; transform: translateY(0) scale(1); }
 }
