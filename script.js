@@ -198,6 +198,7 @@ const caseStudiesEn = {
     intro: 'A responsive web experience on how modelling and AI are changing strategic planning, built as one clear reading path.',
     role: 'Information design · Web design · AI visuals',
     output: 'Responsive landing page · Desktop and mobile layouts · AI visuals for the hero and key sections',
+    blocks: [{ layout: "full", images: ["web-business-architecture.png"], caption: "First screen: abstract strategy turned into one calm image and a clear headline." }, { layout: "full", images: ["d-architecture-1.webp"], caption: "Headline over AI-generated ribbons: structure as the visual metaphor." }, { layout: "full", images: ["d-architecture-2.webp"], caption: "Detail: light and depth of the hero visual." }],
     details: ['d-architecture-1.webp', 'd-architecture-2.webp'],
     gallery: ['web-business-architecture.png', 'g-arch.webp'],
     story: [
@@ -211,6 +212,7 @@ const caseStudiesEn = {
     intro: 'A web experience for a joint study on the role of the CDTO.',
     role: 'Content structure · Web design · AI hero visual',
     output: 'Research landing page · Responsive interface · Hero image',
+    blocks: [{ layout: "full", images: ["web-cdto.png"], caption: "First screen: the study title set over an AI-generated glass visual." }, { layout: "full", images: ["d-cdto-1.webp"], caption: "Typography as the image: the headline lives inside the visual, not on top of it." }, { layout: "full", images: ["d-cdto-2.webp"], caption: "Glass detail: light and material carry the research mood." }],
     details: ['d-cdto-1.webp', 'd-cdto-2.webp'],
     gallery: ['web-cdto.png', 'g-cdto.webp'],
     link: 'https://sber.pro/special/portret-cdto/',
@@ -225,6 +227,7 @@ const caseStudiesEn = {
     intro: 'An editorial digital experience about business succession.',
     role: 'Content flow · Web design · Editorial layout',
     output: 'Responsive editorial pages · Supplied photography integration',
+    blocks: [{ layout: "full", images: ["d-succession-1.webp"], caption: "Real people first: the founders and heirs from the stories lead the page." }, { layout: "half", images: ["web-succession.png", "d-succession-3.webp"], caption: "First screen and the editorial lead: photography, data and text in one rhythm." }],
     details: ['d-succession-1.webp', 'd-succession-3.webp'],
     gallery: ['web-succession.png', 'g-succ.webp'],
     link: 'https://sber.pro/generation/',
@@ -239,6 +242,7 @@ const caseStudiesEn = {
     intro: 'A content system that turns many video formats into one set of production principles, templates and references.',
     role: 'Art direction · Visual system design · Interactive guide · Team and partner leadership',
     output: '2023 · Approx. 6 months · Production system · Reusable assets · Filming, graphics and sound standards',
+    blocks: [{ layout: "full", images: ["g-video-04.webp"], caption: "Guide cover: one entry point for every video format." }, { layout: "full", images: ["g-video-03.webp"], caption: "Product video standard: close-ups, wide shots, benefits and calls to action defined in advance." }, { layout: "full", images: ["g-video-01.webp"], caption: "System map: formats, graphics, sound and reusable assets in one browsable file." }, { layout: "full", images: ["g-video-02.webp"], caption: "Design layer: titles, packshots and logo animations ready to reuse." }],
     gallery: ['video-system.webp', 'g-video-04.webp', 'g-video-01.webp', 'g-video-03.webp', 'g-video-02.webp'],
     galleryGrid: true,
     story: [
@@ -252,6 +256,7 @@ const caseStudiesEn = {
     intro: 'A reusable visual system for consistent Telegram content production.',
     role: 'Visual system design · Art direction · Documentation',
     output: 'Banner layouts · 3D object rules · Color, material and lighting principles',
+    blocks: [{ layout: "full", images: ["d-telegram-guide-1.webp"], caption: "Main object: glass, metal and light define the channel’s look." }, { layout: "half", images: ["d-telegram-guide-2.webp", "d-telegram-guide-6.webp"], caption: "Dark and light scenes with exact material ratios, so any maker can repeat them." }, { layout: "half", images: ["d-telegram-guide-3.webp", "d-telegram-guide-4.webp"], caption: "Posts built from the system: photo, 3D and type in one frame." }, { layout: "full", images: ["g-tg-03.webp"], caption: "Applications: banners and covers for different topics, one recognisable style." }],
     details: ['d-telegram-guide-1.webp', 'd-telegram-guide-2.webp', 'd-telegram-guide-3.webp', 'd-telegram-guide-4.webp', 'd-telegram-guide-5.webp', 'd-telegram-guide-6.webp'],
     gallery: ['guide-telegram.png', 'g-tg-01.webp', 'g-tg-02.webp', 'g-tg-03.webp'],
     story: [
@@ -265,6 +270,7 @@ const caseStudiesEn = {
     intro: 'A guide that lets internal teams and external partners generate business imagery with AI to one shared standard.',
     role: 'AI visual direction · Prompt system design · Image curation',
     output: 'Prompt structure · People, space, action and angle variations · Selection criteria',
+    blocks: [{ layout: "full", images: ["g-ai-03.webp"], caption: "Result: a business scene generated to the guide’s rules for light, people and space." }, { layout: "full", images: ["g-ai-04.webp"], caption: "Same rules, different scene: consistency across makers." }, { layout: "full", images: ["g-ai-01.webp"], caption: "Prompt structure: the guide explains each part of the prompt and why it is there." }, { layout: "full", images: ["g-ai-02.webp"], caption: "Variations: settings, actions and camera angles to choose from." }],
     gallery: ['guide-ai-photo.png', 'g-ai-01.webp', 'g-ai-03.webp', 'g-ai-04.webp', 'g-ai-02.webp'],
     story: [
       ['01 / NEED', 'Move from random prompts to repeatable results.', 'The team needed a shared way to generate business imagery across different people, spaces, actions and camera angles.'],
@@ -277,6 +283,7 @@ const caseStudiesEn = {
     intro: 'A framework for judging stock and AI imagery by light, color, people, spaces and real usage criteria.',
     role: 'Photo direction · Image curation · Documentation',
     output: 'Selection criteria · Style references · Good and bad examples',
+    blocks: [{ layout: "full", images: ["g-photo-01.webp"], caption: "Overview: light, colour, people and space as the four selection criteria." }, { layout: "half", images: ["g-photo-02.webp", "g-photo-03.webp"], caption: "Sections on people and technology imagery with good and bad examples." }],
     gallery: ['guide-photo-selection.png', 'g-photo-01.webp', 'g-photo-02.webp', 'g-photo-03.webp'],
     galleryGrid: true,
     story: [
@@ -290,6 +297,7 @@ const caseStudiesEn = {
     intro: 'A presentation framework that helps executives and key stakeholders read strategy, research and data quickly.',
     role: 'Information architecture · Data storytelling · Presentation design',
     output: 'Reusable slide templates · Layout rules · Narrative structure',
+    blocks: [{ layout: "half", images: ["g-deck-01.webp", "g-deck-05.webp"], caption: "Strategy and metrics: one key message per slide, numbers as the hero." }, { layout: "half", images: ["g-deck-04.webp", "g-deck-07.webp"], caption: "Dark and light templates for different audiences." }, { layout: "half", images: ["g-deck-08.webp", "g-deck-10.webp"], caption: "Research and effectiveness decks: data storytelling with charts and diagrams." }, { layout: "half", images: ["g-deck-03.webp", "g-deck-06.webp"], caption: "Discussion and media slides built from the same grid." }],
     gallery: ['presentation-strategy.png', 'g-deck-01.webp', 'g-deck-05.webp', 'g-deck-04.webp', 'g-deck-07.webp', 'g-deck-08.webp', 'g-deck-10.webp', 'g-deck-03.webp', 'g-deck-06.webp'],
     galleryGrid: true,
     story: [
@@ -303,6 +311,7 @@ const caseStudiesEn = {
     intro: 'A unified visual system for a series of business forums held across multiple cities and channels.',
     role: 'Art direction · Event identity · Video production leadership · Team direction',
     output: 'Approx. 6 months · Multiple cities · Broadcast package · Print · Digital campaign',
+    blocks: [{ layout: "full", images: ["motion-forum.webp"], caption: "Key visual: a glass ring with knitted 3D textures, the core image of the forum series." }, { layout: "half", images: ["d-forum-1.webp", "d-forum-3.webp"], caption: "Texture close-up and the broadcast countdown built from the same 3D language." }, { layout: "full", images: ["motion-feature.webp"], caption: "Broadcast package: countdowns, pauses, speaker plates and product screens." }, { layout: "half", images: ["d-forum-4.webp", "d-forum-5.webp"], caption: "Event title and product icons: one system from stage to screen." }],
     details: ['d-forum-1.webp', 'd-forum-4.webp', 'd-forum-3.webp', 'd-forum-5.webp', 'd-forum-6.webp'],
     gallery: ['motion-forum.webp', 'g-forum-kv.webp'],
     link: 'https://www.behance.net/gallery/180906977/Promo-for-live-event',
@@ -317,6 +326,7 @@ const caseStudiesEn = {
     intro: 'A 3D promotional video for the SberBusiness Credit Card.',
     role: 'Creative lead · Concept and visual direction',
     output: '3D promotional video · Campaign frames · 5K+ views and 320+ appreciations on Behance',
+    blocks: [{ layout: "full", images: ["motion-credit-card.png"], caption: "Frames from the 3D film. The full video is on Behance." }],
     gallery: ['motion-credit-card.png'],
     link: 'https://www.behance.net/gallery/180911795/SberBusiness-Credit-Card',
     story: [
@@ -330,6 +340,7 @@ const caseStudiesEn = {
     intro: 'A promotional video for SberTreasury.',
     role: 'Creative direction',
     output: 'Promotional video · Visual and motion direction · 7K+ views and 850 appreciations on Behance',
+    blocks: [{ layout: "full", images: ["motion-treasury.png"], caption: "Frames from the film. The full video is on Behance." }],
     gallery: ['motion-treasury.png'],
     link: 'https://www.behance.net/gallery/197925245/SberTreasury-promotional-video',
     story: [
@@ -343,6 +354,7 @@ const caseStudiesEn = {
     intro: 'A branded motion project for Sber Business Spasibo.',
     role: 'Creative direction',
     output: 'Branded promotional video · Motion direction · 9.8K views and 1,000+ appreciations on Behance',
+    blocks: [{ layout: "full", images: ["motion-spasibo.png"], caption: "Frames from the film. The full video is on Behance." }],
     gallery: ['motion-spasibo.png'],
     link: 'https://www.behance.net/gallery/199125553/Sber-Business-Spasibo',
     story: [
@@ -356,6 +368,7 @@ const caseStudiesEn = {
     intro: 'A 3D promotional video for mortgage loans for organisations.',
     role: 'Client-side curation',
     output: '3D promotional video · Client-side creative review',
+    blocks: [{ layout: "full", images: ["motion-mortgage.png"], caption: "Frames from the 3D film. The full video is on Behance." }],
     gallery: ['motion-mortgage.png'],
     link: 'https://www.behance.net/gallery/206036515/SBER-Mortgage-loans-for-organisations',
     story: [
@@ -369,6 +382,7 @@ const caseStudiesEn = {
     intro: 'A nine-part educational video series about 115-FZ.',
     role: 'Art direction · Film crew selection · On-set direction · Video graphic design',
     output: '9 videos · Concept · Storyboards · Filming · Graphics · Post-production',
+    blocks: [{ layout: "full", images: ["g-115-final.webp"], caption: "Final frames: short typographic messages over the presenter, one per idea." }, { layout: "half", images: ["d-law-115-1.webp", "d-law-115-2.webp"], caption: "Storyboards: every scene sketched before the shoot, from framing to title placement." }, { layout: "full", images: ["g-115-concept.webp"], caption: "Concept board: how the 3D objects, light and titles work together." }, { layout: "half", images: ["d-law-115-3.webp", "d-law-115-4.webp"], caption: "Graphic objects and title frames share one teal palette across nine episodes." }, { layout: "full", images: ["g-115-process.webp"], caption: "Production board: storyboards, 3D, palette and final frames in one place for the team." }],
     details: ['d-law-115-1.webp', 'd-law-115-2.webp', 'd-law-115-3.webp', 'd-law-115-4.webp'],
     gallery: ['motion-115.webp', 'g-115-concept.webp', 'g-115-process.webp', 'g-115-final.webp'],
     link: 'https://sberbusiness.live/spetsproekty/video-115-fz',
@@ -384,6 +398,7 @@ const caseStudiesEn = {
     intro: 'An AI photography series for the Korean market — B2B, editorial, lifestyle and travel — where the visual direction comes first and the prompt comes last.',
     role: 'Concept · Visual direction · Prompt direction · Curation',
     output: 'Image series · Character, light and camera rules · Repeatable direction system',
+    blocks: [{ layout: "full", images: ["korea-ai-office.webp"], caption: "Office scene: daylight, real gestures and believable Korean workplaces." }, { layout: "half", images: ["korea-ai-portrait-01.webp", "korea-ai-portrait-03.webp"], caption: "Portraits: character, clothing and gaze set before the prompt." }, { layout: "half", images: ["korea-ai-team.webp", "korea-ai-travel.webp"], caption: "Team and travel scenes from the same direction rules." }, { layout: "half", images: ["korea-ai-editorial.webp", "korea-ai-portrait-04.webp"], caption: "Editorial frames: light and framing do the storytelling." }],
     gallery: ['korea-ai-office.webp', 'korea-ai-team.webp', 'korea-ai-editorial.webp', 'korea-ai-travel.webp', 'korea-ai-portrait-01.webp', 'korea-ai-portrait-02.webp', 'korea-ai-portrait-03.webp', 'korea-ai-portrait-04.webp'],
     story: [
       ['01 / IDEA', 'Define why the image works before making it.', 'I start with who is in the frame, what situation they are in and what the viewer should feel, then set each character’s age, profession, style, clothing and behaviour.'],
@@ -397,6 +412,7 @@ const caseStudiesEn = {
     intro: 'Concept campaign images for beauty, drinks, tech and home products, made to test how far AI visuals can go while keeping the product true to shape.',
     role: 'Concept · Art direction · AI visuals · Curation',
     output: '12 campaign frames · Product preservation · Light and material studies',
+    blocks: [{ layout: "half", images: ["concept-product-05.webp", "concept-product-01.webp"], caption: "One idea per frame: speed, texture, calm." }, { layout: "half", images: ["concept-product-11.webp", "concept-product-12.webp"], caption: "The product keeps its real shape and label inside the scene." }, { layout: "half", images: ["concept-product-04.webp", "concept-product-09.webp"], caption: "Light and material studies for beauty and tech." }],
     gallery: ['concept-product-05.webp', 'concept-product-01.webp', 'concept-product-11.webp', 'concept-product-12.webp', 'concept-product-04.webp', 'concept-product-09.webp', 'concept-product-03.webp', 'concept-product-10.webp'],
     story: [
       ['01 / IDEA', 'One product, one clear idea.', 'Each frame starts from a single campaign thought rather than from a pretty picture.'],
@@ -409,6 +425,7 @@ const caseStudiesEn = {
     intro: 'A mobile-first guide that gets travellers through their first 24 hours in Korea, launched in English under my own brand, ANU.',
     role: 'Research · Content strategy · UX writing · Visual identity · Launch',
     output: 'Interactive Figma guide · Clickable PDF · Notion version',
+    blocks: [{ layout: "full", images: ["anu-day1-final.webp"], caption: "The product page: a first-day route for travellers landing in Korea." }, { layout: "full", images: ["anu-day1.webp"], caption: "Inside the guide: step-by-step routes instead of articles." }, { layout: "full", images: ["anu-day1-design.webp"], caption: "Design system for the mobile-first guide." }],
     link: 'https://anukorea.gumroad.com/l/day1',
     gallery: ['anu-day1.webp', 'anu-day1-design.webp'],
     story: [
@@ -422,6 +439,7 @@ const caseStudiesEn = {
     intro: "A web experience on how AI solves business tasks, with data storytelling and an interactive test.",
     role: "Data storytelling · Interactive test · Web design",
     output: "Live web page · Interactive test · Responsive layouts",
+    blocks: [{ layout: "full", images: ["page-growth.webp"], caption: "The live page: first screen as it is published on sber.pro." }],
     link: 'https://sber.pro/special/stsenarii-rosta/',
     gallery: ['page-growth.webp'],
     story: [
@@ -435,6 +453,7 @@ const caseStudiesEn = {
     intro: "A prompt library for GigaChat that turns an information base into a working tool.",
     role: "Content structure · Interactive tool · Web design",
     output: "Live interactive tool · Responsive interface",
+    blocks: [{ layout: "full", images: ["page-prompts.webp"], caption: "The live page: first screen as it is published on sber.pro." }],
     link: 'https://sber.pro/special/biblioteka-promptov-dlya-gigachat/',
     gallery: ['page-prompts.webp'],
     story: [
@@ -448,6 +467,7 @@ const caseStudiesEn = {
     intro: "The digital experience of SberPro Tech 2026, a conference on digital business transformation.",
     role: "Content structure · Web design · Event communication",
     output: "Live event website · Responsive layouts",
+    blocks: [{ layout: "full", images: ["page-tech2026.webp"], caption: "The live page: first screen as it is published on sber.pro." }],
     link: 'https://sber.pro/events/sberprotech-2026-online/',
     gallery: ['page-tech2026.webp'],
     story: [
@@ -461,6 +481,7 @@ const caseStudiesEn = {
     intro: "An editorial experience on how to design interaction between people and AI.",
     role: "Information structure · Editorial design · Web design",
     output: "Live editorial page · Responsive layouts",
+    blocks: [{ layout: "full", images: ["page-human-ai.webp"], caption: "The live page: first screen as it is published on sber.pro." }],
     link: 'https://sber.pro/special/kak-proektirovat-vzaimodeistvie-cheloveka-i-ii/',
     gallery: ['page-human-ai.webp'],
     story: [
@@ -474,6 +495,7 @@ const caseStudiesEn = {
     intro: "A study on new AI professions and how leaders can manage hybrid teams.",
     role: "Editorial design · Data visualisation · Interactive test",
     output: "Live research page · Data graphics · Interactive test",
+    blocks: [{ layout: "full", images: ["page-ai-roles.webp"], caption: "The live page: first screen as it is published on sber.pro." }],
     link: 'https://sber.pro/special/novie-ii-professii-kak-rukovoditelyu-upravlyat-gibridnimi-komandami/',
     gallery: ['page-ai-roles.webp'],
     story: [
@@ -487,6 +509,7 @@ const caseStudiesEn = {
     intro: "A product page for Sber Safe Deals, a payment platform built on nominee accounts.",
     role: "Product storytelling · Web design · Fintech",
     output: "Live product page · Responsive layouts",
+    blocks: [{ layout: "full", images: ["page-safe-deals.webp"], caption: "The live page: first screen as it is published on sber.pro." }],
     link: 'https://sber.pro/special/servis-bezopasnie-sdelki-sbera/',
     gallery: ['page-safe-deals.webp'],
     story: [
@@ -500,6 +523,7 @@ const caseStudiesEn = {
     intro: "Trust Builder: an interactive story about the client as a partner.",
     role: "Interactive story · Content structure · Web design",
     output: "Live interactive page · Responsive layouts",
+    blocks: [{ layout: "full", images: ["page-trust.webp"], caption: "The live page: first screen as it is published on sber.pro." }],
     link: 'https://sber.pro/special/konstruktor-doveriya/',
     gallery: ['page-trust.webp'],
     story: [
@@ -513,6 +537,7 @@ const caseStudiesEn = {
     intro: "A B2B page for AI solutions in climate and social adaptation.",
     role: "Modular content · B2B product page · Web design",
     output: "Live B2B page · Modular layouts",
+    blocks: [{ layout: "full", images: ["page-sustainability.webp"], caption: "The live page: first screen as it is published on sber.pro." }],
     link: 'https://sber.pro/special/ii-resheniya-dlya-ustoichivogo-razvitiya/',
     gallery: ['page-sustainability.webp'],
     story: [
@@ -552,6 +577,7 @@ const caseStudiesEn = {
     intro: "A two-season video series for SberPro on how technology and AI change big business, art-directed end to end, from the studio set to the website.",
     role: "Art direction · Studio design · On-set direction · Opening storyboard · Video graphics · Web & banners",
     output: "2 seasons · Studio set · Opening · Graphics for every episode · Landing pages · Announcement banners",
+    blocks: [{ layout: "full", images: ["tsifra-s2-cover.webp"], caption: "Season 2 landing: the studio table and quotes from the episodes as the first screen." }, { layout: "half", images: ["tsifra-studio-lamps.webp", "tsifra-studio-palette.webp"], caption: "Studio concept: vertical light lines and a soft four-colour palette that every frame keeps." }, { layout: "full", images: ["tsifra-titles.webp"], caption: "Speaker title: a frosted-glass plate that names the guest without covering the shot." }, { layout: "full", images: ["tsifra-graphics.webp"], caption: "On-screen graphics: big numbers, data dashboards and topic plates in one system." }, { layout: "full", images: ["tsifra-storyboard.webp"], caption: "Opening storyboard: from the SberPro logo through the player interface to the series title." }, { layout: "full", images: ["tsifra-announces.webp"], caption: "Episode announcements: one template for every guest line-up." }, { layout: "half", images: ["tsifra-s2-landing.webp", "page-tsifra-s1.webp"], caption: "Landing pages for both seasons carry the same visual system to the web." }],
     gallery: ['tsifra-s2-cover.webp', 'tsifra-titles.webp', 'tsifra-graphics.webp', 'tsifra-storyboard.webp', 'tsifra-announces.webp', 'tsifra-s2-landing.webp', 'page-tsifra-s1.webp'],
     details: ['tsifra-studio-lamps.webp', 'tsifra-studio-palette.webp'],
     links: [{ label: 'SEASON 1 ↗', href: 'https://sber.pro/special/tsifra-v-dele-episode-1/' }, { label: 'SEASON 2 ↗', href: 'https://sber.pro/special/tsifra-v-dele-2-sezon/' }],
@@ -569,6 +595,7 @@ const caseStudiesKo = {
     intro: '모델링과 AI가 전략 기획을 어떻게 바꾸는지 다룬 반응형 웹 프로젝트입니다. 추상적인 주제를 하나의 읽기 흐름으로 정리했습니다.',
     role: '정보 디자인 · 웹 디자인 · AI 비주얼',
     output: '반응형 랜딩페이지 · 데스크톱·모바일 레이아웃 · 첫 화면과 주요 섹션의 AI 비주얼',
+    blocks: [{ layout: "full", images: ["web-business-architecture.png"], caption: "첫 화면: 추상적인 전략을 하나의 차분한 이미지와 명확한 헤드라인으로." }, { layout: "full", images: ["d-architecture-1.webp"], caption: "AI로 만든 리본 위의 헤드라인: 구조를 시각적 은유로." }, { layout: "full", images: ["d-architecture-2.webp"], caption: "디테일: 메인 비주얼의 빛과 깊이." }],
     details: ['d-architecture-1.webp', 'd-architecture-2.webp'],
     gallery: ['web-business-architecture.png', 'g-arch.webp'],
     story: [
@@ -582,6 +609,7 @@ const caseStudiesKo = {
     intro: 'SberPro와 TAdviser가 함께 진행한 CDTO 역할 연구를 위한 웹 프로젝트입니다.',
     role: '콘텐츠 구조 · 웹 디자인 · AI 메인 비주얼',
     output: '리서치 랜딩페이지 · 반응형 인터페이스 · 첫 화면 비주얼',
+    blocks: [{ layout: "full", images: ["web-cdto.png"], caption: "첫 화면: AI로 만든 유리 비주얼 위에 놓인 연구 타이틀." }, { layout: "full", images: ["d-cdto-1.webp"], caption: "이미지가 된 타이포: 헤드라인이 비주얼 위가 아니라 안에 있습니다." }, { layout: "full", images: ["d-cdto-2.webp"], caption: "유리 디테일: 빛과 재질이 연구의 분위기를 만듭니다." }],
     details: ['d-cdto-1.webp', 'd-cdto-2.webp'],
     gallery: ['web-cdto.png', 'g-cdto.webp'],
     link: 'https://sber.pro/special/portret-cdto/',
@@ -596,6 +624,7 @@ const caseStudiesKo = {
     intro: '기업 승계를 다룬 에디토리얼 디지털 프로젝트입니다.',
     role: '콘텐츠 흐름 · 웹 디자인 · 에디토리얼 레이아웃',
     output: '반응형 에디토리얼 페이지 · 제공된 사진 활용',
+    blocks: [{ layout: "full", images: ["d-succession-1.webp"], caption: "실제 인물이 먼저: 이야기 속 창업자와 후계자가 페이지를 이끕니다." }, { layout: "half", images: ["web-succession.png", "d-succession-3.webp"], caption: "첫 화면과 리드 문단: 사진, 데이터, 텍스트가 하나의 리듬으로." }],
     details: ['d-succession-1.webp', 'd-succession-3.webp'],
     gallery: ['web-succession.png', 'g-succ.webp'],
     link: 'https://sber.pro/generation/',
@@ -610,6 +639,7 @@ const caseStudiesKo = {
     intro: '다양한 영상 포맷을 하나의 제작 원칙, 템플릿, 레퍼런스 체계로 정리한 콘텐츠 시스템입니다.',
     role: '아트 디렉션 · 비주얼 시스템 설계 · 인터랙티브 가이드 · 팀·외부 프로덕션 총괄',
     output: '2023 · 약 6개월 · 영상 제작 시스템 · 재사용 에셋 · 촬영·그래픽·사운드 기준',
+    blocks: [{ layout: "full", images: ["g-video-04.webp"], caption: "가이드 표지: 모든 영상 포맷의 하나의 입구." }, { layout: "full", images: ["g-video-03.webp"], caption: "제품 영상 기준: 클로즈업, 와이드, 혜택, 콜투액션을 미리 정의했습니다." }, { layout: "full", images: ["g-video-01.webp"], caption: "시스템 맵: 포맷, 그래픽, 사운드, 재사용 에셋을 하나의 파일에." }, { layout: "full", images: ["g-video-02.webp"], caption: "디자인 레이어: 바로 재사용할 수 있는 타이틀, 팩샷, 로고 애니메이션." }],
     gallery: ['video-system.webp', 'g-video-04.webp', 'g-video-01.webp', 'g-video-03.webp', 'g-video-02.webp'],
     galleryGrid: true,
     story: [
@@ -623,6 +653,7 @@ const caseStudiesKo = {
     intro: '반복 제작되는 텔레그램 콘텐츠를 위한 비주얼 시스템입니다.',
     role: '비주얼 시스템 설계 · 아트 디렉션 · 문서화',
     output: '배너 레이아웃 · 3D 오브젝트 규칙 · 컬러·재질·조명 원칙',
+    blocks: [{ layout: "full", images: ["d-telegram-guide-1.webp"], caption: "메인 오브젝트: 유리, 금속, 빛이 채널의 룩을 정합니다." }, { layout: "half", images: ["d-telegram-guide-2.webp", "d-telegram-guide-6.webp"], caption: "재질 비율까지 정한 어두운 장면과 밝은 장면, 누구나 반복할 수 있도록." }, { layout: "half", images: ["d-telegram-guide-3.webp", "d-telegram-guide-4.webp"], caption: "시스템으로 만든 게시물: 사진, 3D, 타이포가 한 프레임에." }, { layout: "full", images: ["g-tg-03.webp"], caption: "적용 사례: 주제는 달라도 알아볼 수 있는 하나의 스타일." }],
     details: ['d-telegram-guide-1.webp', 'd-telegram-guide-2.webp', 'd-telegram-guide-3.webp', 'd-telegram-guide-4.webp', 'd-telegram-guide-5.webp', 'd-telegram-guide-6.webp'],
     gallery: ['guide-telegram.png', 'g-tg-01.webp', 'g-tg-02.webp', 'g-tg-03.webp'],
     story: [
@@ -636,6 +667,7 @@ const caseStudiesKo = {
     intro: '내부 팀과 외부 파트너가 같은 기준으로 AI 비즈니스 이미지를 만들 수 있도록 정리한 가이드입니다.',
     role: 'AI 비주얼 디렉션 · 프롬프트 체계 설계 · 이미지 큐레이션',
     output: '프롬프트 구조 · 인물·공간·행동·앵글 기준 · 검수 원칙',
+    blocks: [{ layout: "full", images: ["g-ai-03.webp"], caption: "결과물: 빛, 인물, 공간 규칙에 맞춰 생성한 비즈니스 장면." }, { layout: "full", images: ["g-ai-04.webp"], caption: "같은 규칙, 다른 장면: 제작자가 달라도 일관성 유지." }, { layout: "full", images: ["g-ai-01.webp"], caption: "프롬프트 구조: 각 요소가 왜 필요한지 설명합니다." }, { layout: "full", images: ["g-ai-02.webp"], caption: "변형 기준: 공간, 행동, 카메라 앵글 선택지." }],
     gallery: ['guide-ai-photo.png', 'g-ai-01.webp', 'g-ai-03.webp', 'g-ai-04.webp', 'g-ai-02.webp'],
     story: [
       ['01 / 과제', '즉흥적인 프롬프트에서 일관된 결과로.', 'AI 이미지를 만드는 사람마다 결과물의 품질과 스타일이 달라지는 문제가 있었습니다.'],
@@ -648,6 +680,7 @@ const caseStudiesKo = {
     intro: '빛, 색감, 인물, 공간과 실제 사용 맥락으로 스톡·AI 이미지를 판단하는 에디토리얼 사진 선택 가이드입니다.',
     role: '포토 디렉션 · 이미지 큐레이션 · 문서화',
     output: '선택 기준 · 스타일 레퍼런스 · 적합·부적합 사례',
+    blocks: [{ layout: "full", images: ["g-photo-01.webp"], caption: "개요: 빛, 색, 인물, 공간 네 가지 선택 기준." }, { layout: "half", images: ["g-photo-02.webp", "g-photo-03.webp"], caption: "인물과 기술 이미지 섹션, 적합·부적합 사례와 함께." }],
     gallery: ['guide-photo-selection.png', 'g-photo-01.webp', 'g-photo-02.webp', 'g-photo-03.webp'],
     galleryGrid: true,
     story: [
@@ -661,6 +694,7 @@ const caseStudiesKo = {
     intro: '전략, 리서치, 데이터를 경영진과 주요 이해관계자가 빠르게 이해할 수 있도록 설계한 B2B 프레젠테이션 체계입니다.',
     role: '정보 구조 · 데이터 스토리텔링 · 프레젠테이션 디자인',
     output: '재사용 템플릿 · 레이아웃 규칙 · 내러티브 구조',
+    blocks: [{ layout: "half", images: ["g-deck-01.webp", "g-deck-05.webp"], caption: "전략과 지표: 슬라이드마다 하나의 메시지, 숫자가 주인공." }, { layout: "half", images: ["g-deck-04.webp", "g-deck-07.webp"], caption: "청중에 따라 고르는 어두운 템플릿과 밝은 템플릿." }, { layout: "half", images: ["g-deck-08.webp", "g-deck-10.webp"], caption: "리서치와 성과 자료: 차트와 다이어그램으로 하는 데이터 스토리텔링." }, { layout: "half", images: ["g-deck-03.webp", "g-deck-06.webp"], caption: "같은 그리드로 만든 토론·미디어 슬라이드." }],
     gallery: ['presentation-strategy.png', 'g-deck-01.webp', 'g-deck-05.webp', 'g-deck-04.webp', 'g-deck-07.webp', 'g-deck-08.webp', 'g-deck-10.webp', 'g-deck-03.webp', 'g-deck-06.webp'],
     galleryGrid: true,
     story: [
@@ -674,6 +708,7 @@ const caseStudiesKo = {
     intro: '여러 도시에서 열린 비즈니스 포럼 시리즈를 하나의 비주얼 시스템으로 연결한 프로젝트입니다.',
     role: '아트 디렉션 · 이벤트 아이덴티티 · 영상 프로덕션 총괄 · 팀 리드',
     output: '약 6개월 · 여러 도시 · 방송 패키지 · 인쇄물 · 디지털 캠페인',
+    blocks: [{ layout: "full", images: ["motion-forum.webp"], caption: "키비주얼: 니트 질감의 3D 오브젝트와 유리 링, 포럼 시리즈의 핵심 이미지." }, { layout: "half", images: ["d-forum-1.webp", "d-forum-3.webp"], caption: "질감 디테일과 같은 3D 언어로 만든 방송 카운트다운." }, { layout: "full", images: ["motion-feature.webp"], caption: "방송 패키지: 카운트다운, 휴식 화면, 연사 플레이트, 상품 화면." }, { layout: "half", images: ["d-forum-4.webp", "d-forum-5.webp"], caption: "행사 타이틀과 상품 아이콘: 무대부터 화면까지 하나의 시스템." }],
     details: ['d-forum-1.webp', 'd-forum-4.webp', 'd-forum-3.webp', 'd-forum-5.webp', 'd-forum-6.webp'],
     gallery: ['motion-forum.webp', 'g-forum-kv.webp'],
     link: 'https://www.behance.net/gallery/180906977/Promo-for-live-event',
@@ -688,6 +723,7 @@ const caseStudiesKo = {
     intro: 'SberBusiness 신용카드를 위한 3D 프로모션 영상입니다.',
     role: '크리에이티브 리드 · 콘셉트·비주얼 디렉션',
     output: '3D 프로모션 영상 · 캠페인 프레임 · Behance 조회수 5K+ · 좋아요 320+',
+    blocks: [{ layout: "full", images: ["motion-credit-card.png"], caption: "3D 영상의 프레임. 전체 영상은 Behance에서 볼 수 있습니다." }],
     gallery: ['motion-credit-card.png'],
     link: 'https://www.behance.net/gallery/180911795/SberBusiness-Credit-Card',
     story: [
@@ -701,6 +737,7 @@ const caseStudiesKo = {
     intro: 'SberTreasury 서비스를 위한 프로모션 영상입니다.',
     role: '크리에이티브 디렉션',
     output: '프로모션 영상 · 비주얼·모션 디렉션 · Behance 조회수 7K+ · 좋아요 850',
+    blocks: [{ layout: "full", images: ["motion-treasury.png"], caption: "영상의 프레임. 전체 영상은 Behance에서 볼 수 있습니다." }],
     gallery: ['motion-treasury.png'],
     link: 'https://www.behance.net/gallery/197925245/SberTreasury-promotional-video',
     story: [
@@ -714,6 +751,7 @@ const caseStudiesKo = {
     intro: 'Sber Business Spasibo를 위한 브랜드 모션 프로젝트입니다.',
     role: '크리에이티브 디렉션',
     output: '브랜드 프로모션 영상 · 모션 디렉션 · Behance 조회수 9.8K · 좋아요 1,000+',
+    blocks: [{ layout: "full", images: ["motion-spasibo.png"], caption: "영상의 프레임. 전체 영상은 Behance에서 볼 수 있습니다." }],
     gallery: ['motion-spasibo.png'],
     link: 'https://www.behance.net/gallery/199125553/Sber-Business-Spasibo',
     story: [
@@ -727,6 +765,7 @@ const caseStudiesKo = {
     intro: '법인 대상 모기지 대출 상품을 위한 3D 프로모션 영상입니다.',
     role: '클라이언트 측 큐레이션',
     output: '3D 프로모션 영상 · 클라이언트 측 크리에이티브 리뷰',
+    blocks: [{ layout: "full", images: ["motion-mortgage.png"], caption: "3D 영상의 프레임. 전체 영상은 Behance에서 볼 수 있습니다." }],
     gallery: ['motion-mortgage.png'],
     link: 'https://www.behance.net/gallery/206036515/SBER-Mortgage-loans-for-organisations',
     story: [
@@ -740,6 +779,7 @@ const caseStudiesKo = {
     intro: '러시아 금융 규제 115-FZ를 설명하는 9편의 교육 영상 시리즈입니다.',
     role: '아트 디렉션 · 촬영팀 선정 · 현장 디렉션 · 영상 그래픽 디자인',
     output: '영상 9편 · 콘셉트 · 스토리보드 · 촬영 · 그래픽 · 후반 제작',
+    blocks: [{ layout: "full", images: ["g-115-final.webp"], caption: "최종 프레임: 진행자 위에 놓인 짧은 타이포 메시지, 장면마다 하나의 메시지." }, { layout: "half", images: ["d-law-115-1.webp", "d-law-115-2.webp"], caption: "스토리보드: 촬영 전 모든 장면을 구도와 자막 위치까지 스케치했습니다." }, { layout: "full", images: ["g-115-concept.webp"], caption: "콘셉트 보드: 3D 오브젝트, 빛, 타이틀이 함께 작동하는 방식." }, { layout: "half", images: ["d-law-115-3.webp", "d-law-115-4.webp"], caption: "그래픽 오브젝트와 타이틀 프레임이 9편 내내 같은 청록 팔레트를 공유합니다." }, { layout: "full", images: ["g-115-process.webp"], caption: "제작 보드: 스토리보드, 3D, 팔레트, 최종 프레임을 팀을 위해 한곳에." }],
     details: ['d-law-115-1.webp', 'd-law-115-2.webp', 'd-law-115-3.webp', 'd-law-115-4.webp'],
     gallery: ['motion-115.webp', 'g-115-concept.webp', 'g-115-process.webp', 'g-115-final.webp'],
     link: 'https://sberbusiness.live/spetsproekty/video-115-fz',
@@ -755,6 +795,7 @@ const caseStudiesKo = {
     intro: '한국 시장을 위한 B2B·에디토리얼·라이프스타일·여행 AI 포토그래피 시리즈입니다. 비주얼 방향을 먼저 정하고, 프롬프트는 마지막에 씁니다.',
     role: '콘셉트 · 비주얼 디렉션 · 프롬프트 디렉션 · 큐레이션',
     output: '이미지 시리즈 · 인물·조명·카메라 기준 · 반복 가능한 디렉션 체계',
+    blocks: [{ layout: "full", images: ["korea-ai-office.webp"], caption: "오피스 장면: 자연광, 실제 같은 제스처, 현실적인 한국 업무 공간." }, { layout: "half", images: ["korea-ai-portrait-01.webp", "korea-ai-portrait-03.webp"], caption: "인물: 프롬프트 전에 캐릭터, 의상, 시선을 먼저 정합니다." }, { layout: "half", images: ["korea-ai-team.webp", "korea-ai-travel.webp"], caption: "같은 디렉션 규칙으로 만든 팀 장면과 여행 장면." }, { layout: "half", images: ["korea-ai-editorial.webp", "korea-ai-portrait-04.webp"], caption: "에디토리얼 프레임: 빛과 프레이밍이 이야기를 만듭니다." }],
     gallery: ['korea-ai-office.webp', 'korea-ai-team.webp', 'korea-ai-editorial.webp', 'korea-ai-travel.webp', 'korea-ai-portrait-01.webp', 'korea-ai-portrait-02.webp', 'korea-ai-portrait-03.webp', 'korea-ai-portrait-04.webp'],
     story: [
       ['01 / 아이디어', '이미지보다 이유를 먼저.', '누가 등장하는지, 어떤 상황에 있는지, 보는 사람이 무엇을 느껴야 하는지부터 정합니다. 인물마다 연령, 직업, 스타일, 의상과 태도를 설정합니다.'],
@@ -768,6 +809,7 @@ const caseStudiesKo = {
     intro: '뷰티, 음료, 테크, 리빙 제품을 위한 콘셉트 캠페인 이미지입니다. 제품의 형태를 지키면서 AI 비주얼이 어디까지 갈 수 있는지 실험했습니다.',
     role: '콘셉트 · 아트 디렉션 · AI 비주얼 · 큐레이션',
     output: '캠페인 프레임 12장 · 제품 형태 유지 · 빛과 재질 연구',
+    blocks: [{ layout: "half", images: ["concept-product-05.webp", "concept-product-01.webp"], caption: "프레임마다 하나의 아이디어: 속도, 질감, 고요함." }, { layout: "half", images: ["concept-product-11.webp", "concept-product-12.webp"], caption: "장면 안에서도 제품의 실제 형태와 라벨을 유지합니다." }, { layout: "half", images: ["concept-product-04.webp", "concept-product-09.webp"], caption: "뷰티와 테크를 위한 빛과 재질 연구." }],
     gallery: ['concept-product-05.webp', 'concept-product-01.webp', 'concept-product-11.webp', 'concept-product-12.webp', 'concept-product-04.webp', 'concept-product-09.webp', 'concept-product-03.webp', 'concept-product-10.webp'],
     story: [
       ['01 / 아이디어', '제품 하나, 메시지 하나.', '보기 좋은 그림이 아니라 하나의 캠페인 메시지에서 출발했습니다.'],
@@ -780,6 +822,7 @@ const caseStudiesKo = {
     intro: '여행자가 한국에서의 첫 24시간을 헤매지 않도록 만든 모바일 퍼스트 가이드입니다. 제 브랜드 ANU로 영어권 여행자를 위해 출시했습니다.',
     role: '리서치 · 콘텐츠 전략 · UX 라이팅 · 비주얼 아이덴티티 · 출시',
     output: '인터랙티브 Figma 가이드 · 클릭형 PDF · Notion 버전',
+    blocks: [{ layout: "full", images: ["anu-day1-final.webp"], caption: "제품 페이지: 한국에 도착한 여행자를 위한 첫날 경로." }, { layout: "full", images: ["anu-day1.webp"], caption: "가이드 내부: 글 대신 단계별 경로." }, { layout: "full", images: ["anu-day1-design.webp"], caption: "모바일 퍼스트 가이드의 디자인 시스템." }],
     link: 'https://anukorea.gumroad.com/l/day1',
     gallery: ['anu-day1.webp', 'anu-day1-design.webp'],
     story: [
@@ -793,6 +836,7 @@ const caseStudiesKo = {
     intro: "AI가 비즈니스 과제를 어떻게 해결하는지 데이터 스토리텔링과 인터랙티브 테스트로 보여주는 웹 프로젝트입니다.",
     role: "데이터 스토리텔링 · 인터랙티브 테스트 · 웹 디자인",
     output: "공개 웹페이지 · 인터랙티브 테스트 · 반응형 레이아웃",
+    blocks: [{ layout: "full", images: ["page-growth.webp"], caption: "공개된 페이지: sber.pro에 게시된 첫 화면 그대로." }],
     link: 'https://sber.pro/special/stsenarii-rosta/',
     gallery: ['page-growth.webp'],
     story: [
@@ -806,6 +850,7 @@ const caseStudiesKo = {
     intro: "정보 데이터베이스를 실제로 쓰는 도구로 바꾼 GigaChat 프롬프트 라이브러리입니다.",
     role: "콘텐츠 구조 · 인터랙티브 도구 · 웹 디자인",
     output: "공개 인터랙티브 도구 · 반응형 인터페이스",
+    blocks: [{ layout: "full", images: ["page-prompts.webp"], caption: "공개된 페이지: sber.pro에 게시된 첫 화면 그대로." }],
     link: 'https://sber.pro/special/biblioteka-promptov-dlya-gigachat/',
     gallery: ['page-prompts.webp'],
     story: [
@@ -819,6 +864,7 @@ const caseStudiesKo = {
     intro: "디지털 비즈니스 전환을 다루는 컨퍼런스 SberPro Tech 2026의 디지털 경험입니다.",
     role: "콘텐츠 구조 · 웹 디자인 · 이벤트 커뮤니케이션",
     output: "공개 이벤트 웹사이트 · 반응형 레이아웃",
+    blocks: [{ layout: "full", images: ["page-tech2026.webp"], caption: "공개된 페이지: sber.pro에 게시된 첫 화면 그대로." }],
     link: 'https://sber.pro/events/sberprotech-2026-online/',
     gallery: ['page-tech2026.webp'],
     story: [
@@ -832,6 +878,7 @@ const caseStudiesKo = {
     intro: "사람과 AI의 상호작용을 어떻게 설계할지 다룬 에디토리얼 디지털 경험입니다.",
     role: "정보 구조 · 에디토리얼 디자인 · 웹 디자인",
     output: "공개 에디토리얼 페이지 · 반응형 레이아웃",
+    blocks: [{ layout: "full", images: ["page-human-ai.webp"], caption: "공개된 페이지: sber.pro에 게시된 첫 화면 그대로." }],
     link: 'https://sber.pro/special/kak-proektirovat-vzaimodeistvie-cheloveka-i-ii/',
     gallery: ['page-human-ai.webp'],
     story: [
@@ -845,6 +892,7 @@ const caseStudiesKo = {
     intro: "새로운 AI 직무와 리더가 하이브리드 팀을 이끄는 방법을 다룬 리서치 프로젝트입니다.",
     role: "에디토리얼 디자인 · 데이터 시각화 · 인터랙티브 테스트",
     output: "공개 리서치 페이지 · 데이터 그래픽 · 인터랙티브 테스트",
+    blocks: [{ layout: "full", images: ["page-ai-roles.webp"], caption: "공개된 페이지: sber.pro에 게시된 첫 화면 그대로." }],
     link: 'https://sber.pro/special/novie-ii-professii-kak-rukovoditelyu-upravlyat-gibridnimi-komandami/',
     gallery: ['page-ai-roles.webp'],
     story: [
@@ -858,6 +906,7 @@ const caseStudiesKo = {
     intro: "명의 계좌 기반 결제 플랫폼 Sber 안전 거래 서비스의 제품 페이지입니다.",
     role: "제품 스토리텔링 · 웹 디자인 · 핀테크",
     output: "공개 제품 페이지 · 반응형 레이아웃",
+    blocks: [{ layout: "full", images: ["page-safe-deals.webp"], caption: "공개된 페이지: sber.pro에 게시된 첫 화면 그대로." }],
     link: 'https://sber.pro/special/servis-bezopasnie-sdelki-sbera/',
     gallery: ['page-safe-deals.webp'],
     story: [
@@ -871,6 +920,7 @@ const caseStudiesKo = {
     intro: "고객을 파트너로 바라보는 관점을 다룬 인터랙티브 스토리, 신뢰 구축 도구입니다.",
     role: "인터랙티브 스토리 · 콘텐츠 구조 · 웹 디자인",
     output: "공개 인터랙티브 페이지 · 반응형 레이아웃",
+    blocks: [{ layout: "full", images: ["page-trust.webp"], caption: "공개된 페이지: sber.pro에 게시된 첫 화면 그대로." }],
     link: 'https://sber.pro/special/konstruktor-doveriya/',
     gallery: ['page-trust.webp'],
     story: [
@@ -884,6 +934,7 @@ const caseStudiesKo = {
     intro: "기후·사회 적응을 위한 AI 솔루션을 소개하는 B2B 페이지입니다.",
     role: "모듈형 콘텐츠 · B2B 제품 페이지 · 웹 디자인",
     output: "공개 B2B 페이지 · 모듈형 레이아웃",
+    blocks: [{ layout: "full", images: ["page-sustainability.webp"], caption: "공개된 페이지: sber.pro에 게시된 첫 화면 그대로." }],
     link: 'https://sber.pro/special/ii-resheniya-dlya-ustoichivogo-razvitiya/',
     gallery: ['page-sustainability.webp'],
     story: [
@@ -923,6 +974,7 @@ const caseStudiesKo = {
     intro: "기술과 AI가 대기업을 어떻게 바꾸는지 다룬 SberPro의 2개 시즌 영상 시리즈입니다. 스튜디오 세트부터 웹사이트까지 전 과정을 아트 디렉팅했습니다.",
     role: "아트 디렉션 · 스튜디오 디자인 · 현장 디렉션 · 오프닝 스토리보드 · 영상 그래픽 · 웹·배너",
     output: "시즌 2개 · 스튜디오 세트 · 오프닝 · 전 에피소드 그래픽 · 랜딩페이지 · 공지 배너",
+    blocks: [{ layout: "full", images: ["tsifra-s2-cover.webp"], caption: "시즌 2 랜딩: 스튜디오 테이블과 에피소드 속 인용문으로 만든 첫 화면." }, { layout: "half", images: ["tsifra-studio-lamps.webp", "tsifra-studio-palette.webp"], caption: "스튜디오 콘셉트: 세로 조명 라인과 부드러운 4색 팔레트가 모든 장면을 하나로 묶습니다." }, { layout: "full", images: ["tsifra-titles.webp"], caption: "출연자 자막: 화면을 가리지 않는 반투명 유리 플레이트." }, { layout: "full", images: ["tsifra-graphics.webp"], caption: "화면 그래픽: 큰 숫자, 데이터 대시보드, 주제 플레이트가 하나의 시스템으로." }, { layout: "full", images: ["tsifra-storyboard.webp"], caption: "오프닝 스토리보드: SberPro 로고에서 플레이어 인터페이스를 거쳐 시리즈 타이틀까지." }, { layout: "full", images: ["tsifra-announces.webp"], caption: "에피소드 공지: 출연진이 바뀌어도 하나의 템플릿." }, { layout: "half", images: ["tsifra-s2-landing.webp", "page-tsifra-s1.webp"], caption: "두 시즌의 랜딩페이지가 같은 비주얼 시스템을 웹으로 이어갑니다." }],
     gallery: ['tsifra-s2-cover.webp', 'tsifra-titles.webp', 'tsifra-graphics.webp', 'tsifra-storyboard.webp', 'tsifra-announces.webp', 'tsifra-s2-landing.webp', 'page-tsifra-s1.webp'],
     details: ['tsifra-studio-lamps.webp', 'tsifra-studio-palette.webp'],
     links: [{ label: '시즌 1 ↗', href: 'https://sber.pro/special/tsifra-v-dele-episode-1/' }, { label: '시즌 2 ↗', href: 'https://sber.pro/special/tsifra-v-dele-2-sezon/' }],
@@ -983,8 +1035,37 @@ function openProjectCase(card) {
       img.loading = 'lazy';
       return img;
     }));
-    casePanelGallery.hidden = shots.length === 0;
+    casePanelGallery.hidden = shots.length === 0 || Boolean(data.blocks && data.blocks.length);
     casePanelGallery.classList.toggle('is-grid', Boolean(data.galleryGrid));
+  }
+
+  const feed = document.querySelector('.case-panel__feed');
+  const blocks = data.blocks || [];
+  if (feed) {
+    feed.replaceChildren(...blocks.map((block, index) => {
+      const figure = document.createElement('figure');
+      figure.className = `case-block case-block--${block.layout}`;
+      const media = document.createElement('div');
+      media.className = 'case-block__media';
+      block.images.forEach((file) => {
+        const img = new Image();
+        img.src = assetBase + file;
+        img.alt = block.caption;
+        img.loading = 'lazy';
+        media.append(img);
+      });
+      const caption = document.createElement('figcaption');
+      const num = document.createElement('span');
+      num.textContent = String(index + 1).padStart(2, '0');
+      caption.append(num, document.createTextNode(block.caption));
+      figure.append(media, caption);
+      return figure;
+    }));
+    feed.hidden = blocks.length === 0;
+  }
+  if (blocks.length) {
+    if (casePanelGallery) casePanelGallery.hidden = true;
+    if (casePanelDetails) casePanelDetails.hidden = true;
   }
 
   if (casePanelDetails) {
@@ -999,7 +1080,7 @@ function openProjectCase(card) {
       });
       return img;
     }));
-    casePanelDetails.hidden = crops.length === 0;
+    casePanelDetails.hidden = crops.length === 0 || Boolean(data.blocks && data.blocks.length);
   }
 
   document.querySelectorAll('.case-panel__link--extra').forEach((node) => node.remove());
@@ -1028,6 +1109,7 @@ function openProjectCase(card) {
 
   lastCaseCard = card;
   categoriesSection.classList.add('is-case-open');
+  root.classList.add('case-open');
   casePanel.classList.add('is-open');
   casePanel.setAttribute('aria-hidden', 'false');
   casePanel.removeAttribute('inert');
@@ -1039,6 +1121,7 @@ function openProjectCase(card) {
 function closeProjectCase({ restoreFocus = true } = {}) {
   if (!casePanel || !categoriesSection) return;
   categoriesSection.classList.remove('is-case-open');
+  root.classList.remove('case-open');
   casePanel.classList.remove('is-open');
   casePanel.setAttribute('aria-hidden', 'true');
   casePanel.setAttribute('inert', '');

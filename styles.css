@@ -1449,6 +1449,77 @@ html[lang="ko"] .project-grid .project-card h3 { letter-spacing: -.02em; }
 
 .case-panel__link--extra { margin-left: 28px; }
 
+/* ---- v24: Behance-style project view ---- */
+.case-panel {
+  width: min(1120px, 88vw);
+  min-width: 0;
+  box-shadow: -40px 0 120px rgba(0,0,0,.55);
+}
+.categories.is-case-open {
+  grid-template-columns: minmax(190px, 21vw) minmax(0, 1fr);
+  gap: 12px;
+  padding-right: 12px;
+}
+.categories.is-case-open .project-index {
+  padding-right: revert;
+  padding-left: revert;
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+html.case-open body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(4, 4, 5, .62);
+  pointer-events: none;
+}
+.case-panel__scroll { padding-left: clamp(20px, 4.2vw, 64px); padding-right: clamp(20px, 4.2vw, 64px); }
+.case-panel h2 { max-width: 16ch; }
+.case-panel__intro { max-width: 62ch; }
+.case-panel__story {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+.case-panel__feed { display: grid; gap: 48px; margin: 64px 0 0; }
+.case-panel__feed[hidden] { display: none; }
+.case-block { margin: 0; }
+.case-block__media { display: grid; gap: 8px; }
+.case-block--half .case-block__media { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.case-block img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+  background: #151516;
+}
+.case-block figcaption {
+  display: flex;
+  gap: 16px;
+  max-width: 680px;
+  margin-top: 14px;
+  color: var(--grey);
+  font-size: 13px;
+  line-height: 1.55;
+}
+.case-block figcaption span {
+  flex: none;
+  padding-top: 2px;
+  color: var(--white);
+  font-size: 10px;
+  letter-spacing: .14em;
+}
+@media (max-width: 800px) {
+  .case-panel { width: 100vw; }
+  .case-panel__story { grid-template-columns: 1fr; gap: 0; }
+  .case-panel__feed { gap: 36px; margin-top: 44px; }
+}
+@media (max-width: 540px) {
+  .case-block--half .case-block__media { grid-template-columns: 1fr; }
+}
+
 @keyframes reveal {
   to { opacity: 1; transform: translateY(0) scale(1); }
 }
