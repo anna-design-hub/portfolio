@@ -129,6 +129,22 @@ KOREA_NOTE = ('Concept work, not client commissions — made to show how I would
 
 COVERS = {'mortgage': 'cover-mortgage.webp', 'credit-card': 'cover-credit-card.webp', 'spasibo': 'cover-spasibo.webp', 'law-115': 'cover-law-115.webp', 'ai-photo-guide': 'cover-ai-photo-guide.webp', 'succession': 'cover-succession.webp', 'architecture': 'cover-architecture.webp', 'cdto': 'cover-cdto.webp', 'photo-guide': 'cover-photo-guide.webp', 'presentation': 'cover-presentation.webp', 'forum': 'cover-forum.webp', 'treasury': 'cover-treasury.webp', 'telegram-guide': 'cover-telegram-guide.webp', 'video-system': 'cover-video-system.webp'}
 
+ANIM = {'video-system': 'anim-video-system.mp4', 'photo-guide': 'anim-photo-guide.mp4', 'law-115': 'anim-law-115.mp4',
+        'succession': 'anim-succession.mp4', 'ai-photo-guide': 'anim-ai-photo-guide.mp4'}
+
+LIVE_KEYS = {'stsenarii-rosta': 'live-growth', 'biblioteka-promptov': 'live-prompts', 'sberprotech-2026': 'live-tech2026',
+             'vzaimodeistvie-cheloveka': 'live-human-ai', 'novie-ii-professii': 'live-ai-roles',
+             'bezopasnie-sdelki': 'live-safe-deals', 'konstruktor-doveriya': 'live-trust',
+             'ustoichivogo-razvitiya': 'live-sustainability', 'tsifra-v-dele-episode-1': 'live-tsifra-s1',
+             'tsifra-v-dele-2-sezon': 'live-tsifra-s2'}
+
+
+def live_key(url):
+    for frag, key in LIVE_KEYS.items():
+        if frag in url:
+            return key
+    raise KeyError(url)
+
 
 def build_feed(lang):
     ko = lang == 'ko'
@@ -149,11 +165,15 @@ def build_feed(lang):
                 img = COVERS[ref]
             meta = f'<div class="project-card__meta"><h3>{title}</h3><p class="project-card__tags">{tags}</p></div>'
             pic = f'<img src="{a}{img}" alt="{title}" loading="lazy" />'
+            key = ref if kind == 'case' else live_key(ref)
+            if key in ANIM:
+                pic = (f'<video src="{a}{ANIM[key]}" poster="{a}{img}" muted loop playsinline autoplay preload="metadata" '
+                       f'aria-label="{title}"></video>')
             if kind == 'case':
-                out.append(f'            <article class="project-card project-card--{shape}" data-case="{ref}" tabindex="0" style="--card-index: {i}">{meta}{pic}</article>')
+                out.append(f'            <article class="project-card project-card--{shape}" data-case="{key}" tabindex="0" style="--card-index: {i}">{meta}{pic}</article>')
             else:
-                live = '<span class="project-card__live">LIVE ↗</span>'
-                out.append(f'            <a class="project-card project-card--{shape} project-card--live" href="{ref}" target="_blank" rel="noreferrer" style="--card-index: {i}">{meta.replace("</h3>", "</h3>" + live, 1)}{pic}</a>')
+                live = '<span class="project-card__live">LIVE</span>'
+                out.append(f'            <article class="project-card project-card--{shape} project-card--live" data-case="{key}" tabindex="0" style="--card-index: {i}">{meta.replace("</p></div>", live + "</p></div>", 1)}{pic}</article>')
         out.append('          </div>')
         out.append('        </article>')
         out.append('')

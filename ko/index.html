@@ -15,7 +15,7 @@
     <link rel="alternate" hreflang="en" href="https://anna-design-hub.github.io/portfolio/" />
     <link rel="alternate" hreflang="ko" href="https://anna-design-hub.github.io/portfolio/ko/" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-    <link rel="stylesheet" href="../styles.css?v=21" />
+    <link rel="stylesheet" href="../styles.css?v=22" />
   </head>
   <body>
     <div class="page-loader" aria-hidden="true">
@@ -39,9 +39,9 @@
             <a href="../" lang="en" hreflang="en">EN</a>
             <a href="./" lang="ko" hreflang="ko" aria-current="page">KO</a>
           </nav>
-          <button class="sound" type="button" aria-pressed="false" aria-label="Enable sound design">
+          <button class="sound" type="button" aria-pressed="true" aria-label="Disable sound design">
             <span class="sound__dot" aria-hidden="true"></span>
-            <span class="sound__label">SOUND OFF</span>
+            <span class="sound__label">SOUND ON</span>
           </button>
         </div>
       </header>
@@ -124,7 +124,7 @@
 
     <section class="categories" id="categories" aria-label="Portfolio categories">
       <aside class="project-index" aria-label="Project index">
-        <a class="project-index__mark" href="#top">ANNA KUZINA</a>
+        <a class="project-index__mark" href="#top">ANNA KUZINA<span>ART DIRECTOR · KOREA</span></a>
         <nav class="project-index__nav" aria-label="Category index">
 <!-- NAV:START -->
           <a class="is-active" href="#category-art" data-description="아트 디렉션을 맡은 행사, 영상 시리즈, 프로모션 영상."><span>ART DIRECTION &amp; MOTION</span><b>01</b></a>
@@ -142,12 +142,12 @@
           <header class="category-panel__header"><h2>ART DIRECTION &amp; MOTION</h2><span>01</span></header>
           <figure class="project-feature" tabindex="0"><img src="../assets/cover-forum.webp" alt="SberBusiness Forums 2023 cover" /></figure>
           <div class="project-grid" aria-label="ART DIRECTION &amp; MOTION">
-            <article class="project-card project-card--portrait" data-case="law-115" tabindex="0" style="--card-index: 0"><div class="project-card__meta"><h3>115-FZ 교육 영상 시리즈</h3><p class="project-card__tags">9편 · 현장 디렉션</p></div><img src="../assets/cover-law-115.webp" alt="115-FZ 교육 영상 시리즈" loading="lazy" /></article>
+            <article class="project-card project-card--portrait" data-case="law-115" tabindex="0" style="--card-index: 0"><div class="project-card__meta"><h3>115-FZ 교육 영상 시리즈</h3><p class="project-card__tags">9편 · 현장 디렉션</p></div><video src="../assets/anim-law-115.mp4" poster="../assets/cover-law-115.webp" muted loop playsinline autoplay preload="metadata" aria-label="115-FZ 교육 영상 시리즈"></video></article>
             <article class="project-card project-card--landscape" data-case="forum" tabindex="0" style="--card-index: 1"><div class="project-card__meta"><h3>SberBusiness 포럼 2023</h3><p class="project-card__tags">행사 아이덴티티 · 방송 그래픽</p></div><img src="../assets/cover-forum.webp" alt="SberBusiness 포럼 2023" loading="lazy" /></article>
             <article class="project-card project-card--portrait" data-case="spasibo" tabindex="0" style="--card-index: 2"><div class="project-card__meta"><h3>Sber Business Spasibo</h3><p class="project-card__tags">브랜드 모션 · 크리에이티브 디렉션</p></div><img src="../assets/cover-spasibo.webp" alt="Sber Business Spasibo" loading="lazy" /></article>
             <article class="project-card project-card--landscape" data-case="treasury" tabindex="0" style="--card-index: 3"><div class="project-card__meta"><h3>SberTreasury</h3><p class="project-card__tags">프로모션 영상 · 크리에이티브 디렉션</p></div><img src="../assets/cover-treasury.webp" alt="SberTreasury" loading="lazy" /></article>
-            <a class="project-card project-card--landscape project-card--live" href="https://sber.pro/special/tsifra-v-dele-2-sezon/" target="_blank" rel="noreferrer" style="--card-index: 4"><div class="project-card__meta"><h3>Цифра в деле · 시즌 2</h3><span class="project-card__live">LIVE ↗</span><p class="project-card__tags">영상 시리즈 · 아트 디렉션</p></div><img src="../assets/cover-live-tsifra-s2.webp" alt="Цифра в деле · 시즌 2" loading="lazy" /></a>
-            <a class="project-card project-card--landscape project-card--live" href="https://sber.pro/special/tsifra-v-dele-episode-1/" target="_blank" rel="noreferrer" style="--card-index: 5"><div class="project-card__meta"><h3>Цифра в деле · 시즌 1</h3><span class="project-card__live">LIVE ↗</span><p class="project-card__tags">영상 팟캐스트 · 아트 디렉션</p></div><img src="../assets/cover-live-tsifra-s1.webp" alt="Цифра в деле · 시즌 1" loading="lazy" /></a>
+            <article class="project-card project-card--landscape project-card--live" data-case="live-tsifra-s2" tabindex="0" style="--card-index: 4"><div class="project-card__meta"><h3>Цифра в деле · 시즌 2</h3><p class="project-card__tags">영상 시리즈 · 아트 디렉션<span class="project-card__live">LIVE</span></p></div><img src="../assets/cover-live-tsifra-s2.webp" alt="Цифра в деле · 시즌 2" loading="lazy" /></article>
+            <article class="project-card project-card--landscape project-card--live" data-case="live-tsifra-s1" tabindex="0" style="--card-index: 5"><div class="project-card__meta"><h3>Цифра в деле · 시즌 1</h3><p class="project-card__tags">영상 팟캐스트 · 아트 디렉션<span class="project-card__live">LIVE</span></p></div><img src="../assets/cover-live-tsifra-s1.webp" alt="Цифра в деле · 시즌 1" loading="lazy" /></article>
             <article class="project-card project-card--portrait" data-case="credit-card" tabindex="0" style="--card-index: 6"><div class="project-card__meta"><h3>SberBusiness 신용카드</h3><p class="project-card__tags">3D 영상 · 크리에이티브 리드</p></div><img src="../assets/cover-credit-card.webp" alt="SberBusiness 신용카드" loading="lazy" /></article>
             <article class="project-card project-card--landscape" data-case="mortgage" tabindex="0" style="--card-index: 7"><div class="project-card__meta"><h3>법인 모기지 대출</h3><p class="project-card__tags">3D 영상 · 클라이언트 측 큐레이션</p></div><img src="../assets/cover-mortgage.webp" alt="법인 모기지 대출" loading="lazy" /></article>
           </div>
@@ -159,15 +159,15 @@
           <div class="project-grid" aria-label="DIGITAL / WEB">
             <article class="project-card project-card--landscape" data-case="cdto" tabindex="0" style="--card-index: 0"><div class="project-card__meta"><h3>CDTO 역할 연구</h3><p class="project-card__tags">리서치 · 데이터 · 웹</p></div><img src="../assets/cover-cdto.webp" alt="CDTO 역할 연구" loading="lazy" /></article>
             <article class="project-card project-card--portrait" data-case="architecture" tabindex="0" style="--card-index: 1"><div class="project-card__meta"><h3>미래 비즈니스 설계</h3><p class="project-card__tags">정보 디자인 · 웹 · AI 비주얼</p></div><img src="../assets/cover-architecture.webp" alt="미래 비즈니스 설계" loading="lazy" /></article>
-            <a class="project-card project-card--landscape project-card--live" href="https://sber.pro/special/biblioteka-promptov-dlya-gigachat/" target="_blank" rel="noreferrer" style="--card-index: 2"><div class="project-card__meta"><h3>GigaChat 프롬프트 라이브러리</h3><span class="project-card__live">LIVE ↗</span><p class="project-card__tags">인터랙티브 도구 · 웹</p></div><img src="../assets/cover-live-prompts.webp" alt="GigaChat 프롬프트 라이브러리" loading="lazy" /></a>
-            <article class="project-card project-card--portrait" data-case="succession" tabindex="0" style="--card-index: 3"><div class="project-card__meta"><h3>세대: 가업 승계 이야기</h3><p class="project-card__tags">에디토리얼 · 사진 · 웹</p></div><img src="../assets/cover-succession.webp" alt="세대: 가업 승계 이야기" loading="lazy" /></article>
-            <a class="project-card project-card--landscape project-card--live" href="https://sber.pro/special/stsenarii-rosta/" target="_blank" rel="noreferrer" style="--card-index: 4"><div class="project-card__meta"><h3>성장 시나리오</h3><span class="project-card__live">LIVE ↗</span><p class="project-card__tags">데이터 스토리 · 인터랙티브 테스트</p></div><img src="../assets/cover-live-growth.webp" alt="성장 시나리오" loading="lazy" /></a>
-            <a class="project-card project-card--landscape project-card--live" href="https://sber.pro/special/novie-ii-professii-kak-rukovoditelyu-upravlyat-gibridnimi-komandami/" target="_blank" rel="noreferrer" style="--card-index: 5"><div class="project-card__meta"><h3>새로운 AI 직무와 하이브리드 팀</h3><span class="project-card__live">LIVE ↗</span><p class="project-card__tags">에디토리얼 · 데이터 시각화 · 테스트</p></div><img src="../assets/cover-live-ai-roles.webp" alt="새로운 AI 직무와 하이브리드 팀" loading="lazy" /></a>
-            <a class="project-card project-card--landscape project-card--live" href="https://sber.pro/special/kak-proektirovat-vzaimodeistvie-cheloveka-i-ii/" target="_blank" rel="noreferrer" style="--card-index: 6"><div class="project-card__meta"><h3>인간과 AI의 상호작용 설계</h3><span class="project-card__live">LIVE ↗</span><p class="project-card__tags">에디토리얼 · 웹</p></div><img src="../assets/cover-live-human-ai.webp" alt="인간과 AI의 상호작용 설계" loading="lazy" /></a>
-            <a class="project-card project-card--landscape project-card--live" href="https://sber.pro/events/sberprotech-2026-online/" target="_blank" rel="noreferrer" style="--card-index: 7"><div class="project-card__meta"><h3>SberPro Tech 2026</h3><span class="project-card__live">LIVE ↗</span><p class="project-card__tags">이벤트 · 웹</p></div><img src="../assets/cover-live-tech2026.webp" alt="SberPro Tech 2026" loading="lazy" /></a>
-            <a class="project-card project-card--landscape project-card--live" href="https://sber.pro/special/servis-bezopasnie-sdelki-sbera/" target="_blank" rel="noreferrer" style="--card-index: 8"><div class="project-card__meta"><h3>Sber 안전 거래 서비스</h3><span class="project-card__live">LIVE ↗</span><p class="project-card__tags">제품 스토리 · 핀테크</p></div><img src="../assets/cover-live-safe-deals.webp" alt="Sber 안전 거래 서비스" loading="lazy" /></a>
-            <a class="project-card project-card--landscape project-card--live" href="https://sber.pro/special/konstruktor-doveriya/" target="_blank" rel="noreferrer" style="--card-index: 9"><div class="project-card__meta"><h3>신뢰 구축 도구</h3><span class="project-card__live">LIVE ↗</span><p class="project-card__tags">인터랙티브 스토리 · 웹</p></div><img src="../assets/cover-live-trust.webp" alt="신뢰 구축 도구" loading="lazy" /></a>
-            <a class="project-card project-card--landscape project-card--live" href="https://sber.pro/special/ii-resheniya-dlya-ustoichivogo-razvitiya/" target="_blank" rel="noreferrer" style="--card-index: 10"><div class="project-card__meta"><h3>지속가능한 발전을 위한 AI</h3><span class="project-card__live">LIVE ↗</span><p class="project-card__tags">B2B 제품 페이지 · 모듈형</p></div><img src="../assets/cover-live-sustainability.webp" alt="지속가능한 발전을 위한 AI" loading="lazy" /></a>
+            <article class="project-card project-card--landscape project-card--live" data-case="live-prompts" tabindex="0" style="--card-index: 2"><div class="project-card__meta"><h3>GigaChat 프롬프트 라이브러리</h3><p class="project-card__tags">인터랙티브 도구 · 웹<span class="project-card__live">LIVE</span></p></div><img src="../assets/cover-live-prompts.webp" alt="GigaChat 프롬프트 라이브러리" loading="lazy" /></article>
+            <article class="project-card project-card--portrait" data-case="succession" tabindex="0" style="--card-index: 3"><div class="project-card__meta"><h3>세대: 가업 승계 이야기</h3><p class="project-card__tags">에디토리얼 · 사진 · 웹</p></div><video src="../assets/anim-succession.mp4" poster="../assets/cover-succession.webp" muted loop playsinline autoplay preload="metadata" aria-label="세대: 가업 승계 이야기"></video></article>
+            <article class="project-card project-card--landscape project-card--live" data-case="live-growth" tabindex="0" style="--card-index: 4"><div class="project-card__meta"><h3>성장 시나리오</h3><p class="project-card__tags">데이터 스토리 · 인터랙티브 테스트<span class="project-card__live">LIVE</span></p></div><img src="../assets/cover-live-growth.webp" alt="성장 시나리오" loading="lazy" /></article>
+            <article class="project-card project-card--landscape project-card--live" data-case="live-ai-roles" tabindex="0" style="--card-index: 5"><div class="project-card__meta"><h3>새로운 AI 직무와 하이브리드 팀</h3><p class="project-card__tags">에디토리얼 · 데이터 시각화 · 테스트<span class="project-card__live">LIVE</span></p></div><img src="../assets/cover-live-ai-roles.webp" alt="새로운 AI 직무와 하이브리드 팀" loading="lazy" /></article>
+            <article class="project-card project-card--landscape project-card--live" data-case="live-human-ai" tabindex="0" style="--card-index: 6"><div class="project-card__meta"><h3>인간과 AI의 상호작용 설계</h3><p class="project-card__tags">에디토리얼 · 웹<span class="project-card__live">LIVE</span></p></div><img src="../assets/cover-live-human-ai.webp" alt="인간과 AI의 상호작용 설계" loading="lazy" /></article>
+            <article class="project-card project-card--landscape project-card--live" data-case="live-tech2026" tabindex="0" style="--card-index: 7"><div class="project-card__meta"><h3>SberPro Tech 2026</h3><p class="project-card__tags">이벤트 · 웹<span class="project-card__live">LIVE</span></p></div><img src="../assets/cover-live-tech2026.webp" alt="SberPro Tech 2026" loading="lazy" /></article>
+            <article class="project-card project-card--landscape project-card--live" data-case="live-safe-deals" tabindex="0" style="--card-index: 8"><div class="project-card__meta"><h3>Sber 안전 거래 서비스</h3><p class="project-card__tags">제품 스토리 · 핀테크<span class="project-card__live">LIVE</span></p></div><img src="../assets/cover-live-safe-deals.webp" alt="Sber 안전 거래 서비스" loading="lazy" /></article>
+            <article class="project-card project-card--landscape project-card--live" data-case="live-trust" tabindex="0" style="--card-index: 9"><div class="project-card__meta"><h3>신뢰 구축 도구</h3><p class="project-card__tags">인터랙티브 스토리 · 웹<span class="project-card__live">LIVE</span></p></div><img src="../assets/cover-live-trust.webp" alt="신뢰 구축 도구" loading="lazy" /></article>
+            <article class="project-card project-card--landscape project-card--live" data-case="live-sustainability" tabindex="0" style="--card-index: 10"><div class="project-card__meta"><h3>지속가능한 발전을 위한 AI</h3><p class="project-card__tags">B2B 제품 페이지 · 모듈형<span class="project-card__live">LIVE</span></p></div><img src="../assets/cover-live-sustainability.webp" alt="지속가능한 발전을 위한 AI" loading="lazy" /></article>
           </div>
         </article>
 
@@ -175,11 +175,11 @@
           <header class="category-panel__header"><h2>BRAND SYSTEMS</h2><span>03</span></header>
           <figure class="project-feature" tabindex="0"><img src="../assets/cover-telegram-guide.webp" alt="Telegram channel visual system cover" /></figure>
           <div class="project-grid" aria-label="BRAND SYSTEMS">
-            <article class="project-card project-card--portrait" data-case="video-system" tabindex="0" style="--card-index: 0"><div class="project-card__meta"><h3>영상 콘텐츠 제작 시스템</h3><p class="project-card__tags">제작 시스템 · 가이드</p></div><img src="../assets/cover-video-system.webp" alt="영상 콘텐츠 제작 시스템" loading="lazy" /></article>
+            <article class="project-card project-card--portrait" data-case="video-system" tabindex="0" style="--card-index: 0"><div class="project-card__meta"><h3>영상 콘텐츠 제작 시스템</h3><p class="project-card__tags">제작 시스템 · 가이드</p></div><video src="../assets/anim-video-system.mp4" poster="../assets/cover-video-system.webp" muted loop playsinline autoplay preload="metadata" aria-label="영상 콘텐츠 제작 시스템"></video></article>
             <article class="project-card project-card--landscape" data-case="telegram-guide" tabindex="0" style="--card-index: 1"><div class="project-card__meta"><h3>텔레그램 채널 비주얼 시스템</h3><p class="project-card__tags">3D · 비주얼 시스템</p></div><img src="../assets/cover-telegram-guide.webp" alt="텔레그램 채널 비주얼 시스템" loading="lazy" /></article>
-            <article class="project-card project-card--portrait" data-case="ai-photo-guide" tabindex="0" style="--card-index: 2"><div class="project-card__meta"><h3>AI 비주얼 제작 가이드</h3><p class="project-card__tags">AI · 프롬프트 체계</p></div><img src="../assets/cover-ai-photo-guide.webp" alt="AI 비주얼 제작 가이드" loading="lazy" /></article>
+            <article class="project-card project-card--portrait" data-case="ai-photo-guide" tabindex="0" style="--card-index: 2"><div class="project-card__meta"><h3>AI 비주얼 제작 가이드</h3><p class="project-card__tags">AI · 프롬프트 체계</p></div><video src="../assets/anim-ai-photo-guide.mp4" poster="../assets/cover-ai-photo-guide.webp" muted loop playsinline autoplay preload="metadata" aria-label="AI 비주얼 제작 가이드"></video></article>
             <article class="project-card project-card--portrait" data-case="presentation" tabindex="0" style="--card-index: 3"><div class="project-card__meta"><h3>경영진 프레젠테이션</h3><p class="project-card__tags">경영진 자료 · 데이터 스토리</p></div><img src="../assets/cover-presentation.webp" alt="경영진 프레젠테이션" loading="lazy" /></article>
-            <article class="project-card project-card--landscape" data-case="photo-guide" tabindex="0" style="--card-index: 4"><div class="project-card__meta"><h3>에디토리얼 사진 선택 가이드</h3><p class="project-card__tags">포토 디렉션 · 가이드</p></div><img src="../assets/cover-photo-guide.webp" alt="에디토리얼 사진 선택 가이드" loading="lazy" /></article>
+            <article class="project-card project-card--landscape" data-case="photo-guide" tabindex="0" style="--card-index: 4"><div class="project-card__meta"><h3>에디토리얼 사진 선택 가이드</h3><p class="project-card__tags">포토 디렉션 · 가이드</p></div><video src="../assets/anim-photo-guide.mp4" poster="../assets/cover-photo-guide.webp" muted loop playsinline autoplay preload="metadata" aria-label="에디토리얼 사진 선택 가이드"></video></article>
           </div>
         </article>
 
@@ -265,6 +265,6 @@
       </div>
     </aside>
 
-    <script src="../script.js?v=21"></script>
+    <script src="../script.js?v=22"></script>
   </body>
 </html>

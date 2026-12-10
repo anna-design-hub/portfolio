@@ -24,12 +24,13 @@ const casePanelIntro = document.querySelector('.case-panel__intro');
 const casePanelRole = document.querySelector('[data-case-role]');
 const casePanelOutput = document.querySelector('[data-case-output]');
 const casePanelImage = document.querySelector('.case-panel__visual img');
+const casePanelVisual = document.querySelector('.case-panel__visual');
 const casePanelStory = [...document.querySelectorAll('.case-panel__story section')];
 const casePanelLink = document.querySelector('.case-panel__link');
 
 let audioContext;
 let masterGain;
-let soundOn = false; // sound design OFF by default
+let soundOn = true; // sound design ON by default (starts after the first tap)
 let soundReady = false;
 let lastToneAt = 0;
 let lastKnockAt = 0;
@@ -134,25 +135,16 @@ document.addEventListener('pointerdown', unlockDefaultSound, { capture: true });
 document.addEventListener('keydown', unlockDefaultSound, { capture: true });
 
 soundButton.addEventListener('click', async () => {
-  if (!soundReady) {
-    soundOn = true;
-    soundButton.setAttribute('aria-pressed', 'true');
-    soundButton.setAttribute('aria-label', 'Disable sound design');
-    soundLabel.textContent = 'SOUND ON';
-    const started = await startSound(true);
-    if (started) window.setTimeout(() => playTone(262, 0.12, 0.035, 'sine'), 70);
-    return;
-  }
-
   soundOn = !soundOn;
   soundButton.setAttribute('aria-pressed', String(soundOn));
   soundButton.setAttribute('aria-label', soundOn ? 'Disable sound design' : 'Enable sound design');
   soundLabel.textContent = soundOn ? 'SOUND ON' : 'SOUND OFF';
-
   if (soundOn) {
-    await startSound(false);
-    playSoftKnock(86, 0.08);
-    window.setTimeout(() => playTone(262, 0.12, 0.035, 'sine'), 70);
+    const started = await startSound(false);
+    if (started) {
+      playSoftKnock(86, 0.08);
+      window.setTimeout(() => playTone(262, 0.12, 0.035, 'sine'), 70);
+    }
   } else {
     soundReady = false;
   }
@@ -424,6 +416,136 @@ const caseStudiesEn = {
       ['02 / SYSTEM', 'Routes, not articles.', 'I designed step-by-step routes, options for different levels of social energy and an emergency section, all in a mobile-first structure.'],
       ['03 / RESULT', 'A product on sale.', 'Research, content, UX writing, identity and three formats were made end to end. The guide is sold on Gumroad.']
     ]
+  },
+  'live-growth': {
+    eyebrow: "SBERPRO / DIGITAL WEB",
+    intro: "A web experience on how AI solves business tasks, with data storytelling and an interactive test.",
+    role: "Data storytelling · Interactive test · Web design",
+    output: "Live web page · Interactive test · Responsive layouts",
+    link: 'https://sber.pro/special/stsenarii-rosta/',
+    gallery: ['page-growth.webp'],
+    story: [
+      ["01 / TASK", "Make business logic easy to follow.", "The page had to turn how AI solves real business tasks into a scenario a reader can walk through."],
+      ["02 / APPROACH", "Data first, then a test.", "I built the story around key numbers and added an interactive test so readers apply the ideas to their own business."],
+      ["03 / RESULT", "A clear user scenario.", "Business logic became a readable, interactive page."]
+    ]
+  },
+  'live-prompts': {
+    eyebrow: "SBERPRO / INTERACTIVE TOOL",
+    intro: "A prompt library for GigaChat that turns an information base into a working tool.",
+    role: "Content structure · Interactive tool · Web design",
+    output: "Live interactive tool · Responsive interface",
+    link: 'https://sber.pro/special/biblioteka-promptov-dlya-gigachat/',
+    gallery: ['page-prompts.webp'],
+    story: [
+      ["01 / TASK", "From a list to a product.", "A large set of prompts needed a structure people could actually use at work."],
+      ["02 / APPROACH", "Structure the base, design the tool.", "I organised the content into clear categories and designed the interface of the interactive library."],
+      ["03 / RESULT", "A working user product.", "An information base became a tool people open and use."]
+    ]
+  },
+  'live-tech2026': {
+    eyebrow: "SBERPRO / EVENT WEB",
+    intro: "The digital experience of SberPro Tech 2026, a conference on digital business transformation.",
+    role: "Content structure · Web design · Event communication",
+    output: "Live event website · Responsive layouts",
+    link: 'https://sber.pro/events/sberprotech-2026-online/',
+    gallery: ['page-tech2026.webp'],
+    story: [
+      ["01 / TASK", "One page for information and the event.", "The site had to hold the programme and practical details while working as event communication."],
+      ["02 / APPROACH", "Structure plus atmosphere.", "I structured the content and designed the web experience around a strong first screen."],
+      ["03 / RESULT", "A complete event site.", "Information and event communication work together on one page."]
+    ]
+  },
+  'live-human-ai': {
+    eyebrow: "SBERPRO / EDITORIAL WEB",
+    intro: "An editorial experience on how to design interaction between people and AI.",
+    role: "Information structure · Editorial design · Web design",
+    output: "Live editorial page · Responsive layouts",
+    link: 'https://sber.pro/special/kak-proektirovat-vzaimodeistvie-cheloveka-i-ii/',
+    gallery: ['page-human-ai.webp'],
+    story: [
+      ["01 / TASK", "Explain a complex topic simply.", "Designing human–AI interaction is abstract; readers needed a clear path through it."],
+      ["02 / APPROACH", "A scenario, not a wall of text.", "I built the information structure as a step-by-step scenario and designed the editorial layouts."],
+      ["03 / RESULT", "A readable long-form page.", "A complex subject explained through one clear reading flow."]
+    ]
+  },
+  'live-ai-roles': {
+    eyebrow: "SBERPRO / EDITORIAL WEB",
+    intro: "A study on new AI professions and how leaders can manage hybrid teams.",
+    role: "Editorial design · Data visualisation · Interactive test",
+    output: "Live research page · Data graphics · Interactive test",
+    link: 'https://sber.pro/special/novie-ii-professii-kak-rukovoditelyu-upravlyat-gibridnimi-komandami/',
+    gallery: ['page-ai-roles.webp'],
+    story: [
+      ["01 / TASK", "Turn research into a story.", "The study combined new roles, data and management advice."],
+      ["02 / APPROACH", "Structure, data, interaction.", "I structured the research, designed the data visualisation and an interactive test for leaders."],
+      ["03 / RESULT", "A research experience.", "Data and practical advice in one editorial flow."]
+    ]
+  },
+  'live-safe-deals': {
+    eyebrow: "SBERPRO / FINTECH WEB",
+    intro: "A product page for Sber Safe Deals, a payment platform built on nominee accounts.",
+    role: "Product storytelling · Web design · Fintech",
+    output: "Live product page · Responsive layouts",
+    link: 'https://sber.pro/special/servis-bezopasnie-sdelki-sbera/',
+    gallery: ['page-safe-deals.webp'],
+    story: [
+      ["01 / TASK", "Make a complex fintech service clear.", "Nominee accounts with several beneficiaries are hard to explain."],
+      ["02 / APPROACH", "Problem, solution, value.", "I built the page as a product story: the problem, how the service solves it, and what the business gains."],
+      ["03 / RESULT", "A clear product story.", "A complex financial service explained in one page."]
+    ]
+  },
+  'live-trust': {
+    eyebrow: "SBERPRO / INTERACTIVE STORY",
+    intro: "Trust Builder: an interactive story about the client as a partner.",
+    role: "Interactive story · Content structure · Web design",
+    output: "Live interactive page · Responsive layouts",
+    link: 'https://sber.pro/special/konstruktor-doveriya/',
+    gallery: ['page-trust.webp'],
+    story: [
+      ["01 / TASK", "Make a soft topic tangible.", "Trust between business and clients is hard to show without clichés."],
+      ["02 / APPROACH", "Let the reader build it.", "I structured the content as an interactive story the reader moves through."],
+      ["03 / RESULT", "An interactive editorial page.", "A business idea turned into a story people take part in."]
+    ]
+  },
+  'live-sustainability': {
+    eyebrow: "SBERPRO / B2B PRODUCT PAGE",
+    intro: "A B2B page for AI solutions in climate and social adaptation.",
+    role: "Modular content · B2B product page · Web design",
+    output: "Live B2B page · Modular layouts",
+    link: 'https://sber.pro/special/ii-resheniya-dlya-ustoichivogo-razvitiya/',
+    gallery: ['page-sustainability.webp'],
+    story: [
+      ["01 / TASK", "Many products, one page.", "Several AI products for sustainable development had to sit side by side."],
+      ["02 / APPROACH", "A modular system.", "I designed a modular content structure so each solution reads on its own and together."],
+      ["03 / RESULT", "A scalable product page.", "New solutions can be added without redesigning the page."]
+    ]
+  },
+  'live-tsifra-s1': {
+    eyebrow: "SBERPRO / VIDEO SERIES",
+    intro: "Tsifra v dele, season 1: a video podcast on how technology changes big business.",
+    role: "Art direction · Shoot style · Graphic system · Opening",
+    output: "Video podcast season · Opening · Promo materials · Web page",
+    link: 'https://sber.pro/special/tsifra-v-dele-episode-1/',
+    gallery: ['page-tsifra-s1.webp'],
+    story: [
+      ["01 / TASK", "A media format, not just a recording.", "The podcast needed a look that works on camera, in graphics and on the web."],
+      ["02 / APPROACH", "Direct the whole system.", "I set the visual style of the shoot, framing and quality, built the graphic system and the opening, and worked with the internal team and external production."],
+      ["03 / RESULT", "One media system.", "Shoot, graphics, motion and web promotion worked as one."]
+    ]
+  },
+  'live-tsifra-s2': {
+    eyebrow: "SBERPRO / VIDEO SERIES",
+    intro: "Tsifra v dele, season 2: how artificial intelligence changes business.",
+    role: "Art direction · Shoot style · Graphic system · Promo",
+    output: "Video series season · Promo materials · Web page",
+    link: 'https://sber.pro/special/tsifra-v-dele-2-sezon/',
+    gallery: ['page-tsifra-s2.webp'],
+    story: [
+      ["01 / TASK", "Evolve the format for a new season.", "Season two moved to AI and needed a fresh look that still belonged to the series."],
+      ["02 / APPROACH", "Keep the system, renew the look.", "I art-directed the shoot style, the graphic system and the promo materials, from set to web page."],
+      ["03 / RESULT", "A season with its own identity.", "Two seasons share one system and each has its own character."]
+    ]
   }
 };
 
@@ -651,6 +773,136 @@ const caseStudiesKo = {
       ['02 / 시스템', '글이 아닌 경로로.', '단계별 경로, 소셜 에너지 수준에 따른 선택지, 비상 상황 정보를 모바일 퍼스트 구조로 설계했습니다.'],
       ['03 / 결과', '판매 중인 제품.', '리서치부터 콘텐츠, UX 라이팅, 아이덴티티, 세 가지 포맷까지 직접 만들었고 Gumroad에서 판매하고 있습니다.']
     ]
+  },
+  'live-growth': {
+    eyebrow: "SBERPRO / DIGITAL WEB",
+    intro: "AI가 비즈니스 과제를 어떻게 해결하는지 데이터 스토리텔링과 인터랙티브 테스트로 보여주는 웹 프로젝트입니다.",
+    role: "데이터 스토리텔링 · 인터랙티브 테스트 · 웹 디자인",
+    output: "공개 웹페이지 · 인터랙티브 테스트 · 반응형 레이아웃",
+    link: 'https://sber.pro/special/stsenarii-rosta/',
+    gallery: ['page-growth.webp'],
+    story: [
+      ["01 / 과제", "비즈니스 논리를 쉽게.", "AI가 실제 비즈니스 과제를 해결하는 방식을 독자가 따라갈 수 있는 시나리오로 만들어야 했습니다."],
+      ["02 / 접근", "데이터 먼저, 그다음 테스트.", "핵심 숫자를 중심으로 이야기를 구성하고, 독자가 자기 비즈니스에 적용해 볼 수 있는 인터랙티브 테스트를 더했습니다."],
+      ["03 / 결과", "명확한 사용자 시나리오.", "복잡한 비즈니스 논리를 읽기 쉬운 인터랙티브 페이지로 바꿨습니다."]
+    ]
+  },
+  'live-prompts': {
+    eyebrow: "SBERPRO / INTERACTIVE TOOL",
+    intro: "정보 데이터베이스를 실제로 쓰는 도구로 바꾼 GigaChat 프롬프트 라이브러리입니다.",
+    role: "콘텐츠 구조 · 인터랙티브 도구 · 웹 디자인",
+    output: "공개 인터랙티브 도구 · 반응형 인터페이스",
+    link: 'https://sber.pro/special/biblioteka-promptov-dlya-gigachat/',
+    gallery: ['page-prompts.webp'],
+    story: [
+      ["01 / 과제", "목록에서 제품으로.", "방대한 프롬프트를 실무에서 바로 쓸 수 있는 구조로 정리해야 했습니다."],
+      ["02 / 접근", "구조를 세우고 도구를 설계.", "콘텐츠를 명확한 카테고리로 정리하고 인터랙티브 라이브러리의 인터페이스를 설계했습니다."],
+      ["03 / 결과", "실제로 쓰이는 제품.", "정보 데이터베이스가 사람들이 열어서 사용하는 도구가 됐습니다."]
+    ]
+  },
+  'live-tech2026': {
+    eyebrow: "SBERPRO / EVENT WEB",
+    intro: "디지털 비즈니스 전환을 다루는 컨퍼런스 SberPro Tech 2026의 디지털 경험입니다.",
+    role: "콘텐츠 구조 · 웹 디자인 · 이벤트 커뮤니케이션",
+    output: "공개 이벤트 웹사이트 · 반응형 레이아웃",
+    link: 'https://sber.pro/events/sberprotech-2026-online/',
+    gallery: ['page-tech2026.webp'],
+    story: [
+      ["01 / 과제", "정보와 행사를 한 페이지에.", "프로그램과 실무 정보를 담으면서도 행사 커뮤니케이션 역할을 해야 했습니다."],
+      ["02 / 접근", "구조와 분위기를 함께.", "콘텐츠를 구조화하고 강한 첫 화면을 중심으로 웹 경험을 설계했습니다."],
+      ["03 / 결과", "완성된 이벤트 사이트.", "정보와 행사 커뮤니케이션이 한 페이지 안에서 함께 작동합니다."]
+    ]
+  },
+  'live-human-ai': {
+    eyebrow: "SBERPRO / EDITORIAL WEB",
+    intro: "사람과 AI의 상호작용을 어떻게 설계할지 다룬 에디토리얼 디지털 경험입니다.",
+    role: "정보 구조 · 에디토리얼 디자인 · 웹 디자인",
+    output: "공개 에디토리얼 페이지 · 반응형 레이아웃",
+    link: 'https://sber.pro/special/kak-proektirovat-vzaimodeistvie-cheloveka-i-ii/',
+    gallery: ['page-human-ai.webp'],
+    story: [
+      ["01 / 과제", "복잡한 주제를 쉽게.", "인간과 AI의 상호작용 설계는 추상적인 주제라 독자를 위한 명확한 흐름이 필요했습니다."],
+      ["02 / 접근", "긴 글이 아닌 시나리오로.", "정보 구조를 단계별 시나리오로 만들고 에디토리얼 레이아웃을 설계했습니다."],
+      ["03 / 결과", "읽히는 롱폼 페이지.", "복잡한 주제를 하나의 명확한 읽기 흐름으로 풀었습니다."]
+    ]
+  },
+  'live-ai-roles': {
+    eyebrow: "SBERPRO / EDITORIAL WEB",
+    intro: "새로운 AI 직무와 리더가 하이브리드 팀을 이끄는 방법을 다룬 리서치 프로젝트입니다.",
+    role: "에디토리얼 디자인 · 데이터 시각화 · 인터랙티브 테스트",
+    output: "공개 리서치 페이지 · 데이터 그래픽 · 인터랙티브 테스트",
+    link: 'https://sber.pro/special/novie-ii-professii-kak-rukovoditelyu-upravlyat-gibridnimi-komandami/',
+    gallery: ['page-ai-roles.webp'],
+    story: [
+      ["01 / 과제", "리서치를 이야기로.", "새로운 직무, 데이터, 관리 조언이 함께 담긴 연구였습니다."],
+      ["02 / 접근", "구조, 데이터, 인터랙션.", "리서치 구조를 잡고 데이터 시각화와 리더를 위한 인터랙티브 테스트를 설계했습니다."],
+      ["03 / 결과", "리서치 경험.", "데이터와 실무 조언이 하나의 에디토리얼 흐름으로 이어집니다."]
+    ]
+  },
+  'live-safe-deals': {
+    eyebrow: "SBERPRO / FINTECH WEB",
+    intro: "명의 계좌 기반 결제 플랫폼 Sber 안전 거래 서비스의 제품 페이지입니다.",
+    role: "제품 스토리텔링 · 웹 디자인 · 핀테크",
+    output: "공개 제품 페이지 · 반응형 레이아웃",
+    link: 'https://sber.pro/special/servis-bezopasnie-sdelki-sbera/',
+    gallery: ['page-safe-deals.webp'],
+    story: [
+      ["01 / 과제", "복잡한 핀테크를 명확하게.", "여러 수익자가 있는 명의 계좌 구조는 설명하기 어려운 서비스였습니다."],
+      ["02 / 접근", "문제, 해결, 가치.", "문제, 서비스의 해결 방식, 비즈니스가 얻는 가치 순서의 제품 스토리로 페이지를 구성했습니다."],
+      ["03 / 결과", "명확한 제품 이야기.", "복잡한 금융 서비스를 한 페이지로 설명했습니다."]
+    ]
+  },
+  'live-trust': {
+    eyebrow: "SBERPRO / INTERACTIVE STORY",
+    intro: "고객을 파트너로 바라보는 관점을 다룬 인터랙티브 스토리, 신뢰 구축 도구입니다.",
+    role: "인터랙티브 스토리 · 콘텐츠 구조 · 웹 디자인",
+    output: "공개 인터랙티브 페이지 · 반응형 레이아웃",
+    link: 'https://sber.pro/special/konstruktor-doveriya/',
+    gallery: ['page-trust.webp'],
+    story: [
+      ["01 / 과제", "추상적인 주제를 손에 잡히게.", "비즈니스와 고객 사이의 신뢰는 상투적이지 않게 보여주기 어려운 주제입니다."],
+      ["02 / 접근", "독자가 직접 만들도록.", "독자가 따라가며 참여하는 인터랙티브 스토리로 콘텐츠를 구성했습니다."],
+      ["03 / 결과", "참여형 에디토리얼 페이지.", "비즈니스 아이디어를 사람들이 직접 참여하는 이야기로 바꿨습니다."]
+    ]
+  },
+  'live-sustainability': {
+    eyebrow: "SBERPRO / B2B PRODUCT PAGE",
+    intro: "기후·사회 적응을 위한 AI 솔루션을 소개하는 B2B 페이지입니다.",
+    role: "모듈형 콘텐츠 · B2B 제품 페이지 · 웹 디자인",
+    output: "공개 B2B 페이지 · 모듈형 레이아웃",
+    link: 'https://sber.pro/special/ii-resheniya-dlya-ustoichivogo-razvitiya/',
+    gallery: ['page-sustainability.webp'],
+    story: [
+      ["01 / 과제", "여러 제품, 한 페이지.", "지속가능한 발전을 위한 여러 AI 제품을 한 페이지에 함께 담아야 했습니다."],
+      ["02 / 접근", "모듈형 시스템.", "각 솔루션이 단독으로도, 함께로도 읽히도록 모듈형 콘텐츠 구조를 설계했습니다."],
+      ["03 / 결과", "확장 가능한 제품 페이지.", "페이지를 새로 디자인하지 않고도 새 솔루션을 추가할 수 있습니다."]
+    ]
+  },
+  'live-tsifra-s1': {
+    eyebrow: "SBERPRO / VIDEO SERIES",
+    intro: "기술이 대기업을 어떻게 바꾸는지 다룬 영상 팟캐스트 «Цифра в деле» 시즌 1입니다.",
+    role: "아트 디렉션 · 촬영 스타일 · 그래픽 시스템 · 오프닝",
+    output: "영상 팟캐스트 시즌 · 오프닝 · 프로모션 자료 · 웹페이지",
+    link: 'https://sber.pro/special/tsifra-v-dele-episode-1/',
+    gallery: ['page-tsifra-s1.webp'],
+    story: [
+      ["01 / 과제", "녹화가 아닌 미디어 포맷.", "카메라, 그래픽, 웹에서 모두 통하는 룩이 필요했습니다."],
+      ["02 / 접근", "시스템 전체를 디렉팅.", "촬영 스타일과 구도, 품질을 정하고 그래픽 시스템과 오프닝을 만들었으며 내부 팀, 외부 제작사와 함께 일했습니다."],
+      ["03 / 결과", "하나의 미디어 시스템.", "촬영, 그래픽, 모션, 웹 프로모션이 하나로 작동했습니다."]
+    ]
+  },
+  'live-tsifra-s2': {
+    eyebrow: "SBERPRO / VIDEO SERIES",
+    intro: "인공지능이 비즈니스를 어떻게 바꾸는지 다룬 «Цифра в деле» 시즌 2입니다.",
+    role: "아트 디렉션 · 촬영 스타일 · 그래픽 시스템 · 프로모션",
+    output: "영상 시리즈 시즌 · 프로모션 자료 · 웹페이지",
+    link: 'https://sber.pro/special/tsifra-v-dele-2-sezon/',
+    gallery: ['page-tsifra-s2.webp'],
+    story: [
+      ["01 / 과제", "새 시즌에 맞게 포맷을 발전.", "시즌 2는 AI로 주제를 옮기면서 시리즈다움을 유지한 새 룩이 필요했습니다."],
+      ["02 / 접근", "시스템은 유지, 룩은 새롭게.", "촬영 스타일, 그래픽 시스템, 프로모션 자료를 촬영장부터 웹페이지까지 아트 디렉팅했습니다."],
+      ["03 / 결과", "자기만의 정체성을 가진 시즌.", "두 시즌이 하나의 시스템을 공유하면서 각자의 개성을 가집니다."]
+    ]
   }
 };
 
@@ -658,7 +910,7 @@ const caseStudies = document.documentElement.lang === 'ko' ? caseStudiesKo : cas
 
 function openProjectCase(card) {
   if (!casePanel || !categoriesSection) return;
-  const title = card.querySelector('h3')?.textContent.trim() || 'PROJECT';
+  const title = (card.querySelector('h3')?.firstChild?.textContent || 'PROJECT').trim();
   const image = card.querySelector('img');
   const data = caseStudies[card.dataset.case];
   if (!data) return;
@@ -674,8 +926,19 @@ function openProjectCase(card) {
   casePanelIntro.textContent = data.intro;
   casePanelRole.textContent = data.role;
   casePanelOutput.textContent = data.output;
-  casePanelImage.src = image.currentSrc || image.src;
-  casePanelImage.alt = image.alt || title;
+  const cardVideo = card.querySelector('video');
+  casePanelVisual?.querySelector('video')?.remove();
+  if (cardVideo) {
+    const panelVideo = document.createElement('video');
+    Object.assign(panelVideo, { src: cardVideo.currentSrc || cardVideo.src, poster: cardVideo.poster, muted: true, loop: true, autoplay: true, playsInline: true });
+    casePanelImage.hidden = true;
+    casePanelVisual.append(panelVideo);
+    panelVideo.play().catch(() => {});
+  } else {
+    casePanelImage.hidden = false;
+    casePanelImage.src = image.currentSrc || image.src;
+    casePanelImage.alt = image.alt || title;
+  }
   data.story.forEach((part, index) => {
     const section = casePanelStory[index];
     section.querySelector('span').textContent = part[0];
@@ -756,6 +1019,12 @@ projectCards.forEach((card) => {
 });
 
 casePanelClose?.addEventListener('click', () => closeProjectCase());
+document.addEventListener('click', (event) => {
+  if (!casePanel?.classList.contains('is-open')) return;
+  if (event.target.closest('.project-card[data-case]')) return;
+  if (event.target.closest('a[href], button')) return;
+  closeProjectCase({ restoreFocus: false });
+});
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && casePanel?.classList.contains('is-open')) closeProjectCase();
 });
@@ -828,3 +1097,14 @@ document.addEventListener('visibilitychange', () => {
 window.addEventListener('pagehide', () => {
   if (audioContext && audioContext.state !== 'closed') audioContext.close();
 });
+
+const cardVideos = [...document.querySelectorAll('.project-card video')];
+if ('IntersectionObserver' in window && cardVideos.length) {
+  const videoObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) entry.target.play().catch(() => {});
+      else entry.target.pause();
+    });
+  }, { threshold: 0.2 });
+  cardVideos.forEach((video) => videoObserver.observe(video));
+}
