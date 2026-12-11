@@ -9,13 +9,13 @@ CATEGORIES = [
         'id': 'category-digital', 'index': '01', 'title': 'DIGITAL / WEB',
         'feature': ('cover-architecture.webp', 'Designing the Business of the Future cover'),
         'cards': [
-            ('case', 'architecture', 'portrait', 'web-business-architecture.png',
+            ('case', 'architecture', 'portrait', 'web-business-architecture.webp',
              'DESIGNING THE BUSINESS OF THE FUTURE', '미래 비즈니스 설계',
              'INFORMATION DESIGN · WEB · AI VISUALS', '정보 디자인 · 웹 · AI 비주얼'),
-            ('case', 'cdto', 'landscape', 'web-cdto.png',
+            ('case', 'cdto', 'landscape', 'web-cdto.webp',
              'THE CDTO ROLE', 'CDTO 역할 연구',
              'RESEARCH · DATA · WEB', '리서치 · 데이터 · 웹'),
-            ('case', 'succession', 'portrait', 'web-succession.png',
+            ('case', 'succession', 'portrait', 'web-succession.webp',
              'GENERATIONS: FAMILY BUSINESS', '세대: 가업 승계 이야기',
              'EDITORIAL · PHOTO · WEB', '에디토리얼 · 사진 · 웹'),
             ('live', SBER + 'stsenarii-rosta/', 'landscape', 'cover-live-growth.webp',
@@ -51,16 +51,16 @@ CATEGORIES = [
             ('case', 'video-system', 'portrait', 'video-system.webp',
              'VIDEO CONTENT PRODUCTION SYSTEM', '영상 콘텐츠 제작 시스템',
              'PRODUCTION SYSTEM · GUIDE', '제작 시스템 · 가이드'),
-            ('case', 'telegram-guide', 'landscape', 'guide-telegram.png',
+            ('case', 'telegram-guide', 'landscape', 'guide-telegram.webp',
              'TELEGRAM CHANNEL VISUAL SYSTEM', '텔레그램 채널 비주얼 시스템',
              '3D · VISUAL SYSTEM', '3D · 비주얼 시스템'),
-            ('case', 'ai-photo-guide', 'portrait', 'guide-ai-photo.png',
+            ('case', 'ai-photo-guide', 'portrait', 'guide-ai-photo.webp',
              'AI PHOTO GENERATION GUIDE', 'AI 비주얼 제작 가이드',
              'AI · PROMPT SYSTEM', 'AI · 프롬프트 체계'),
-            ('case', 'photo-guide', 'landscape', 'guide-photo-selection.png',
+            ('case', 'photo-guide', 'landscape', 'guide-photo-selection.webp',
              'PHOTO SELECTION GUIDE', '에디토리얼 사진 선택 가이드',
              'PHOTO DIRECTION · GUIDE', '포토 디렉션 · 가이드'),
-            ('case', 'presentation', 'portrait', 'presentation-strategy.png',
+            ('case', 'presentation', 'portrait', 'presentation-strategy.webp',
              'EXECUTIVE PRESENTATIONS', '경영진 프레젠테이션',
              'EXECUTIVE DECKS · DATA STORY', '경영진 자료 · 데이터 스토리'),
         ],
@@ -78,16 +78,16 @@ CATEGORIES = [
             ('case', 'tsifra', 'landscape', 'cover-live-tsifra-s2.webp',
              'TSIFRA V DELE · SEASONS 1–2', 'Цифра в деле · 시즌 1–2',
              'STUDIO · SHOOT · GRAPHICS · WEB', '스튜디오 · 촬영 · 그래픽 · 웹'),
-            ('case', 'credit-card', 'portrait', 'motion-credit-card.png',
+            ('case', 'credit-card', 'portrait', 'motion-credit-card.webp',
              'SBERBUSINESS CREDIT CARD', 'SberBusiness 신용카드',
              '3D VIDEO · CREATIVE LEAD', '3D 영상 · 크리에이티브 리드'),
-            ('case', 'treasury', 'landscape', 'motion-treasury.png',
+            ('case', 'treasury', 'landscape', 'motion-treasury.webp',
              'SBERTREASURY', 'SberTreasury',
              'PROMO FILM · CREATIVE DIRECTION', '프로모션 영상 · 크리에이티브 디렉션'),
-            ('case', 'spasibo', 'portrait', 'motion-spasibo.png',
+            ('case', 'spasibo', 'portrait', 'motion-spasibo.webp',
              'SBER BUSINESS SPASIBO', 'Sber Business Spasibo',
              'BRAND MOTION · CREATIVE DIRECTION', '브랜드 모션 · 크리에이티브 디렉션'),
-            ('case', 'mortgage', 'landscape', 'motion-mortgage.png',
+            ('case', 'mortgage', 'landscape', 'motion-mortgage.webp',
              'MORTGAGE LOANS FOR ORGANISATIONS', '법인 모기지 대출',
              '3D VIDEO · CLIENT-SIDE CURATION', '3D 영상 · 클라이언트 측 큐레이션'),
         ],
@@ -111,16 +111,16 @@ CATEGORIES = [
 
 DESC = {
     'category-digital': ('13 published SberPro web projects, from content structure to final interface.',
-                         'SberPro에서 공개한 웹 프로젝트 — 콘텐츠 구조부터 최종 인터페이스까지.'),
+                         'SberPro에서 공개한 웹 프로젝트. 콘텐츠 구조부터 최종 인터페이스까지.'),
     'category-brand': ('Practical guides and an executive presentation system for repeat production.',
                        '반복 제작을 위한 실무형 가이드와 경영진 프레젠테이션 시스템.'),
     'category-art': ('Events, video series and promo films I art-directed.',
                      '아트 디렉션을 맡은 행사, 영상 시리즈, 프로모션 영상.'),
     'category-korea': ('Self-initiated work for the Korean market: concepts and my own product.',
-                       '한국 시장을 위한 자체 프로젝트 — 콘셉트 작업과 직접 만든 제품.'),
+                       '한국 시장을 위한 자체 프로젝트: 콘셉트 작업과 직접 만든 제품.'),
 }
 
-KOREA_NOTE = ('Concept work, not client commissions — made to show how I would approach Korean brands.',
+KOREA_NOTE = ('Concept work, not client commissions. Made to show how I would approach Korean brands.',
               '클라이언트 의뢰가 아닌 콘셉트 작업입니다. 한국 브랜드라면 어떻게 접근할지 보여주기 위해 만들었습니다.')
 
 
@@ -143,6 +143,24 @@ def live_key(url):
     raise KeyError(url)
 
 
+
+import pathlib
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+FEATURE_ALT_KO = {
+    'cover-architecture.webp': '미래의 비즈니스 설계 커버',
+    'cover-telegram-guide.webp': '텔레그램 채널 비주얼 시스템 커버',
+    'cover-forum.webp': 'SberBusiness 포럼 2023 커버',
+}
+
+
+def srcset(a, img, sizes):
+    """Responsive attributes for covers that have -720/-1080 versions."""
+    stem = img[:-5]
+    if not img.startswith('cover-') or not (ROOT / 'assets' / f'{stem}-720.webp').exists():
+        return ''
+    return f' srcset="{a}{stem}-720.webp 720w, {a}{stem}-1080.webp 1080w, {a}{img} 1400w" sizes="{sizes}"'
+
 def build_feed(lang):
     ko = lang == 'ko'
     a = '../assets/' if ko else './assets/'
@@ -152,7 +170,10 @@ def build_feed(lang):
         out.append(f'          <header class="category-panel__header"><h2>{cat["title"]}</h2><span>{cat["index"]}</span></header>')
         if cat['feature']:
             img, alt = cat['feature']
-            out.append(f'          <figure class="project-feature" tabindex="0"><img src="{a}{img}" alt="{alt}" /></figure>')
+            if ko:
+                alt = FEATURE_ALT_KO.get(img, alt)
+            rs = srcset(a, img, '(max-width: 900px) 100vw, 75vw')
+            out.append(f'          <figure class="project-feature" tabindex="0"><img src="{a}{img}"{rs} alt="{alt}" loading="lazy" decoding="async" /></figure>')
         if cat['id'] == 'category-korea':
             out.append(f'          <p class="category-panel__note">{KOREA_NOTE[1 if ko else 0]}</p>')
         out.append(f'          <div class="project-grid" aria-label="{cat["title"]}">')
@@ -161,16 +182,17 @@ def build_feed(lang):
             if kind == 'case' and ref in COVERS:
                 img = COVERS[ref]
             meta = f'<div class="project-card__meta"><h3>{title}</h3><p class="project-card__tags">{tags}</p></div>'
-            pic = f'<img src="{a}{img}" alt="{title}" loading="lazy" />'
+            rs = srcset(a, img, '(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 30vw')
+            pic = f'<img src="{a}{img}"{rs} alt="{title}" loading="lazy" decoding="async" />'
             key = ref if kind == 'case' else live_key(ref)
             if key in ANIM:
-                pic = (f'<video src="{a}{ANIM[key]}" poster="{a}{img}" muted loop playsinline autoplay preload="metadata" '
+                pic = (f'<video src="{a}{ANIM[key]}" data-poster="{a}{img}" muted loop playsinline preload="none" '
                        f'aria-label="{title}"></video>')
             if kind == 'case':
-                out.append(f'            <article class="project-card project-card--{shape}" data-case="{key}" tabindex="0" style="--card-index: {i}">{meta}{pic}</article>')
+                out.append(f'            <div class="project-card project-card--{shape}" data-case="{key}" tabindex="0" style="--card-index: {i}">{meta}{pic}</div>')
             else:
                 live = '<span class="project-card__live">LIVE</span>'
-                out.append(f'            <article class="project-card project-card--{shape} project-card--live" data-case="{key}" tabindex="0" style="--card-index: {i}">{meta.replace("</p></div>", live + "</p></div>", 1)}{pic}</article>')
+                out.append(f'            <div class="project-card project-card--{shape} project-card--live" data-case="{key}" tabindex="0" style="--card-index: {i}">{meta.replace("</p></div>", live + "</p></div>", 1)}{pic}</div>')
         out.append('          </div>')
         out.append('        </article>')
         out.append('')

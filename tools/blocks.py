@@ -2,7 +2,7 @@
 B = {
  'tsifra': [
   ('full', ['tsifra-s2-cover.webp'], 'Season 2 landing: the studio table and quotes from the episodes as the first screen.', '시즌 2 랜딩: 스튜디오 테이블과 에피소드 속 인용문으로 만든 첫 화면.'),
-  ('half', ['tsifra-studio-lamps.webp', 'tsifra-studio-palette.webp'], 'Studio concept: vertical light lines and a soft four-colour palette that every frame keeps.', '스튜디오 콘셉트: 세로 조명 라인과 부드러운 4색 팔레트가 모든 장면을 하나로 묶습니다.'),
+  ('half', ['tsifra-studio-lamps.webp', 'tsifra-studio-palette.webp'], 'Studio concept: vertical light lines and a soft four-color palette that every frame keeps.', '스튜디오 콘셉트: 세로 조명 라인과 부드러운 4색 팔레트가 모든 장면을 하나로 묶습니다.'),
   ('full', ['tsifra-titles.webp'], 'Speaker title: a frosted-glass plate that names the guest without covering the shot.', '출연자 자막: 화면을 가리지 않는 반투명 유리 플레이트.'),
   ('full', ['tsifra-graphics.webp'], 'On-screen graphics: big numbers, data dashboards and topic plates in one system.', '화면 그래픽: 큰 숫자, 데이터 대시보드, 주제 플레이트가 하나의 시스템으로.'),
   ('full', ['tsifra-storyboard.webp'], 'Opening storyboard: from the SberPro logo through the player interface to the series title.', '오프닝 스토리보드: SberPro 로고에서 플레이어 인터페이스를 거쳐 시리즈 타이틀까지.'),
@@ -23,18 +23,18 @@ B = {
   ('half', ['d-forum-4.webp', 'd-forum-5.webp'], 'Event title and product icons: one system from stage to screen.', '행사 타이틀과 상품 아이콘: 무대부터 화면까지 하나의 시스템.'),
  ],
  'cdto': [
-  ('full', ['web-cdto.png'], 'First screen: the study title set over an AI-generated glass visual.', '첫 화면: AI로 만든 유리 비주얼 위에 놓인 연구 타이틀.'),
+  ('full', ['web-cdto.webp'], 'First screen: the study title set over an AI-generated glass visual.', '첫 화면: AI로 만든 유리 비주얼 위에 놓인 연구 타이틀.'),
   ('full', ['d-cdto-1.webp'], 'Typography as the image: the headline lives inside the visual, not on top of it.', '이미지가 된 타이포: 헤드라인이 비주얼 위가 아니라 안에 있습니다.'),
   ('full', ['d-cdto-2.webp'], 'Glass detail: light and material carry the research mood.', '유리 디테일: 빛과 재질이 연구의 분위기를 만듭니다.'),
  ],
  'architecture': [
-  ('full', ['web-business-architecture.png'], 'First screen: abstract strategy turned into one calm image and a clear headline.', '첫 화면: 추상적인 전략을 하나의 차분한 이미지와 명확한 헤드라인으로.'),
+  ('full', ['web-business-architecture.webp'], 'First screen: abstract strategy turned into one calm image and a clear headline.', '첫 화면: 추상적인 전략을 하나의 차분한 이미지와 명확한 헤드라인으로.'),
   ('full', ['d-architecture-1.webp'], 'Headline over AI-generated ribbons: structure as the visual metaphor.', 'AI로 만든 리본 위의 헤드라인: 구조를 시각적 은유로.'),
   ('full', ['d-architecture-2.webp'], 'Detail: light and depth of the hero visual.', '디테일: 메인 비주얼의 빛과 깊이.'),
  ],
  'succession': [
   ('full', ['d-succession-1.webp'], 'Real people first: the founders and heirs from the stories lead the page.', '실제 인물이 먼저: 이야기 속 창업자와 후계자가 페이지를 이끕니다.'),
-  ('half', ['web-succession.png', 'd-succession-3.webp'], 'First screen and the editorial lead: photography, data and text in one rhythm.', '첫 화면과 리드 문단: 사진, 데이터, 텍스트가 하나의 리듬으로.'),
+  ('half', ['web-succession.webp', 'd-succession-3.webp'], 'First screen and the editorial lead: photography, data and text in one rhythm.', '첫 화면과 리드 문단: 사진, 데이터, 텍스트가 하나의 리듬으로.'),
  ],
  'video-system': [
   ('full', ['g-video-04.webp'], 'Guide cover: one entry point for every video format.', '가이드 표지: 모든 영상 포맷의 하나의 입구.'),
@@ -46,7 +46,7 @@ B = {
   ('full', ['d-telegram-guide-1.webp'], 'Main object: glass, metal and light define the channel’s look.', '메인 오브젝트: 유리, 금속, 빛이 채널의 룩을 정합니다.'),
   ('half', ['d-telegram-guide-2.webp', 'd-telegram-guide-6.webp'], 'Dark and light scenes with exact material ratios, so any maker can repeat them.', '재질 비율까지 정한 어두운 장면과 밝은 장면, 누구나 반복할 수 있도록.'),
   ('half', ['d-telegram-guide-3.webp', 'd-telegram-guide-4.webp'], 'Posts built from the system: photo, 3D and type in one frame.', '시스템으로 만든 게시물: 사진, 3D, 타이포가 한 프레임에.'),
-  ('full', ['g-tg-03.webp'], 'Applications: banners and covers for different topics, one recognisable style.', '적용 사례: 주제는 달라도 알아볼 수 있는 하나의 스타일.'),
+  ('full', ['g-tg-03.webp'], 'Applications: banners and covers for different topics, one recognizable style.', '적용 사례: 주제는 달라도 알아볼 수 있는 하나의 스타일.'),
  ],
  'ai-photo-guide': [
   ('full', ['g-ai-03.webp'], 'Result: a business scene generated to the guide’s rules for light, people and space.', '결과물: 빛, 인물, 공간 규칙에 맞춰 생성한 비즈니스 장면.'),
@@ -55,7 +55,7 @@ B = {
   ('full', ['g-ai-02.webp'], 'Variations: settings, actions and camera angles to choose from.', '변형 기준: 공간, 행동, 카메라 앵글 선택지.'),
  ],
  'photo-guide': [
-  ('full', ['g-photo-01.webp'], 'Overview: light, colour, people and space as the four selection criteria.', '개요: 빛, 색, 인물, 공간 네 가지 선택 기준.'),
+  ('full', ['g-photo-01.webp'], 'Overview: light, color, people and space as the four selection criteria.', '개요: 빛, 색, 인물, 공간 네 가지 선택 기준.'),
   ('half', ['g-photo-02.webp', 'g-photo-03.webp'], 'Sections on people and technology imagery with good and bad examples.', '인물과 기술 이미지 섹션, 적합·부적합 사례와 함께.'),
  ],
  'presentation': [
@@ -64,10 +64,6 @@ B = {
   ('half', ['g-deck-08.webp', 'g-deck-10.webp'], 'Research and effectiveness decks: data storytelling with charts and diagrams.', '리서치와 성과 자료: 차트와 다이어그램으로 하는 데이터 스토리텔링.'),
   ('half', ['g-deck-03.webp', 'g-deck-06.webp'], 'Discussion and media slides built from the same grid.', '같은 그리드로 만든 토론·미디어 슬라이드.'),
  ],
- 'spasibo': [('full', ['motion-spasibo.png'], 'Frames from the film. The full video is on Behance.', '영상의 프레임. 전체 영상은 Behance에서 볼 수 있습니다.')],
- 'treasury': [('full', ['motion-treasury.png'], 'Frames from the film. The full video is on Behance.', '영상의 프레임. 전체 영상은 Behance에서 볼 수 있습니다.')],
- 'credit-card': [('full', ['motion-credit-card.png'], 'Frames from the 3D film. The full video is on Behance.', '3D 영상의 프레임. 전체 영상은 Behance에서 볼 수 있습니다.')],
- 'mortgage': [('full', ['motion-mortgage.png'], 'Frames from the 3D film. The full video is on Behance.', '3D 영상의 프레임. 전체 영상은 Behance에서 볼 수 있습니다.')],
  'korea-ai-photo': [
   ('full', ['korea-ai-office.webp'], 'Office scene: daylight, real gestures and believable Korean workplaces.', '오피스 장면: 자연광, 실제 같은 제스처, 현실적인 한국 업무 공간.'),
   ('half', ['korea-ai-portrait-01.webp', 'korea-ai-portrait-03.webp'], 'Portraits: character, clothing and gaze set before the prompt.', '인물: 프롬프트 전에 캐릭터, 의상, 시선을 먼저 정합니다.'),
@@ -80,7 +76,7 @@ B = {
   ('half', ['concept-product-04.webp', 'concept-product-09.webp'], 'Light and material studies for beauty and tech.', '뷰티와 테크를 위한 빛과 재질 연구.'),
  ],
  'anu-day1': [
-  ('full', ['anu-day1-final.webp'], 'The product page: a first-day route for travellers landing in Korea.', '제품 페이지: 한국에 도착한 여행자를 위한 첫날 경로.'),
+  ('full', ['anu-day1-final.webp'], 'The product page: a first-day route for travelers landing in Korea.', '제품 페이지: 한국에 도착한 여행자를 위한 첫날 경로.'),
   ('full', ['anu-day1.webp'], 'Inside the guide: step-by-step routes instead of articles.', '가이드 내부: 글 대신 단계별 경로.'),
   ('full', ['anu-day1-design.webp'], 'Design system for the mobile-first guide.', '모바일 퍼스트 가이드의 디자인 시스템.'),
  ],

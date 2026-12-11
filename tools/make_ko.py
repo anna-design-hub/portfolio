@@ -14,8 +14,10 @@ def main(feed_ko, nav_ko, fill):
  ('content="Visual systems, key visuals, motion and web for B2B and tech brands. Open to project work."',
   'content="B2B·테크 브랜드를 위한 비주얼 시스템, 키비주얼, 모션, 웹. 프로젝트 협업 가능."'),
  ('<title>Anna Kuzina — Art Director</title>', '<title>Anna Kuzina — 아트 디렉터</title>'),
- ('<link rel="stylesheet" href="./styles.css?v=24" />',
-  '<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />\n    <link rel="stylesheet" href="../styles.css?v=24" />'),
+ ('<link rel="stylesheet" href="./styles.css?v=25" />',
+  '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />\n    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />\n    <link rel="stylesheet" href="../styles.css?v=25" />'),
+ ('<link rel="canonical" href="https://anna-design-hub.github.io/portfolio/" />', '<link rel="canonical" href="https://anna-design-hub.github.io/portfolio/ko/" />'),
+ ('<meta property="og:url" content="https://anna-design-hub.github.io/portfolio/" />', '<meta property="og:url" content="https://anna-design-hub.github.io/portfolio/ko/" />'),
  ('<a href="#about">ABOUT</a>', '<a href="#about">소개</a>'),
  ('<a href="./assets/Anna_Kuzina_Resume_EN.pdf" target="_blank" rel="noreferrer">CV</a>',
   '<a href="../assets/Anna_Kuzina_Resume_KO.pdf" target="_blank" rel="noreferrer">이력서</a>'),
@@ -23,16 +25,16 @@ def main(feed_ko, nav_ko, fill):
  ('<a href="./" lang="en" hreflang="en" aria-current="page">EN</a>\n            <a href="./ko/" lang="ko" hreflang="ko">KO</a>',
   '<a href="../" lang="en" hreflang="en">EN</a>\n            <a href="./" lang="ko" hreflang="ko" aria-current="page">KO</a>'),
  ('<nav class="lang" aria-label="Language">', '<nav class="lang" aria-label="언어">'),
- ('Art director based in Korea. 8 years in design, 3&nbsp;as&nbsp;AD — visual systems, key visuals and motion for B2B and tech brands.',
-  '한국에서 활동하는 아트 디렉터. 디자인 8년, 아트 디렉션 3년 — B2B·테크 브랜드를 위한 비주얼 시스템, 키비주얼, 모션.'),
+ ('Art director based in Korea. 8 years in design, 3&nbsp;as&nbsp;AD. Visual systems, key visuals and motion for B2B and tech brands.',
+  '한국에서 활동하는 아트 디렉터. 디자인 8년, 아트 디렉션 3년. B2B·테크 브랜드를 위한 비주얼 시스템, 키비주얼, 모션.'),
  ('OPEN TO PROJECT WORK →', '프로젝트 협업 가능 →'),
  ('SCROLL FOR WORK ↓', '작업 보기 ↓'),
  # about
  ('<h2 id="about-title">I turn complex business and tech content into visual systems teams can keep using.</h2>',
   '<h2 id="about-title">복잡한 비즈니스·테크 콘텐츠를 팀이 계속 쓸 수 있는 비주얼 시스템으로 만듭니다.</h2>'),
- ('<p>Since 2020 I have worked across the Sber ecosystem — SberBusiness, SberPro and SberMarketing — growing from designer to art director and head of a visual direction: more than 100 web, editorial and campaign projects, 13 published digital experiences, a multi-city forum identity and a nine-episode video series.</p>',
-  '<p>2020년부터 SberBusiness, SberPro, SberMarketing 등 Sber 생태계에서 일하며 디자이너에서 아트 디렉터, 비주얼 디렉션 리드로 성장했습니다. 100개 이상의 웹·에디토리얼·캠페인 프로젝트, 13개의 공개 디지털 프로젝트, 여러 도시에서 열린 포럼의 아이덴티티, 9편의 교육 영상 시리즈를 진행했습니다.</p>'),
- ('<p>I direct the idea, the visual language and the production behind it — shoots, motion, 3D and AI imagery — and work hands-on with editors, motion designers, developers and external studios. Now based in Korea, working remotely and open to projects with Korean and international teams.</p>',
+ ('<p>Since 2020 I have worked across the Sber ecosystem (SberBusiness, SberPro and SberMarketing), growing from designer to art director and head of a visual direction. More than 100 web, editorial and campaign projects, including 13 published SberPro sites, a multi-city forum identity and a nine-episode video series.</p>',
+  '<p>2020년부터 SberBusiness, SberPro, SberMarketing 등 Sber 생태계에서 일하며 디자이너에서 아트 디렉터, 비주얼 디렉션 리드로 성장했습니다. 100개 이상의 웹·에디토리얼·캠페인 프로젝트를 진행했고, 그중에는 공개된 SberPro 사이트 13개, 여러 도시에서 열린 포럼의 아이덴티티, 9편의 교육 영상 시리즈가 있습니다.</p>'),
+ ('<p>I direct the idea, the visual language and the production behind it: shoots, motion, 3D and AI imagery. I work hands-on with editors, motion designers, developers and external studios. Now based in Korea, I work remotely and am open to projects with Korean and international teams.</p>',
   '<p>아이디어와 비주얼 언어, 그리고 이를 구현하는 촬영·모션·3D·AI 이미지 제작까지 디렉팅하며, 에디터, 모션 디자이너, 개발자, 외부 제작사와 직접 협업합니다. 현재 한국에 거주하며 원격으로 일하고 있고, 한국 및 글로벌 팀과의 프로젝트에 열려 있습니다.</p>'),
  ('<dd>South Korea</dd>', '<dd>대한민국</dd>'),
  ('<dd>8+ years in design · 3+ as art director</dd>', '<dd>디자인 8년+ · 아트 디렉션 3년+</dd>'),
@@ -51,8 +53,18 @@ def main(feed_ko, nav_ko, fill):
  ('<a href="#top">BACK TO TOP ↑</a>', '<a href="#top">맨 위로 ↑</a>'),
  ('aria-label="Close project details">CLOSE ×</button>', 'aria-label="닫기">닫기 ×</button>'),
  ('VIEW PROJECT ↗</a>', '프로젝트 보기 ↗</a>'),
- ('<script src="./script.js?v=24"></script>', '<script src="../script.js?v=24"></script>'),
+ ('<script src="./script.js?v=25"></script>', '<script src="../script.js?v=25"></script>'),
 ]
+  T += [
+   ('decoding="async" alt="Designing the Business of the Future website" />', 'decoding="async" alt="미래의 비즈니스 설계 웹사이트" />'),
+   ('decoding="async" alt="The CDTO Role research website" />', 'decoding="async" alt="CDTO의 역할 리서치 웹사이트" />'),
+   ('decoding="async" alt="Business Succession Stories editorial website" />', 'decoding="async" alt="가업 승계 이야기 에디토리얼 웹사이트" />'),
+   ('decoding="async" alt="Telegram channel visual system guide" />', 'decoding="async" alt="텔레그램 채널 비주얼 시스템 가이드" />'),
+   ('decoding="async" alt="Photo selection guide" />', 'decoding="async" alt="사진 선택 가이드" />'),
+   ('decoding="async" alt="SberBusiness Forums 2023" />', 'decoding="async" alt="SberBusiness 포럼 2023" />'),
+   ('decoding="async" alt="115-FZ educational video series" />', 'decoding="async" alt="115-FZ 교육 영상 시리즈" />'),
+   ('decoding="async" alt="Presentation system" />', 'decoding="async" alt="프레젠테이션 시스템" />'),
+  ]
   T += [
    ('<a href="#category-korea" data-category="korea">KOREA / SELF-INITIATED</a>', '<a href="#category-korea" data-category="korea">KOREA / 자체 프로젝트</a>'),
   ]
@@ -60,7 +72,7 @@ def main(feed_ko, nav_ko, fill):
     n = s.count(a)
     assert n == 1, f'{n}x: {a[:80]}'
     s = s.replace(a, b)
-  s = s.replace('src="./assets/', 'src="../assets/')
+  s = s.replace('src="./assets/', 'src="../assets/').replace('href="./assets/favicon.svg"', 'href="../assets/favicon.svg"')
   s = fill(s, 'FEED', feed_ko)
   s = fill(s, 'NAV', nav_ko)
   import re
