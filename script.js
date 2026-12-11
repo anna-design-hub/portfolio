@@ -1181,7 +1181,17 @@ function activateProjectIndex(panel) {
   projectIndexLinks.forEach((link) => {
     link.classList.toggle('is-active', link.getAttribute('href') === `#${id}`);
   });
-  if (projectIndexCount) projectIndexCount.textContent = `${panel.dataset.index || '01'} / ${String(categoryPanels.length).padStart(2, '0')}`;
+  if (projectIndexCount) {
+    const value = panel.dataset.index || '01';
+    const digit = projectIndexCount.querySelector('[data-count]');
+    if (digit && digit.textContent !== value) {
+      digit.textContent = value;
+      digit.classList.remove('is-rolling');
+      void digit.offsetWidth;
+      digit.classList.add('is-rolling');
+    }
+  }
+  document.dispatchEvent(new CustomEvent('index:section', { detail: panel }));
 }
 
 if ('IntersectionObserver' in window) {
@@ -1448,4 +1458,133 @@ if ('IntersectionObserver' in window && cardVideos.length && !reduceMotion) {
     progress = 1;
     render();
   }
+})();
+
+
+/* Living index: section progress, minimap of the active section, card in view */
+(() => {
+  const aside = document.querySelector('.project-index');
+  const map = aside && aside.querySelector('.project-index__map');
+  if (!map || !categoryPanels.length) return;
+  const thumbsBox = map.querySelector('.project-index__thumbs');
+  const posEl = map.querySelector('[data-map-pos]');
+  const titleEl = map.querySelector('[data-map-title]');
+  const tagsEl = map.querySelector('[data-map-tags]');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const pad = (n) => String(n).padStart(2, '0');
+
+  const bars = projectIndexLinks.map((link) => {
+    const bar = document.createElement('i');
+    bar.className = 'project-index__bar';
+    link.append(bar);
+    return bar;
+  });
+
+  const sections = categoryPanels.map((panel) => {
+    const cards = [...panel.querySelectorAll('.project-card')].map((card) => {
+      const media = card.querySelector('img, video');
+      const file = (media && (media.tagName === 'VIDEO' ? media.dataset.poster : media.getAttribute('src'))) || '';
+      const title = card.querySelector('h3');
+      const tags = card.querySelector('.project-card__meta p, p');
+      return {
+        card,
+        thumb: file.replace(/assets\/([^/]+)$/, 'assets/thumbs/$1'),
+        title: title ? title.firstChild.textContent.trim() : '',
+        tags: tags ? [...tags.childNodes].filter((n) => n.nodeType === 3).map((n) => n.textContent).join('').trim() : ''
+      };
+    });
+    return { panel, cards };
+  });
+
+  let current = null;
+  let currentCard = null;
+  let lockUntil = 0;
+
+  const setNow = (item, index, total) => {
+    posEl.textContent = `${pad(index + 1)} / ${pad(total)}`;
+    map.classList.remove('is-swap');
+    void map.offsetWidth;
+    titleEl.textContent = item ? item.title : '';
+    tagsEl.textContent = item ? item.tags : '';
+    map.classList.add('is-swap');
+  };
+
+  const highlight = (card) => {
+    if (!current || card === currentCard) return;
+    currentCard = card;
+    const index = current.cards.findIndex((c) => c.card === card);
+    [...thumbsBox.children].forEach((t, i) => t.classList.toggle('is-current', i === index));
+    if (index >= 0) setNow(current.cards[index], index, current.cards.length);
+  };
+
+  const showSection = (panel) => {
+    const section = sections.find((s) => s.panel === panel);
+    if (!section || section === current) return;
+    current = section;
+    currentCard = null;
+    thumbsBox.classList.toggle('is-dense', section.cards.length > 9);
+    thumbsBox.replaceChildren(...section.cards.map((item, i) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.tabIndex = -1;
+      button.className = 'project-index__thumb';
+      button.style.setProperty('--i', i);
+      const img = document.createElement('img');
+      img.alt = '';
+      img.decoding = 'async';
+      img.loading = 'lazy';
+      img.src = item.thumb;
+      button.append(img);
+      button.addEventListener('pointerenter', () => {
+        item.card.classList.add('is-pinged');
+        if (typeof playSoftKnock === 'function') playSoftKnock(150 + i * 9, 0.04);
+      });
+      button.addEventListener('pointerleave', () => item.card.classList.remove('is-pinged'));
+      button.addEventListener('click', () => {
+        item.card.classList.remove('is-pinged');
+        highlight(item.card);
+        lockUntil = Date.now() + 1200;
+        item.card.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+      });
+      return button;
+    }));
+    map.classList.remove('is-enter');
+    void map.offsetWidth;
+    map.classList.add('is-enter');
+    const first = section.cards[0];
+    if (first) highlight(first.card);
+  };
+
+  document.addEventListener('index:section', (event) => showSection(event.detail));
+  showSection(categoryPanels[0]);
+
+  // which card sits in the middle of the screen
+  if ('IntersectionObserver' in window) {
+    const cardObserver = new IntersectionObserver((entries) => {
+      if (Date.now() < lockUntil) return;
+      const hit = entries.filter((e) => e.isIntersecting)
+        .sort((a, b) => a.boundingClientRect.left - b.boundingClientRect.left)[0];
+      if (hit) highlight(hit.target);
+    }, { rootMargin: '-42% 0px -42% 0px' });
+    sections.forEach((s) => s.cards.forEach((c) => cardObserver.observe(c.card)));
+  }
+
+  // reading progress through each section
+  let ticking = false;
+  const progress = () => {
+    ticking = false;
+    const mid = window.innerHeight * 0.5;
+    categoryPanels.forEach((panel, i) => {
+      const r = panel.getBoundingClientRect();
+      const p = Math.min(1, Math.max(0, (mid - r.top) / r.height));
+      if (bars[i]) {
+        bars[i].style.transform = `scaleX(${p.toFixed(3)})`;
+        bars[i].classList.toggle('is-done', p >= 1);
+      }
+    });
+  };
+  window.addEventListener('scroll', () => {
+    if (!ticking) { ticking = true; requestAnimationFrame(progress); }
+  }, { passive: true });
+  progress();
 })();

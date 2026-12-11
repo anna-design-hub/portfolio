@@ -17,3 +17,22 @@ s = fill(s, 'NAV', nav_links('en'))
 p.write_text(s, encoding='utf-8')
 import make_ko
 make_ko.main(build_feed('ko'), nav_links('ko'), fill)
+
+# tiny thumbnails for the index minimap (one per card image)
+from PIL import Image
+thumbs = root / 'assets' / 'thumbs'
+thumbs.mkdir(exist_ok=True)
+feed = s.split('<!-- FEED:START -->')[1].split('<!-- FEED:END -->')[0]
+for src in set(re.findall(r'(?:data-poster|<img src)="\./assets/([^"]+\.webp)"', feed)):
+    out = thumbs / src
+    if out.exists():
+        continue
+    im = Image.open(root / 'assets' / src).convert('RGB')
+    w, h = im.size
+    t = 16 / 9
+    if w / h > t:
+        nw = int(h * t); im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+    else:
+        nh = int(w / t); im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+    im.resize((192, 108), Image.LANCZOS).save(out, 'WEBP', quality=74, method=6)
+
