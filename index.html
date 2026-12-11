@@ -24,7 +24,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" />
-    <link rel="stylesheet" href="./styles.css?v=25" />
+    <link rel="stylesheet" href="./styles.css?v=26" />
   </head>
   <body>
     <div class="page-loader" aria-hidden="true">
@@ -205,9 +205,19 @@
     </section>
 
     <section class="about" id="about" aria-labelledby="about-title">
-      <div class="about__head">
-        <span class="about__label">ABOUT / 소개</span>
-        <h2 id="about-title">I turn complex business and tech content into visual systems teams can keep using.</h2>
+      <div class="about__intro" data-system>
+        <div class="about__sticky">
+          <div class="about__head">
+            <span class="about__label">ABOUT / 소개</span>
+            <h2 id="about-title">I turn <em data-step="1">complex business and tech content</em> into <em data-step="2">visual systems</em> <em data-step="3">teams can keep using</em>.</h2>
+            <ol class="about__steps">
+              <li data-step="1"><b>01 / INPUT</b><span>Laws, research, data, interviews</span></li>
+              <li data-step="2"><b>02 / SYSTEM</b><span>Grid, type, color, 3D, rules</span></li>
+              <li data-step="3"><b>03 / IN USE</b><span>100+ projects, many makers, one look</span></li>
+            </ol>
+          </div>
+          <div class="sys" aria-hidden="true"><div class="sys__grid"></div><p class="sys__count"><b>100+</b><span>PROJECTS</span></p></div>
+        </div>
       </div>
 
       <div class="about__body">
@@ -274,6 +284,6 @@
       </div>
     </aside>
 
-    <script src="./script.js?v=25"></script>
+    <script src="./script.js?v=26"></script>
   </body>
 </html>

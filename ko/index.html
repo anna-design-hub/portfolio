@@ -26,7 +26,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
-    <link rel="stylesheet" href="../styles.css?v=25" />
+    <link rel="stylesheet" href="../styles.css?v=26" />
   </head>
   <body>
     <div class="page-loader" aria-hidden="true">
@@ -207,9 +207,19 @@
     </section>
 
     <section class="about" id="about" aria-labelledby="about-title">
-      <div class="about__head">
-        <span class="about__label">ABOUT / 소개</span>
-        <h2 id="about-title">복잡한 비즈니스·테크 콘텐츠를 팀이 계속 쓸 수 있는 비주얼 시스템으로 만듭니다.</h2>
+      <div class="about__intro" data-system>
+        <div class="about__sticky">
+          <div class="about__head">
+            <span class="about__label">ABOUT / 소개</span>
+            <h2 id="about-title"><em data-step="1">복잡한 비즈니스·테크 콘텐츠</em>를 <em data-step="3">팀이 계속 쓸 수 있는</em> <em data-step="2">비주얼 시스템</em>으로 만듭니다.</h2>
+            <ol class="about__steps">
+              <li data-step="1"><b>01 / 입력</b><span>법률, 리서치, 데이터, 인터뷰</span></li>
+              <li data-step="2"><b>02 / 시스템</b><span>그리드, 타이포, 컬러, 3D, 규칙</span></li>
+              <li data-step="3"><b>03 / 활용</b><span>100개 이상의 프로젝트, 여러 제작자, 하나의 룩</span></li>
+            </ol>
+          </div>
+          <div class="sys" aria-hidden="true"><div class="sys__grid"></div><p class="sys__count"><b>100+</b><span>프로젝트</span></p></div>
+        </div>
       </div>
 
       <div class="about__body">
@@ -276,6 +286,6 @@
       </div>
     </aside>
 
-    <script src="../script.js?v=25"></script>
+    <script src="../script.js?v=26"></script>
   </body>
 </html>

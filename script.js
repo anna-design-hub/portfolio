@@ -1255,3 +1255,197 @@ if ('IntersectionObserver' in window && cardVideos.length && !reduceMotion) {
   }, { threshold: 0.2, rootMargin: '200px 0px' });
   cardVideos.forEach((video) => videoObserver.observe(video));
 }
+
+/* About: pinned scroll scene. Raw content -> visual system -> system in use. */
+(() => {
+  const intro = document.querySelector('[data-system]');
+  if (!intro) return;
+  const stage = intro.querySelector('.sys');
+  const gridBox = intro.querySelector('.sys__grid');
+  const words = [...intro.querySelectorAll('h2 em[data-step]')];
+  const steps = [...intro.querySelectorAll('.about__steps li')];
+  const ko = document.documentElement.lang === 'ko';
+  const docs = ko ? [
+    ['법률', '115-FZ: 계좌 차단 위험과 피하는 법'],
+    ['리서치', 'CDTO의 역할: SberPro × TAdviser 연구'],
+    ['데이터', '모델링과 AI가 바꾸는 전략 기획'],
+    ['인터뷰', '창업자와 후계자가 말하는 가업 승계'],
+    ['금융', '명의 계좌와 수익자, 쉽게 설명'],
+    ['AI', 'AI가 기업 안에 만드는 새로운 직무']
+  ] : [
+    ['LAW', '115-FZ: blocking risks and how to avoid them'],
+    ['RESEARCH', 'The CDTO role: a SberPro × TAdviser study'],
+    ['DATA', 'How modeling and AI change strategic planning'],
+    ['INTERVIEW', 'Founders and heirs on passing a business on'],
+    ['FINANCE', 'Nominee accounts and beneficiaries, explained'],
+    ['AI', 'New roles AI creates inside companies']
+  ];
+  const raw = ['hero-web-business-architecture', 'hero-motion-115', 'hero-web-cdto', 'hero-guide-telegram', 'hero-web-succession', 'hero-presentation-strategy'];
+  const covers = ['forum', 'architecture', 'cdto', 'law-115', 'telegram-guide', 'live-growth', 'video-system', 'live-tsifra-s2', 'ai-photo-guide', 'succession', 'live-human-ai', 'presentation'];
+  const tags = ko
+    ? ['그리드', '타이포', '컬러', '3D', '빛', '레이아웃', '모션', '아이콘', '사진', '데이터', '규칙', '톤']
+    : ['GRID', 'TYPE', 'COLOR', '3D', 'LIGHT', 'LAYOUT', 'MOTION', 'ICONS', 'PHOTO', 'DATA', 'RULES', 'TONE'];
+  // scattered "raw content" positions: centre x, centre y (fractions of the stage), rotation, scale
+  const chaos = [
+    [.08, .14, -9, .78], [.36, -.06, 6, .72], [.63, .2, -4, .86], [.9, .04, 11, .7],
+    [.2, .56, 7, .8], [.47, .46, -12, .68], [.74, .62, 5, .9], [.94, .44, -7, .66],
+    [.04, .96, -5, .72], [.33, .93, 10, .76], [.6, 1.02, -8, .66], [.88, .95, 4, .8]
+  ];
+  const isText = (i) => [1, 3, 4, 6, 9, 11].includes(i);
+
+  const tiles = [];
+  let docIndex = 0;
+  let rawIndex = 0;
+  for (let i = 0; i < 12; i += 1) {
+    const tile = document.createElement('div');
+    tile.className = 'sys__tile';
+    if (isText(i)) {
+      const [label, text] = docs[docIndex++];
+      tile.innerHTML = `<div class="sys__doc"><b>${label}</b><span>${text}</span></div>`;
+    } else {
+      const img = document.createElement('img');
+      img.alt = '';
+      img.decoding = 'async';
+      img.dataset.src = `${assetBase}${raw[rawIndex++]}.webp`;
+      tile.append(img);
+    }
+    const cover = document.createElement('img');
+    cover.className = 'sys__cover';
+    cover.alt = '';
+    cover.decoding = 'async';
+    cover.dataset.src = `${assetBase}cover-${covers[i]}-720.webp`;
+    const tag = document.createElement('span');
+    tag.className = 'sys__tag';
+    tag.textContent = tags[i];
+    tile.append(cover, tag);
+    stage.append(tile);
+    tiles.push(tile);
+  }
+
+  // grid lines: drawn during the "system" act
+  const lines = [];
+  const addLine = (vertical) => {
+    const line = document.createElement('i');
+    gridBox.append(line);
+    lines.push({ el: line, vertical });
+  };
+  for (let k = 0; k < 9; k += 1) addLine(k < 5);
+
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const ease = (t) => (t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+  const span = (p, a, b) => ease(clamp((p - a) / (b - a)));
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  let W = 0; let H = 0; let cols = 4; let rows = 3; let cw = 0; let ch = 0; let gap = 8;
+  const layout = () => {
+    W = stage.clientWidth;
+    cols = window.innerWidth <= 900 ? 3 : 4;
+    rows = 12 / cols;
+    gap = W < 500 ? 6 : 10;
+    cw = (W - gap * (cols - 1)) / cols;
+    ch = cw * 9 / 16;
+    H = ch * rows + gap * (rows - 1);
+    stage.style.aspectRatio = 'auto';
+    stage.style.height = `${H}px`;
+    tiles.forEach((t) => { t.style.width = `${cw}px`; t.style.height = `${ch}px`; });
+    // vertical lines at column edges, horizontal at row edges
+    const vx = []; for (let c = 0; c <= cols; c += 1) vx.push(c * (cw + gap) - (c ? gap / 2 : 0) - (c === cols ? gap / 2 : 0));
+    const hy = []; for (let r = 0; r <= rows; r += 1) hy.push(r * (ch + gap) - (r ? gap / 2 : 0) - (r === rows ? gap / 2 : 0));
+    let vi = 0; let hi = 0;
+    lines.forEach((l) => {
+      if (l.vertical) {
+        const x = vx[vi++];
+        if (x === undefined) { l.el.style.display = 'none'; return; }
+        Object.assign(l.el.style, { display: '', left: `${x + 14}px`, top: '0px', width: '1px', height: `${H + 28}px` });
+      } else {
+        const y = hy[hi++];
+        if (y === undefined) { l.el.style.display = 'none'; return; }
+        Object.assign(l.el.style, { display: '', top: `${y + 14}px`, left: '0px', height: '1px', width: `${W + 28}px` });
+      }
+    });
+  };
+
+  let loaded = false;
+  const loadImages = () => {
+    if (loaded) return;
+    loaded = true;
+    stage.querySelectorAll('img[data-src]').forEach((img) => { img.src = img.dataset.src; });
+  };
+
+  let progress = reduce ? 1 : 0;
+  const render = (time = 0) => {
+    const p = progress;
+    const enter = span(p, .03, .28);
+    const assemble = span(p, .36, .62);
+    const wobble = 1 - assemble;
+    tiles.forEach((tile, i) => {
+      const [cx0, cy0, cr, cs0] = chaos[i];
+      // phones: keep the scatter tighter so it stays under the headline
+      const cx = cols === 3 ? .12 + cx0 * .76 : cx0;
+      const cy = cols === 3 ? .08 + cy0 * .84 : cy0;
+      const cs = cols === 3 ? cs0 * .92 : cs0;
+      const gx = (i % cols) * (cw + gap);
+      const gy = Math.floor(i / cols) * (ch + gap);
+      // chaos position (top-left), arriving from further out
+      const spread = 1 + (1 - enter) * .5;
+      const ox = (cx - .5) * W * spread + W / 2 - cw / 2;
+      const oy = (cy - .5) * H * spread + H / 2 - ch / 2;
+      const drift = reduce ? 0 : Math.sin(time / 900 + i * 1.7) * 5 * wobble;
+      const x = ox + (gx - ox) * assemble + drift;
+      const y = oy + (gy - oy) * assemble + Math.cos(time / 1100 + i) * 4 * wobble * (reduce ? 0 : 1);
+      const r = cr * (1 - assemble) * (.6 + .4 * enter);
+      const s = cs + (1 - cs) * assemble;
+      tile.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) rotate(${r.toFixed(2)}deg) scale(${s.toFixed(3)})`;
+      tile.style.opacity = clamp(enter * 1.4 - i * .03).toFixed(3);
+      tile.classList.toggle('is-tagged', p > .5 + i * .012 && p < .92);
+      tile.classList.toggle('is-used', p > .7 + i * .018);
+    });
+    const draw = span(p, .44, .64);
+    const fade = 1 - span(p, .8, .96) * .7;
+    lines.forEach((l, k) => {
+      const d = clamp(draw * 1.3 - k * .04);
+      l.el.style.transform = l.vertical ? `scaleY(${d})` : `scaleX(${d})`;
+      l.el.style.opacity = (d > 0 ? fade : 0).toFixed(3);
+    });
+    const fills = [span(p, .04, .3), span(p, .36, .62), span(p, .68, .9)];
+    words.forEach((w) => {
+      const f = fills[Number(w.dataset.step) - 1];
+      w.style.setProperty('--fill', f.toFixed(3));
+      w.classList.toggle('is-on', f > .05);
+    });
+    const current = p < .33 ? 1 : p < .65 ? 2 : 3;
+    steps.forEach((li) => li.classList.toggle('is-on', Number(li.dataset.step) <= current && p > .02));
+    stage.classList.toggle('is-final', p > .86);
+  };
+
+  const measure = () => {
+    if (reduce) return;
+    const rect = intro.getBoundingClientRect();
+    const total = rect.height - window.innerHeight;
+    progress = total > 0 ? clamp(-rect.top / total) : 1;
+  };
+
+  let running = false;
+  let raf = 0;
+  const loop = (t) => { measure(); render(t); if (running) raf = requestAnimationFrame(loop); };
+
+  layout();
+  render();
+  window.addEventListener('resize', () => { layout(); measure(); render(); });
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver((entries) => {
+      entries.forEach((entry) => { if (entry.isIntersecting) loadImages(); });
+    }, { rootMargin: '1200px 0px' }).observe(intro);
+    new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting && !running && !reduce) { running = true; raf = requestAnimationFrame(loop); }
+        if (!entry.isIntersecting) { running = false; cancelAnimationFrame(raf); }
+      });
+    }).observe(intro);
+  } else {
+    loadImages();
+    progress = 1;
+    render();
+  }
+})();
