@@ -1,13 +1,15 @@
 """Behance-style case feeds: list of (layout, [images], caption_en, caption_ko). layout: full | half."""
 B = {
  'tsifra': [
-  ('full', ['tsifra-s2-cover.webp'], 'Season 2 landing: the studio table and quotes from the episodes as the first screen.', '시즌 2 랜딩: 스튜디오 테이블과 에피소드 속 인용문으로 만든 첫 화면.'),
-  ('half', ['tsifra-studio-lamps.webp', 'tsifra-studio-palette.webp'], 'Studio concept: vertical light lines and a soft four-color palette that every frame keeps.', '스튜디오 콘셉트: 세로 조명 라인과 부드러운 4색 팔레트가 모든 장면을 하나로 묶습니다.'),
+  ('full', ['tsifra-prep-board.webp'], 'Preparation: glass panels and lamps marked on the frame, a light-angle check, lighting style, composition, palette, guest wardrobe and props. Every detail of the set was chosen before the shoot.', '준비: 화면 위에 유리 패널과 조명 위치를 표시하고, 조명 각도·조명 스타일·화면 구성·컬러 팔레트·출연자 의상·소품까지 촬영 전에 모두 정했습니다.'),
+  ('full', ['tsifra-set-check.webp'], 'Set check with the crew before the guests arrive.', '출연자가 오기 전, 촬영팀과 함께 세트를 점검하는 모습.'),
+  ('full', ['tsifra-shot-sketches.webp'], 'Shot plan: a sketch for every camera angle in the discussion and case-interview formats, next to the frame we shot.', '촬영 계획: 토론과 케이스 인터뷰 포맷의 모든 카메라 앵글을 스케치하고, 실제 촬영 화면과 나란히 놓았습니다.'),
+  ('full', ['tsifra-on-set.webp'], 'On set: makeup, multicam, the camera monitor and the crew.', '촬영 현장: 메이크업, 멀티캠, 카메라 모니터, 촬영팀.'),
   ('full', ['tsifra-titles.webp'], 'Speaker title: a frosted-glass plate that names the guest without covering the shot.', '출연자 자막: 화면을 가리지 않는 반투명 유리 플레이트.'),
-  ('full', ['tsifra-graphics.webp'], 'On-screen graphics: big numbers, data dashboards and topic plates in one system.', '화면 그래픽: 큰 숫자, 데이터 대시보드, 주제 플레이트가 하나의 시스템으로.'),
-  ('full', ['tsifra-storyboard.webp'], 'Opening storyboard: from the SberPro logo through the player interface to the series title.', '오프닝 스토리보드: SberPro 로고에서 플레이어 인터페이스를 거쳐 시리즈 타이틀까지.'),
-  ('full', ['tsifra-announces.webp'], 'Episode announcements: one template for every guest line-up.', '에피소드 공지: 출연진이 바뀌어도 하나의 템플릿.'),
-  ('half', ['tsifra-s2-landing.webp', 'page-tsifra-s1.webp'], 'Landing pages for both seasons carry the same visual system to the web.', '두 시즌의 랜딩페이지가 같은 비주얼 시스템을 웹으로 이어갑니다.'),
+  ('full', ['tsifra-graphics-before-after.webp'], 'Graphics, before and after: definitions and data sit beside the speaker in the same glass style.', '그래픽 적용 전 → 후: 용어 설명과 데이터를 같은 유리 스타일로 화자 옆에 배치했습니다.'),
+  ('full', ['tsifra-opening-s1.webp'], 'Season 1 opening storyboard: from the SberPro logo through the player interface to the series title.', '시즌 1 오프닝 스토리보드: SberPro 로고에서 플레이어 인터페이스를 거쳐 시리즈 타이틀까지.'),
+  ('full', ['tsifra-opening-s2.webp'], 'Season 2 opening: a darker, deeper version of the same palette.', '시즌 2 오프닝: 같은 팔레트를 더 깊고 어둡게 확장했습니다.'),
+  ('half', ['tsifra-site-s2.webp', 'tsifra-site-episodes.webp'], 'Live pages: the season 2 landing and the episode list carry the studio look to the web.', '실제 페이지: 시즌 2 랜딩과 에피소드 목록이 스튜디오의 룩을 웹으로 이어갑니다.'),
  ],
  'law-115': [
   ('full', ['g-115-final.webp'], 'Final frames: short typographic messages over the presenter, one per idea.', '최종 프레임: 진행자 위에 놓인 짧은 타이포 메시지, 장면마다 하나의 메시지.'),
