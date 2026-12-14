@@ -124,7 +124,7 @@ KOREA_NOTE = ('Concept work, not client commissions. Made to show how I would ap
               '클라이언트 의뢰가 아닌 콘셉트 작업입니다. 한국 브랜드라면 어떻게 접근할지 보여주기 위해 만들었습니다.')
 
 
-COVERS = {'mortgage': 'cover-mortgage.webp', 'credit-card': 'cover-credit-card.webp', 'spasibo': 'cover-spasibo.webp', 'law-115': 'cover-law-115.webp', 'ai-photo-guide': 'cover-ai-photo-guide.webp', 'succession': 'cover-succession.webp', 'architecture': 'cover-architecture.webp', 'cdto': 'cover-cdto.webp', 'photo-guide': 'cover-photo-guide.webp', 'presentation': 'cover-presentation.webp', 'forum': 'cover-forum.webp', 'treasury': 'cover-treasury.webp', 'telegram-guide': 'cover-telegram-guide.webp', 'video-system': 'cover-video-system.webp'}
+COVERS = {'mortgage': 'cover-mortgage.webp', 'credit-card': 'cover-credit-card.webp', 'spasibo': 'cover-spasibo.webp', 'law-115': 'cover-law-115.webp', 'ai-photo-guide': 'cover-ai-photo-guide.webp', 'succession': 'cover-succession.webp', 'architecture': 'cover-architecture.webp', 'cdto': 'cover-cdto.webp', 'photo-guide': 'cover-photo-guide.webp', 'presentation': 'cover-presentation.webp', 'forum': 'cover-forum-stage.webp', 'treasury': 'cover-treasury.webp', 'telegram-guide': 'cover-telegram-guide.webp', 'video-system': 'cover-video-system.webp'}
 
 ANIM = {'video-system': 'anim-video-system.mp4', 'photo-guide': 'anim-photo-guide.mp4', 
         'succession': 'anim-succession.mp4', 'ai-photo-guide': 'anim-ai-photo-guide.mp4'}

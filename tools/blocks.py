@@ -21,9 +21,11 @@ B = {
  ],
  'forum': [
   ('full', ['motion-forum.webp'], 'Key visual: a glass ring with knitted 3D textures, the core image of the forum series.', '키비주얼: 니트 질감의 3D 오브젝트와 유리 링, 포럼 시리즈의 핵심 이미지.'),
-  ('half', ['d-forum-1.webp', 'd-forum-3.webp'], 'Texture close-up and the broadcast countdown built from the same 3D language.', '질감 디테일과 같은 3D 언어로 만든 방송 카운트다운.'),
-  ('full', ['motion-feature.webp'], 'Broadcast package: countdowns, pauses, speaker plates and product screens.', '방송 패키지: 카운트다운, 휴식 화면, 연사 플레이트, 상품 화면.'),
-  ('half', ['d-forum-4.webp', 'd-forum-5.webp'], 'Event title and product icons: one system from stage to screen.', '행사 타이틀과 상품 아이콘: 무대부터 화면까지 하나의 시스템.'),
+  ('full', ['forum-on-site.webp'], 'On site: the stage screens, panel discussions and full halls in several cities.', '행사 현장: 여러 도시에서 열린 포럼의 무대 스크린, 패널 토론, 가득 찬 객석.'),
+  ('full', ['forum-broadcast.webp'], 'Broadcast package: opening title, countdown, technical pause, speaker plates and session screens in one system.', '방송 그래픽: 오프닝 타이틀, 카운트다운, 휴식 화면, 연사 플레이트, 세션 화면을 하나의 시스템으로.'),
+  ('full', ['forum-identity-print.webp'], 'Identity and print: city posters and press walls, the invitation with the programme, and social banners for every session.', '행사 아이덴티티와 인쇄물: 도시별 포스터와 포토월, 프로그램이 담긴 초대장, 세션별 SNS 배너.'),
+  ('full', ['forum-3d-opening.webp'], '3D opening film. Creative lead: Anna Kuzina. Animation and production: Multiways.', '3D 오프닝 영상. 크리에이티브 리드: 안나 쿠지나, 애니메이션·제작: Multiways.'),
+  ('full', ['motion-feature.webp'], 'Broadcast package for the forum series: countdowns, pauses, speaker plates and product screens.', '포럼 시리즈 방송 패키지: 카운트다운, 휴식 화면, 연사 플레이트, 상품 화면.'),
  ],
  'cdto': [
   ('full', ['web-cdto.webp'], 'First screen: the study title set over an AI-generated glass visual.', '첫 화면: AI로 만든 유리 비주얼 위에 놓인 연구 타이틀.'),
