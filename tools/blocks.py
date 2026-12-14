@@ -12,10 +12,11 @@ B = {
   ('half', ['tsifra-site-s2.webp', 'tsifra-site-episodes.webp'], 'Live pages: the season 2 landing and the episode list carry the studio look to the web.', '실제 페이지: 시즌 2 랜딩과 에피소드 목록이 스튜디오의 룩을 웹으로 이어갑니다.'),
  ],
  'law-115': [
-  ('full', ['g-115-final.webp'], 'Final frames: short typographic messages over the presenter, one per idea.', '최종 프레임: 진행자 위에 놓인 짧은 타이포 메시지, 장면마다 하나의 메시지.'),
+  ('full', ['law115-location.webp'], 'Location from scratch: the room layout, presenter wardrobe and branded hoodie, rented and bought furniture, and the props table.', '로케이션을 처음부터 구성: 공간 배치, 진행자 의상과 브랜드 후디, 렌탈·구매 가구, 소품 리스트까지 직접 정했습니다.'),
   ('half', ['d-law-115-1.webp', 'd-law-115-2.webp'], 'Storyboards: every scene sketched before the shoot, from framing to title placement.', '스토리보드: 촬영 전 모든 장면을 구도와 자막 위치까지 스케치했습니다.'),
-  ('full', ['g-115-concept.webp'], 'Concept board: how the 3D objects, light and titles work together.', '콘셉트 보드: 3D 오브젝트, 빛, 타이틀이 함께 작동하는 방식.'),
-  ('half', ['d-law-115-3.webp', 'd-law-115-4.webp'], 'Graphic objects and title frames share one teal palette across nine episodes.', '그래픽 오브젝트와 타이틀 프레임이 9편 내내 같은 청록 팔레트를 공유합니다.'),
+  ('full', ['law115-casting-set.webp'], 'Presenter casting and the shoot: a self-tape, the set with the camera team, a color check and the multicam monitor.', '진행자 캐스팅과 촬영: 셀프 테이프, 촬영팀과 함께한 세트, 컬러 체크, 멀티캠 모니터.'),
+  ('full', ['law115-final-frames.webp'], 'Final frames: one short typographic message per scene, placed in the space left for it in the storyboard.', '최종 장면: 장면마다 하나의 짧은 타이포 메시지를, 스토리보드에서 미리 비워 둔 자리에 놓았습니다.'),
+  ('full', ['law115-3d-ui.webp'], '3D and interface graphics: soft teal objects, fabric and glass UI cards that explain the rules between the presenter scenes.', '3D와 인터페이스 그래픽: 부드러운 청록 오브젝트, 패브릭, 유리 UI 카드가 진행자 장면 사이에서 규정을 설명합니다.'),
   ('full', ['g-115-process.webp'], 'Production board: storyboards, 3D, palette and final frames in one place for the team.', '제작 보드: 스토리보드, 3D, 팔레트, 최종 프레임을 팀을 위해 한곳에.'),
  ],
  'forum': [

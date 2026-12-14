@@ -380,11 +380,11 @@ const caseStudiesEn = {
   'law-115': {
     eyebrow: 'SBERBUSINESS / 9-EPISODE SERIES',
     intro: 'A nine-part educational video series about 115-FZ.',
-    role: 'Art direction · Film crew selection · On-set direction · Video graphic design',
+    role: "Art direction · Location & set · Wardrobe & props · Presenter casting · Storyboards · On-set direction · Video graphics · 3D",
     output: '9 videos · Concept · Storyboards · Filming · Graphics · Post-production',
-    blocks: [{ layout: "full", images: ["g-115-final.webp"], caption: "Final frames: short typographic messages over the presenter, one per idea." }, { layout: "half", images: ["d-law-115-1.webp", "d-law-115-2.webp"], caption: "Storyboards: every scene sketched before the shoot, from framing to title placement." }, { layout: "full", images: ["g-115-concept.webp"], caption: "Concept board: how the 3D objects, light and titles work together." }, { layout: "half", images: ["d-law-115-3.webp", "d-law-115-4.webp"], caption: "Graphic objects and title frames share one teal palette across nine episodes." }, { layout: "full", images: ["g-115-process.webp"], caption: "Production board: storyboards, 3D, palette and final frames in one place for the team." }],
-    details: ['d-law-115-1.webp', 'd-law-115-2.webp', 'd-law-115-3.webp', 'd-law-115-4.webp'],
-    gallery: ['motion-115.webp', 'g-115-concept.webp', 'g-115-process.webp', 'g-115-final.webp'],
+    blocks: [{ layout: "full", images: ["law115-location.webp"], caption: "Location from scratch: the room layout, presenter wardrobe and branded hoodie, rented and bought furniture, and the props table." }, { layout: "half", images: ["d-law-115-1.webp", "d-law-115-2.webp"], caption: "Storyboards: every scene sketched before the shoot, from framing to title placement." }, { layout: "full", images: ["law115-casting-set.webp"], caption: "Presenter casting and the shoot: a self-tape, the set with the camera team, a color check and the multicam monitor." }, { layout: "full", images: ["law115-final-frames.webp"], caption: "Final frames: one short typographic message per scene, placed in the space left for it in the storyboard." }, { layout: "full", images: ["law115-3d-ui.webp"], caption: "3D and interface graphics: soft teal objects, fabric and glass UI cards that explain the rules between the presenter scenes." }, { layout: "full", images: ["g-115-process.webp"], caption: "Production board: storyboards, 3D, palette and final frames in one place for the team." }],
+    details: [],
+    gallery: ['law115-location.webp', 'd-law-115-1.webp', 'd-law-115-2.webp', 'law115-casting-set.webp', 'law115-final-frames.webp', 'law115-3d-ui.webp', 'g-115-process.webp'],
     link: 'https://sberbusiness.live/spetsproekty/video-115-fz',
     story: [
       ['01 / CHALLENGE', 'Make a sensitive subject clear and trustworthy.', 'Turn complex financial regulation into a video series that a non-specialist audience could understand.'],
@@ -777,11 +777,11 @@ const caseStudiesKo = {
   'law-115': {
     eyebrow: 'SBERBUSINESS / 9-EPISODE SERIES',
     intro: '러시아 금융 규제 115-FZ를 설명하는 9편의 교육 영상 시리즈입니다.',
-    role: '아트 디렉션 · 촬영팀 선정 · 현장 디렉션 · 영상 그래픽 디자인',
+    role: "아트 디렉션 · 로케이션·세트 · 의상·소품 · 진행자 캐스팅 · 스토리보드 · 현장 디렉션 · 영상 그래픽 · 3D",
     output: '영상 9편 · 콘셉트 · 스토리보드 · 촬영 · 그래픽 · 후반 제작',
-    blocks: [{ layout: "full", images: ["g-115-final.webp"], caption: "최종 프레임: 진행자 위에 놓인 짧은 타이포 메시지, 장면마다 하나의 메시지." }, { layout: "half", images: ["d-law-115-1.webp", "d-law-115-2.webp"], caption: "스토리보드: 촬영 전 모든 장면을 구도와 자막 위치까지 스케치했습니다." }, { layout: "full", images: ["g-115-concept.webp"], caption: "콘셉트 보드: 3D 오브젝트, 빛, 타이틀이 함께 작동하는 방식." }, { layout: "half", images: ["d-law-115-3.webp", "d-law-115-4.webp"], caption: "그래픽 오브젝트와 타이틀 프레임이 9편 내내 같은 청록 팔레트를 공유합니다." }, { layout: "full", images: ["g-115-process.webp"], caption: "제작 보드: 스토리보드, 3D, 팔레트, 최종 프레임을 팀을 위해 한곳에." }],
-    details: ['d-law-115-1.webp', 'd-law-115-2.webp', 'd-law-115-3.webp', 'd-law-115-4.webp'],
-    gallery: ['motion-115.webp', 'g-115-concept.webp', 'g-115-process.webp', 'g-115-final.webp'],
+    blocks: [{ layout: "full", images: ["law115-location.webp"], caption: "로케이션을 처음부터 구성: 공간 배치, 진행자 의상과 브랜드 후디, 렌탈·구매 가구, 소품 리스트까지 직접 정했습니다." }, { layout: "half", images: ["d-law-115-1.webp", "d-law-115-2.webp"], caption: "스토리보드: 촬영 전 모든 장면을 구도와 자막 위치까지 스케치했습니다." }, { layout: "full", images: ["law115-casting-set.webp"], caption: "진행자 캐스팅과 촬영: 셀프 테이프, 촬영팀과 함께한 세트, 컬러 체크, 멀티캠 모니터." }, { layout: "full", images: ["law115-final-frames.webp"], caption: "최종 장면: 장면마다 하나의 짧은 타이포 메시지를, 스토리보드에서 미리 비워 둔 자리에 놓았습니다." }, { layout: "full", images: ["law115-3d-ui.webp"], caption: "3D와 인터페이스 그래픽: 부드러운 청록 오브젝트, 패브릭, 유리 UI 카드가 진행자 장면 사이에서 규정을 설명합니다." }, { layout: "full", images: ["g-115-process.webp"], caption: "제작 보드: 스토리보드, 3D, 팔레트, 최종 프레임을 팀을 위해 한곳에." }],
+    details: [],
+    gallery: ['law115-location.webp', 'd-law-115-1.webp', 'd-law-115-2.webp', 'law115-casting-set.webp', 'law115-final-frames.webp', 'law115-3d-ui.webp', 'g-115-process.webp'],
     link: 'https://sberbusiness.live/spetsproekty/video-115-fz',
     story: [
       ['01 / 과제', '민감한 주제를 명확하고 신뢰감 있게.', '복잡한 금융 규제를 비전문가도 이해할 수 있는 영상 시리즈로 만들어야 했습니다.'],
