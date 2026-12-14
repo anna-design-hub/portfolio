@@ -1114,6 +1114,7 @@ function openProjectCase(card) {
   }
 
   lastCaseCard = card;
+  document.dispatchEvent(new CustomEvent('case:open', { detail: card }));
   categoriesSection.classList.add('is-case-open');
   root.classList.add('case-open');
   casePanel.classList.add('is-open');
@@ -1558,16 +1559,27 @@ if ('IntersectionObserver' in window && cardVideos.length && !reduceMotion) {
   document.addEventListener('index:section', (event) => showSection(event.detail));
   showSection(categoryPanels[0]);
 
-  // which card sits in the middle of the screen
-  if ('IntersectionObserver' in window) {
-    const cardObserver = new IntersectionObserver((entries) => {
-      if (Date.now() < lockUntil) return;
-      const hit = entries.filter((e) => e.isIntersecting)
-        .sort((a, b) => a.boundingClientRect.left - b.boundingClientRect.left)[0];
-      if (hit) highlight(hit.target);
-    }, { rootMargin: '-42% 0px -42% 0px' });
-    sections.forEach((s) => s.cards.forEach((c) => cardObserver.observe(c.card)));
-  }
+  // which card is in view: rows pass the middle of the screen, cards light up left to right
+  const pickCard = () => {
+    if (!current || Date.now() < lockUntil) return;
+    const mid = window.innerHeight * 0.5;
+    const rows = [];
+    current.cards.forEach((c) => {
+      const r = c.card.getBoundingClientRect();
+      if (!r.height) return;
+      let row = rows.find((x) => Math.abs(x.top - r.top) < 4);
+      if (!row) { row = { top: r.top, bottom: r.bottom, cards: [] }; rows.push(row); }
+      row.bottom = Math.max(row.bottom, r.bottom);
+      row.cards.push({ c, left: r.left });
+    });
+    if (!rows.length) return;
+    rows.sort((x, y) => x.top - y.top);
+    let row = rows.find((x) => mid >= x.top && mid < x.bottom + 8);
+    if (!row) row = mid < rows[0].top ? rows[0] : rows[rows.length - 1];
+    row.cards.sort((x, y) => x.left - y.left);
+    const t = Math.min(0.999, Math.max(0, (mid - row.top) / Math.max(1, row.bottom - row.top + 8)));
+    highlight(row.cards[Math.floor(t * row.cards.length)].c.card);
+  };
 
   // reading progress through each section
   let ticking = false;
@@ -1584,7 +1596,65 @@ if ('IntersectionObserver' in window && cardVideos.length && !reduceMotion) {
     });
   };
   window.addEventListener('scroll', () => {
-    if (!ticking) { ticking = true; requestAnimationFrame(progress); }
+    if (!ticking) { ticking = true; requestAnimationFrame(() => { progress(); pickCard(); }); }
   }, { passive: true });
   progress();
+  pickCard();
+})();
+
+
+/* Works rail: all projects beside an open case, jump without closing */
+(() => {
+  if (!projectCards.length || !casePanel) return;
+  const rail = document.createElement('nav');
+  rail.className = 'case-rail';
+  rail.setAttribute('aria-label', 'All work');
+  const head = document.createElement('p');
+  head.className = 'case-rail__head';
+  head.textContent = document.documentElement.lang === 'ko' ? '전체 작업' : 'ALL WORK';
+  rail.append(head);
+  const items = [];
+  categoryPanels.forEach((panel) => {
+    const cards = [...panel.querySelectorAll('.project-card[data-case]')];
+    if (!cards.length) return;
+    const group = document.createElement('div');
+    group.className = 'case-rail__group';
+    const label = document.createElement('span');
+    label.className = 'case-rail__label';
+    label.textContent = `${panel.dataset.index || ''}  ${panel.dataset.title || ''}`.trim();
+    const list = document.createElement('div');
+    list.className = 'case-rail__list';
+    cards.forEach((card) => {
+      const media = card.querySelector('img, video');
+      const file = (media && (media.tagName === 'VIDEO' ? media.dataset.poster : media.getAttribute('src'))) || '';
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'case-rail__item';
+      const img = document.createElement('img');
+      img.alt = '';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.src = file.replace(/assets\/([^/]+)$/, 'assets/thumbs/$1');
+      const name = document.createElement('span');
+      name.textContent = (card.querySelector('h3')?.firstChild?.textContent || '').trim();
+      button.append(img, name);
+      button.addEventListener('pointerenter', () => { if (typeof playSoftKnock === 'function') playSoftKnock(170, 0.035); });
+      button.addEventListener('click', () => {
+        openProjectCase(card);
+        card.scrollIntoView({ behavior: 'auto', block: 'center' });
+      });
+      list.append(button);
+      items.push({ card, button });
+    });
+    group.append(label, list);
+    rail.append(group);
+  });
+  document.body.append(rail);
+  document.addEventListener('case:open', (event) => {
+    items.forEach(({ card, button }) => {
+      const on = card === event.detail;
+      button.classList.toggle('is-current', on);
+      if (on) button.scrollIntoView({ block: 'nearest' });
+    });
+  });
 })();
