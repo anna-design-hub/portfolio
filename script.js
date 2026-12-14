@@ -1658,3 +1658,15 @@ if ('IntersectionObserver' in window && cardVideos.length && !reduceMotion) {
     });
   });
 })();
+
+// Deep links: #tsifra, #law-115, #forum ... open that case directly
+(function () {
+  function go() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (!id) return;
+    const card = document.querySelector('.project-card[data-case="' + id.replace(/"/g, '') + '"]');
+    if (card) openProjectCase(card);
+  }
+  window.addEventListener('load', () => setTimeout(go, 300));
+  window.addEventListener('hashchange', go);
+})();
