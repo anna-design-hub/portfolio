@@ -1962,9 +1962,9 @@ html.case-open .categories .project-index { opacity: 0; pointer-events: none; }
 }
 
 /* v30 · inactive sections stay dimmed all the time; hover/active just light up */
-.project-index__nav a { color: #666; opacity: .42; }
+.project-index__nav a { color: #8c8c8a; opacity: .5; }
 .project-index__nav:has(a:hover) a,
-.project-index__nav:has(a:focus-visible) a { color: #666; opacity: .42; }
+.project-index__nav:has(a:focus-visible) a { color: #8c8c8a; opacity: .5; }
 .project-index__nav a:hover,
 .project-index__nav a:focus-visible,
 .project-index__nav a.is-active,

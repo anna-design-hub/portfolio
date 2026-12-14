@@ -76,7 +76,7 @@ CATEGORIES = [
              '115-FZ EDUCATIONAL VIDEO SERIES', '115-FZ 교육 영상 시리즈',
              '9 EPISODES · ON-SET DIRECTION', '9편 · 현장 디렉션'),
             ('case', 'tsifra', 'landscape', 'cover-live-tsifra-s2.webp',
-             'TSIFRA V DELE · SEASONS 1–2', 'Цифра в деле · 시즌 1–2',
+             'TSIFRA V DELE · SEASONS 1–2', 'TSIFRA V DELE · 시즌 1–2',
              'STUDIO · SHOOT · GRAPHICS · WEB', '스튜디오 · 촬영 · 그래픽 · 웹'),
             ('case', 'credit-card', 'portrait', 'motion-credit-card.webp',
              'SBERBUSINESS CREDIT CARD', 'SberBusiness 신용카드',
