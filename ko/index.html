@@ -26,7 +26,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
-    <link rel="stylesheet" href="../styles.css?v=28" />
+    <link rel="stylesheet" href="../styles.css?v=29" />
   </head>
   <body>
     <div class="page-loader" aria-hidden="true">
@@ -271,9 +271,14 @@
         <button class="case-panel__close" type="button" aria-label="닫기">닫기 ×</button>
       </div>
       <div class="case-panel__scroll">
-        <p class="case-panel__eyebrow"></p>
-        <h2 id="case-panel-title"></h2>
-        <p class="case-panel__intro"></p>
+        <div class="case-panel__head">
+          <div class="case-panel__titles">
+            <p class="case-panel__eyebrow"></p>
+            <h2 id="case-panel-title"></h2>
+            <p class="case-panel__intro"></p>
+          </div>
+          <div class="case-panel__actions"><a class="case-panel__link" href="#" target="_blank" rel="noreferrer" hidden>프로젝트 보기 ↗</a></div>
+        </div>
         <dl class="case-panel__meta">
           <div><dt>ROLE / 역할</dt><dd data-case-role></dd></div>
           <div><dt>OUTPUT / 결과물</dt><dd data-case-output></dd></div>
@@ -287,10 +292,9 @@
         <div class="case-panel__feed" hidden></div>
         <div class="case-panel__details" hidden><p class="case-panel__details-label">DETAILS / 디테일</p><div class="case-panel__details-grid"></div></div>
         <div class="case-panel__gallery" hidden></div>
-        <a class="case-panel__link" href="#" target="_blank" rel="noreferrer" hidden>프로젝트 보기 ↗</a>
       </div>
     </aside>
 
-    <script src="../script.js?v=28"></script>
+    <script src="../script.js?v=29"></script>
   </body>
 </html>
