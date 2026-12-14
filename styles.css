@@ -1960,3 +1960,13 @@ html.case-open .categories .project-index { opacity: 0; pointer-events: none; }
   .case-panel__head { grid-template-columns: 1fr; gap: 16px; }
   .case-panel__actions { flex-direction: row; flex-wrap: wrap; align-items: flex-start; }
 }
+
+/* v30 · inactive sections stay dimmed all the time; hover/active just light up */
+.project-index__nav a { color: #666; opacity: .42; }
+.project-index__nav:has(a:hover) a,
+.project-index__nav:has(a:focus-visible) a { color: #666; opacity: .42; }
+.project-index__nav a:hover,
+.project-index__nav a:focus-visible,
+.project-index__nav a.is-active,
+.project-index__nav:has(a:hover) a:hover,
+.project-index__nav:has(a:hover) a.is-active { color: var(--white); opacity: 1; }
