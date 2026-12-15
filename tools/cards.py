@@ -107,12 +107,12 @@ DESC = {
                        '반복 제작을 위한 실무형 가이드와 경영진 프레젠테이션 시스템.'),
     'category-art': ('Events, video series and promo films I art-directed.',
                      '아트 디렉션을 맡은 행사, 영상 시리즈, 프로모션 영상.'),
-    'category-korea': ('Self-initiated work for the Korean market: concepts and my own product.',
-                       '한국 시장을 위한 자체 프로젝트: 콘셉트 작업과 직접 만든 제품.'),
+    'category-korea': ('Self-initiated projects for the Korean market: a digital product I planned and launched myself, and concept work for Korean brands.',
+                       '한국 시장을 위한 자체 프로젝트입니다. 직접 기획하고 출시한 디지털 제품과 한국 브랜드를 위한 콘셉트 작업을 소개합니다.'),
 }
 
-KOREA_NOTE = ('Concept work, not client commissions. Made to show how I would approach Korean brands.',
-              '클라이언트 의뢰가 아닌 콘셉트 작업입니다. 한국 브랜드라면 어떻게 접근할지 보여주기 위해 만들었습니다.')
+KOREA_NOTE = ('ANU is my own launched product (16K followers in 4 months). The other two are concepts for Korean brands.',
+              'ANU는 직접 출시한 제품입니다(4개월 만에 팔로워 1.6만 명). 나머지 두 작업은 한국 브랜드를 위한 콘셉트입니다.')
 
 
 COVERS = {'mortgage': 'cover-mortgage.webp', 'credit-card': 'cover-credit-card.webp', 'spasibo': 'cover-spasibo.webp', 'law-115': 'cover-law-115.webp', 'ai-photo-guide': 'cover-ai-photo-guide.webp', 'succession': 'cover-succession.webp', 'architecture': 'cover-architecture.webp', 'cdto': 'cover-cdto.webp', 'protech': 'cover-protech.webp', 'tsifra-sites': 'cover-tsifra-sites.webp', 'editorial': 'cover-live-growth.webp', 'genai': 'cover-genai.webp', 'sustainability': 'cover-sustainability.webp', 'special-covers': 'cover-special-covers.webp', 'zaimi-slot': 'cover-zaimi-slot.webp', 'algorithms': 'cover-algorithms.webp', 'photo-guide': 'cover-photo-guide.webp', 'presentation': 'cover-presentation.webp', 'forum': 'cover-forum-stage.webp', 'treasury': 'cover-treasury.webp', 'telegram-guide': 'cover-telegram-guide.webp', 'video-system': 'cover-video-system.webp'}
