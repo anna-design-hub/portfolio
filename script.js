@@ -444,7 +444,7 @@ const caseStudiesEn = {
   'credit-card': {
     eyebrow: 'BEHANCE CASE / SBERBUSINESS',
     intro: 'A 3D promotional video for the SberBusiness Credit Card.',
-    role: 'Creative lead · Concept and visual direction',
+    role: 'Creative lead · Rebuilt the project from scratch · Concept, sketches and color',
     output: '3D promotional video · Campaign frames · 5K+ views and 320+ appreciations on Behance',
     blocks: [],
     gallery: [],
@@ -458,7 +458,7 @@ const caseStudiesEn = {
   treasury: {
     eyebrow: 'BEHANCE CASE / SBERBUSINESS',
     intro: 'A promotional video for SberTreasury.',
-    role: 'Creative direction',
+    role: 'Creative lead · Concept, sketches and color · Led the team',
     output: 'Promotional video · Visual and motion direction · 7K+ views and 850 appreciations on Behance',
     blocks: [],
     gallery: [],
@@ -472,7 +472,7 @@ const caseStudiesEn = {
   spasibo: {
     eyebrow: 'BEHANCE CASE / SBERBUSINESS',
     intro: 'A branded motion project for Sber Business Spasibo.',
-    role: 'Creative direction',
+    role: 'Brand-side art direction · Style references · Voice and music selection · Edit review',
     output: 'Branded promotional video · Motion direction · 9.8K views and 1,000+ appreciations on Behance',
     blocks: [],
     gallery: [],
@@ -961,7 +961,7 @@ const caseStudiesKo = {
   'credit-card': {
     eyebrow: 'BEHANCE CASE / SBERBUSINESS',
     intro: 'SberBusiness 신용카드를 위한 3D 프로모션 영상입니다.',
-    role: '크리에이티브 리드 · 콘셉트·비주얼 디렉션',
+    role: '크리에이티브 리드 · 프로젝트 전면 재구성 · 콘셉트·스케치·컬러',
     output: '3D 프로모션 영상 · 캠페인 프레임 · Behance 조회수 5K+ · 좋아요 320+',
     blocks: [],
     gallery: [],
@@ -975,7 +975,7 @@ const caseStudiesKo = {
   treasury: {
     eyebrow: 'BEHANCE CASE / SBERBUSINESS',
     intro: 'SberTreasury 서비스를 위한 프로모션 영상입니다.',
-    role: '크리에이티브 디렉션',
+    role: '크리에이티브 리드 · 콘셉트·스케치·컬러 · 팀 리드',
     output: '프로모션 영상 · 비주얼·모션 디렉션 · Behance 조회수 7K+ · 좋아요 850',
     blocks: [],
     gallery: [],
@@ -989,7 +989,7 @@ const caseStudiesKo = {
   spasibo: {
     eyebrow: 'BEHANCE CASE / SBERBUSINESS',
     intro: 'Sber Business Spasibo를 위한 브랜드 모션 프로젝트입니다.',
-    role: '크리에이티브 디렉션',
+    role: '브랜드 측 아트 디렉션 · 스타일 레퍼런스 · 보이스·음악 선정 · 편집 검수',
     output: '브랜드 프로모션 영상 · 모션 디렉션 · Behance 조회수 9.8K · 좋아요 1,000+',
     blocks: [],
     gallery: [],
