@@ -212,9 +212,9 @@ const caseStudiesEn = {
     intro: 'A website for the SberPro × TAdviser study on the role of the CDTO.',
     role: 'Content structure · Web design · 3D infographics · AI visuals',
     output: 'Research landing page · Responsive interface · Hero image',
-    blocks: [{ layout: "full", images: ["web-cdto-hero.webp"], caption: "First screen and method: the study title over a custom glass visual, then the three research methods in one row." }, { layout: "full", images: ["web-cdto-numbers.webp"], caption: "Data as objects: age, background and experience turned into 3D infographics instead of a table." }, { layout: "full", images: ["web-cdto-quotes.webp"], caption: "Expert quotes in a slider, and the study's conclusion set as one large statement." }, { layout: "half", images: ["web-cdto-70.webp", "web-cdto-gigachat.webp"], caption: "The key number set like a headline, and a GigaChat summary for readers short on time." }, { layout: "full", images: ["web-cdto-mobile.webp"], caption: "Mobile: the same hierarchy rebuilt for one column." }],
+    blocks: [{ layout: "full", images: ["web-cdto-board-1.webp"], caption: "First screen on desktop and mobile: a custom glass visual carries the study title." }, { layout: "full", images: ["web-cdto-board-2.webp"], caption: "Page structure: research methods, data as 3D glass objects, expert quotes, the key number and a GigaChat summary." }],
     details: [],
-    gallery: ['web-cdto-hero.webp', 'web-cdto-numbers.webp'],
+    gallery: ['web-cdto-board-1.webp', 'web-cdto-board-2.webp'],
     link: 'https://sber.pro/special/portret-cdto/',
     story: [
       ['01 / BRIEF', 'Make a heavy study easy to read.', 'The joint SberPro and TAdviser study needed a digital structure that could hold expert material without feeling heavy.'],
@@ -609,9 +609,9 @@ const caseStudiesKo = {
     intro: 'SberPro와 TAdviser가 함께 진행한 CDTO 역할 연구의 웹사이트입니다.',
     role: '콘텐츠 구조 · 웹 디자인 · 3D 인포그래픽 · AI 비주얼',
     output: '리서치 랜딩페이지 · 반응형 인터페이스 · 첫 화면 비주얼',
-    blocks: [{ layout: "full", images: ["web-cdto-hero.webp"], caption: "첫 화면과 연구 방법: 직접 만든 유리 비주얼 위의 타이틀, 그 아래 세 가지 연구 방법을 한 줄로." }, { layout: "full", images: ["web-cdto-numbers.webp"], caption: "오브젝트가 된 데이터: 나이, 전공, 경력을 표 대신 3D 인포그래픽으로 보여 줍니다." }, { layout: "full", images: ["web-cdto-quotes.webp"], caption: "슬라이더로 넘기는 전문가 인용과, 큰 문장 하나로 정리한 연구 결론." }, { layout: "half", images: ["web-cdto-70.webp", "web-cdto-gigachat.webp"], caption: "헤드라인처럼 놓은 핵심 수치, 시간이 없는 독자를 위한 GigaChat 요약." }, { layout: "full", images: ["web-cdto-mobile.webp"], caption: "모바일: 같은 위계를 한 열로 다시 구성했습니다." }],
+    blocks: [{ layout: "full", images: ["web-cdto-board-1.webp"], caption: "데스크톱과 모바일 첫 화면: 직접 만든 유리 비주얼이 연구 타이틀을 받쳐 줍니다." }, { layout: "full", images: ["web-cdto-board-2.webp"], caption: "페이지 구조: 연구 방법, 3D 유리 오브젝트로 만든 데이터, 전문가 인용, 핵심 수치, GigaChat 요약." }],
     details: [],
-    gallery: ['web-cdto-hero.webp', 'web-cdto-numbers.webp'],
+    gallery: ['web-cdto-board-1.webp', 'web-cdto-board-2.webp'],
     link: 'https://sber.pro/special/portret-cdto/',
     story: [
       ['01 / 과제', '무거운 연구를 읽기 쉽게.', '정보량이 많고 구조가 복잡한 연구를 무겁지 않게, 처음부터 끝까지 자연스럽게 탐색할 수 있는 구조로 바꿔야 했습니다.'],
