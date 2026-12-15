@@ -1978,3 +1978,12 @@ html.case-open .categories .project-index { opacity: 0; pointer-events: none; }
 .about__awards dt { font-size: 11px; letter-spacing: .14em; color: #c8ff3d; }
 .about__awards dd { margin: 0; font-size: 13px; line-height: 1.45; }
 @media (max-width: 900px) { .about__awards { grid-column: 1; } }
+
+.project-card.is-spotlight { animation: spotlight 3.2s cubic-bezier(.2,.8,.2,1) 1; position: relative; z-index: 2; }
+.project-card.is-spotlight img, .project-card.is-spotlight video { filter: none !important; opacity: 1 !important; }
+@keyframes spotlight {
+  0%, 12% { box-shadow: 0 0 0 0 rgba(200,255,61,0); }
+  25% { box-shadow: 0 0 0 3px #c8ff3d, 0 0 60px rgba(200,255,61,.45); }
+  75% { box-shadow: 0 0 0 3px #c8ff3d, 0 0 40px rgba(200,255,61,.25); }
+  100% { box-shadow: 0 0 0 0 rgba(200,255,61,0); }
+}

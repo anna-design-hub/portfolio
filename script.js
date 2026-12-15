@@ -1918,3 +1918,21 @@ if ('IntersectionObserver' in window && cardVideos.length && !reduceMotion) {
   window.addEventListener('load', () => setTimeout(go, 300));
   window.addEventListener('hashchange', go);
 })();
+
+// Hero tiles: jump to the project card in its section and spotlight it
+(function () {
+  document.querySelectorAll('.work[data-case]').forEach((work) => {
+    const go = () => {
+      const card = document.querySelector('.project-card[data-case="' + work.dataset.case + '"]');
+      if (!card) return;
+      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      card.classList.remove('is-spotlight');
+      void card.offsetWidth;
+      card.classList.add('is-spotlight');
+      window.setTimeout(() => card.classList.remove('is-spotlight'), 3200);
+    };
+    work.style.cursor = 'pointer';
+    work.addEventListener('click', go);
+    work.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+  });
+})();
