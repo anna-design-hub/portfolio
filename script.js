@@ -362,7 +362,7 @@ const caseStudiesEn = {
     intro: 'A content system that turns many video formats into one set of production principles, templates and references.',
     role: 'Art direction · Visual system design · Interactive guide · Team and partner leadership',
     output: '2023 · Approx. 6 months · Production system · Reusable assets · Filming, graphics and sound standards',
-    blocks: [{ layout: "full", images: ["video-system-board.webp"], caption: "The system on one board: cover, system map, product video standard and design layer." }],
+    blocks: [{ layout: "full", images: ["video-system-hero.webp"], caption: "Overview: the guide as a system, from the map to the product video standard." }, { layout: "full", images: ["video-system-board.webp"], caption: "The system on one board: cover, system map, product video standard and design layer." }],
     gallery: ['video-system.webp', 'g-video-04.webp', 'g-video-01.webp', 'g-video-03.webp', 'g-video-02.webp'],
     galleryGrid: true,
     story: [
@@ -376,7 +376,7 @@ const caseStudiesEn = {
     intro: 'A reusable visual system for consistent Telegram content production.',
     role: 'Visual system design · Art direction · Documentation',
     output: 'Banner layouts · 3D object rules · Color, material and lighting principles',
-    blocks: [{ layout: "full", images: ["telegram-guide-board.webp"], caption: "Main object, dark and light scenes with exact material ratios, posts and applications." }],
+    blocks: [{ layout: "full", images: ["telegram-guide-hero.webp"], caption: "Overview: one look for a channel made by many people." }, { layout: "full", images: ["telegram-guide-board.webp"], caption: "Main object, dark and light scenes with exact material ratios, posts and applications." }],
     details: ['d-telegram-guide-1.webp', 'd-telegram-guide-2.webp', 'd-telegram-guide-3.webp', 'd-telegram-guide-4.webp', 'd-telegram-guide-5.webp', 'd-telegram-guide-6.webp'],
     gallery: ['guide-telegram.webp', 'g-tg-01.webp', 'g-tg-02.webp', 'g-tg-03.webp'],
     story: [
@@ -390,7 +390,7 @@ const caseStudiesEn = {
     intro: 'A guide that lets internal teams and external partners generate business imagery with AI to one shared standard.',
     role: 'AI visual direction · Prompt system design · Image curation',
     output: 'Prompt structure · People, space, action and angle variations · Selection criteria',
-    blocks: [{ layout: "full", images: ["ai-photo-guide-board.webp"], caption: "Results, the prompt structure and the variation blocks that keep every maker consistent." }],
+    blocks: [{ layout: "full", images: ["ai-photo-guide-hero.webp"], caption: "Overview: a prompt system for on-brand business scenes." }, { layout: "full", images: ["ai-photo-guide-board.webp"], caption: "Results, the prompt structure and the variation blocks that keep every maker consistent." }],
     gallery: ['guide-ai-photo.webp', 'g-ai-01.webp', 'g-ai-03.webp', 'g-ai-04.webp', 'g-ai-02.webp'],
     story: [
       ['01 / NEED', 'Move from random prompts to repeatable results.', 'The team needed a shared way to generate business imagery across different people, spaces, actions and camera angles.'],
@@ -403,7 +403,7 @@ const caseStudiesEn = {
     intro: 'A framework for judging stock and AI imagery by light, color, people, spaces and real usage criteria.',
     role: 'Photo direction · Image curation · Documentation',
     output: 'Selection criteria · Style references · Good and bad examples',
-    blocks: [{ layout: "full", images: ["photo-guide-board.webp"], caption: "Four selection criteria and good/bad examples for people and technology imagery." }],
+    blocks: [{ layout: "full", images: ["photo-guide-hero.webp"], caption: "Overview: four criteria and examples for every topic." }, { layout: "full", images: ["photo-guide-board.webp"], caption: "Four selection criteria and good/bad examples for people and technology imagery." }],
     gallery: ['guide-photo-selection.webp', 'g-photo-01.webp', 'g-photo-02.webp', 'g-photo-03.webp'],
     galleryGrid: true,
     story: [
@@ -417,7 +417,7 @@ const caseStudiesEn = {
     intro: 'A presentation framework that helps executives and key stakeholders read strategy, research and data quickly.',
     role: 'Information architecture · Data storytelling · Presentation design',
     output: 'Reusable slide templates · Layout rules · Narrative structure',
-    blocks: [{ layout: "full", images: ["presentation-board.webp"], caption: "Strategy, metrics, research and media decks built on one grid, in dark and light." }],
+    blocks: [{ layout: "full", images: ["presentation-hero.webp"], caption: "Overview: decks for top management on one grid." }, { layout: "full", images: ["presentation-board.webp"], caption: "Strategy, metrics, research and media decks built on one grid, in dark and light." }],
     gallery: ['presentation-strategy.webp', 'g-deck-01.webp', 'g-deck-05.webp', 'g-deck-04.webp', 'g-deck-07.webp', 'g-deck-08.webp', 'g-deck-10.webp', 'g-deck-03.webp', 'g-deck-06.webp'],
     galleryGrid: true,
     story: [
@@ -879,7 +879,7 @@ const caseStudiesKo = {
     intro: '다양한 영상 포맷을 하나의 제작 원칙, 템플릿, 레퍼런스 체계로 정리한 콘텐츠 시스템입니다.',
     role: '아트 디렉션 · 비주얼 시스템 설계 · 인터랙티브 가이드 · 팀·외부 프로덕션 총괄',
     output: '2023 · 약 6개월 · 영상 제작 시스템 · 재사용 에셋 · 촬영·그래픽·사운드 기준',
-    blocks: [{ layout: "full", images: ["video-system-board.webp"], caption: "하나의 보드로 본 시스템: 표지, 시스템 맵, 제품 영상 기준, 디자인 레이어." }],
+    blocks: [{ layout: "full", images: ["video-system-hero.webp"], caption: "개요: 시스템 맵부터 제품 영상 기준까지, 하나의 시스템으로 본 가이드." }, { layout: "full", images: ["video-system-board.webp"], caption: "하나의 보드로 본 시스템: 표지, 시스템 맵, 제품 영상 기준, 디자인 레이어." }],
     gallery: ['video-system.webp', 'g-video-04.webp', 'g-video-01.webp', 'g-video-03.webp', 'g-video-02.webp'],
     galleryGrid: true,
     story: [
@@ -893,7 +893,7 @@ const caseStudiesKo = {
     intro: '반복 제작되는 텔레그램 콘텐츠를 위한 비주얼 시스템입니다.',
     role: '비주얼 시스템 설계 · 아트 디렉션 · 문서화',
     output: '배너 레이아웃 · 3D 오브젝트 규칙 · 컬러·재질·조명 원칙',
-    blocks: [{ layout: "full", images: ["telegram-guide-board.webp"], caption: "메인 오브젝트, 정확한 재질 비율의 다크·라이트 씬, 포스트와 적용 사례." }],
+    blocks: [{ layout: "full", images: ["telegram-guide-hero.webp"], caption: "개요: 여러 사람이 만드는 채널을 위한 하나의 룩." }, { layout: "full", images: ["telegram-guide-board.webp"], caption: "메인 오브젝트, 정확한 재질 비율의 다크·라이트 씬, 포스트와 적용 사례." }],
     details: ['d-telegram-guide-1.webp', 'd-telegram-guide-2.webp', 'd-telegram-guide-3.webp', 'd-telegram-guide-4.webp', 'd-telegram-guide-5.webp', 'd-telegram-guide-6.webp'],
     gallery: ['guide-telegram.webp', 'g-tg-01.webp', 'g-tg-02.webp', 'g-tg-03.webp'],
     story: [
@@ -907,7 +907,7 @@ const caseStudiesKo = {
     intro: '내부 팀과 외부 파트너가 같은 기준으로 AI 비즈니스 이미지를 만들 수 있도록 정리한 가이드입니다.',
     role: 'AI 비주얼 디렉션 · 프롬프트 체계 설계 · 이미지 큐레이션',
     output: '프롬프트 구조 · 인물·공간·행동·앵글 기준 · 검수 원칙',
-    blocks: [{ layout: "full", images: ["ai-photo-guide-board.webp"], caption: "결과 이미지, 프롬프트 구조, 누가 만들어도 일관되게 하는 변형 블록." }],
+    blocks: [{ layout: "full", images: ["ai-photo-guide-hero.webp"], caption: "개요: 브랜드에 맞는 비즈니스 장면을 위한 프롬프트 시스템." }, { layout: "full", images: ["ai-photo-guide-board.webp"], caption: "결과 이미지, 프롬프트 구조, 누가 만들어도 일관되게 하는 변형 블록." }],
     gallery: ['guide-ai-photo.webp', 'g-ai-01.webp', 'g-ai-03.webp', 'g-ai-04.webp', 'g-ai-02.webp'],
     story: [
       ['01 / 과제', '즉흥적인 프롬프트에서 일관된 결과로.', 'AI 이미지를 만드는 사람마다 결과물의 품질과 스타일이 달라지는 문제가 있었습니다.'],
@@ -920,7 +920,7 @@ const caseStudiesKo = {
     intro: '빛, 색감, 인물, 공간과 실제 사용 맥락으로 스톡·AI 이미지를 판단하는 에디토리얼 사진 선택 가이드입니다.',
     role: '포토 디렉션 · 이미지 큐레이션 · 문서화',
     output: '선택 기준 · 스타일 레퍼런스 · 적합·부적합 사례',
-    blocks: [{ layout: "full", images: ["photo-guide-board.webp"], caption: "네 가지 선택 기준과 사람·기술 이미지의 좋은 예와 나쁜 예." }],
+    blocks: [{ layout: "full", images: ["photo-guide-hero.webp"], caption: "개요: 네 가지 기준과 주제별 예시." }, { layout: "full", images: ["photo-guide-board.webp"], caption: "네 가지 선택 기준과 사람·기술 이미지의 좋은 예와 나쁜 예." }],
     gallery: ['guide-photo-selection.webp', 'g-photo-01.webp', 'g-photo-02.webp', 'g-photo-03.webp'],
     galleryGrid: true,
     story: [
@@ -934,7 +934,7 @@ const caseStudiesKo = {
     intro: '전략, 리서치, 데이터를 경영진과 주요 이해관계자가 빠르게 이해할 수 있도록 설계한 B2B 프레젠테이션 체계입니다.',
     role: '정보 구조 · 데이터 스토리텔링 · 프레젠테이션 디자인',
     output: '재사용 템플릿 · 레이아웃 규칙 · 내러티브 구조',
-    blocks: [{ layout: "full", images: ["presentation-board.webp"], caption: "하나의 그리드로 만든 전략·지표·리서치·미디어 덱, 다크와 라이트." }],
+    blocks: [{ layout: "full", images: ["presentation-hero.webp"], caption: "개요: 하나의 그리드로 만든 경영진용 덱." }, { layout: "full", images: ["presentation-board.webp"], caption: "하나의 그리드로 만든 전략·지표·리서치·미디어 덱, 다크와 라이트." }],
     gallery: ['presentation-strategy.webp', 'g-deck-01.webp', 'g-deck-05.webp', 'g-deck-04.webp', 'g-deck-07.webp', 'g-deck-08.webp', 'g-deck-10.webp', 'g-deck-03.webp', 'g-deck-06.webp'],
     galleryGrid: true,
     story: [

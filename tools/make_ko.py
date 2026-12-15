@@ -14,8 +14,8 @@ def main(feed_ko, nav_ko, fill):
  ('content="Visual systems, key visuals, motion and web for B2B and tech brands. Open to project work."',
   'content="B2B·테크 브랜드를 위한 비주얼 시스템, 키비주얼, 모션, 웹. 프로젝트 협업 가능."'),
  ('<title>Anna Kuzina — Art Director</title>', '<title>Anna Kuzina — 아트 디렉터</title>'),
- ('<link rel="stylesheet" href="./styles.css?v=50" />',
-  '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />\n    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />\n    <link rel="stylesheet" href="../styles.css?v=50" />'),
+ ('<link rel="stylesheet" href="./styles.css?v=51" />',
+  '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />\n    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />\n    <link rel="stylesheet" href="../styles.css?v=51" />'),
  ('<link rel="canonical" href="https://anna-design-hub.github.io/portfolio/" />', '<link rel="canonical" href="https://anna-design-hub.github.io/portfolio/ko/" />'),
  ('<meta property="og:url" content="https://anna-design-hub.github.io/portfolio/" />', '<meta property="og:url" content="https://anna-design-hub.github.io/portfolio/ko/" />'),
  ('<a href="#about">ABOUT</a>', '<a href="#about">소개</a>'),
@@ -63,7 +63,7 @@ def main(feed_ko, nav_ko, fill):
  ('<a href="#top">BACK TO TOP ↑</a>', '<a href="#top">맨 위로 ↑</a>'),
  ('aria-label="Close project details">CLOSE ×</button>', 'aria-label="닫기">닫기 ×</button>'),
  ('VIEW PROJECT ↗</a>', '프로젝트 보기 ↗</a>'),
- ('<script src="./script.js?v=50"></script>', '<script src="../script.js?v=50"></script>'),
+ ('<script src="./script.js?v=51"></script>', '<script src="../script.js?v=51"></script>'),
 ]
   T += [
    ('decoding="async" alt="Designing the Business of the Future website" />', 'decoding="async" alt="미래의 비즈니스 설계 웹사이트" />'),
