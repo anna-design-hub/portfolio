@@ -2031,3 +2031,12 @@ html.case-open .categories .project-index { opacity: 0; pointer-events: none; }
 .case-block--phones .case-block__media { display: flex; justify-content: center; gap: 48px; padding: 48px 0; background: radial-gradient(600px 400px at 50% 40%, rgba(60,200,170,.18), transparent 70%), #0b0b0c; border-radius: 16px; }
 .case-block--phones .case-block__media video { width: 30%; max-width: 300px; border-radius: 34px; border: 10px solid #111; box-shadow: 0 0 0 2px #333, 0 40px 90px rgba(0,0,0,.6); }
 @media (max-width: 800px) { .case-block--third .case-block__media { grid-template-columns: 1fr; } .case-block--phones .case-block__media video { width: 42%; } }
+
+/* readability */
+.index__note { display:block; margin-top:10px; font-size:12px; letter-spacing:.12em; color:#c8ff3d; }
+.case-panel p, .case-panel__intro, .case-block figcaption, .case-story p { font-size: 15px !important; line-height: 1.6 !important; }
+.case-panel__meta dd, .case-panel__meta span { font-size: 13px !important; }
+.project-card small, .project-card__meta, .project-card p { font-size: 12px !important; }
+.about__body p { font-size: 16px !important; line-height: 1.65 !important; }
+.index__lead { font-size: 15px !important; }
+.about__actions a, .index__cta { font-size: 12px !important; }

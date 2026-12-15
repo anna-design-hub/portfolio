@@ -210,7 +210,7 @@ CARD_ORDER = {
     'category-digital': ['cdto', 'protech', 'tsifra-sites', 'special-covers', 'succession', 'genai',
                          'zaimi-slot', 'sustainability', 'editorial'],
     'category-brand': ['video-system', 'telegram-guide', 'ai-photo-guide', 'presentation', 'photo-guide'],
-    'category-korea': ['korea-ai-photo', 'concept-product', 'anu-day1'],
+    'category-korea': ['anu-day1', 'korea-ai-photo', 'concept-product'],
 }
 
 

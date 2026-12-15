@@ -30,7 +30,7 @@ const casePanelLink = document.querySelector('.case-panel__link');
 
 let audioContext;
 let masterGain;
-let soundOn = true; // sound design ON by default (starts after the first tap)
+let soundOn = false; // sound OFF by default
 let soundReady = false;
 let lastToneAt = 0;
 let lastKnockAt = 0;
@@ -226,7 +226,7 @@ const caseStudiesEn = {
     eyebrow: "SBERPRO / PRODUCT WEB",
     intro: "A product site for AI tools in climate and social adaptation: five modules, one visual world.",
     role: "Web design · 3D key visuals · Module system",
-    output: "Product page · 4 module visuals · Video block · Lead form",
+    output: "Product page · 5 module visuals · Video block · Lead form",
     blocks: [{ layout: "full", images: ["web-sustainability-board-1.webp"], caption: "Hero: the moss panorama and the product picker." }, { layout: "full", images: ["web-sustainability-board-2.webp"], caption: "Page structure: video, one 3D object per module, lead form." }, { layout: "full", images: ["web-sustainability-board-3.webp"], caption: "Five modules, five 3D objects in one world of glass and moss." }],
     details: [],
     gallery: ['web-sustainability-board-1.webp', 'web-sustainability-board-2.webp', 'web-sustainability-board-3.webp'],
@@ -743,7 +743,7 @@ const caseStudiesKo = {
     eyebrow: "SBERPRO / 제품 웹",
     intro: "기후·사회 적응을 위한 AI 제품 사이트: 다섯 개의 모듈, 하나의 비주얼 세계.",
     role: "웹 디자인 · 3D 키 비주얼 · 모듈 시스템",
-    output: "제품 페이지 · 모듈 비주얼 4종 · 영상 블록 · 상담 폼",
+    output: "제품 페이지 · 모듈 비주얼 5종 · 영상 블록 · 상담 폼",
     blocks: [{ layout: "full", images: ["web-sustainability-board-1.webp"], caption: "첫 화면: 이끼 파노라마와 제품 선택." }, { layout: "full", images: ["web-sustainability-board-2.webp"], caption: "페이지 구조: 영상, 모듈마다 하나의 3D 오브젝트, 상담 폼." }, { layout: "full", images: ["web-sustainability-board-3.webp"], caption: "다섯 개의 모듈, 유리와 이끼로 만든 하나의 세계." }],
     details: [],
     gallery: ['web-sustainability-board-1.webp', 'web-sustainability-board-2.webp', 'web-sustainability-board-3.webp'],
@@ -816,16 +816,16 @@ const caseStudiesKo = {
   },
   'tsifra-sites': {
     eyebrow: 'SBERPRO × KOD DUROVA / 팟캐스트 웹',
-    intro: '영상 팟캐스트 Tsifra v dele의 두 시즌 사이트: 에피소드, 스피커, 미신과 사례, 그리고 모든 에피소드에서 SberPro 아티클로 이어지는 흐름.',
+    intro: '영상 팟캐스트 Tsifra v dele의 두 시즌 사이트: 에피소드, 스피커, 오해와 실제 사례, 그리고 모든 에피소드에서 SberPro 아티클로 이어지는 흐름.',
     role: '웹 디자인 · 시리즈 그래픽 · 사이트 구조',
     output: '시즌 사이트 2종 · 에피소드 페이지 · 스피커 카드 · 아티클 커버',
-    blocks: [{ layout: "full", images: ["web-tsifra-sites-board-1.webp"], caption: "두 시즌, 하나의 시스템: 시즌 1은 밝은 그린 스튜디오, 시즌 2는 더 깊은 유리." }, { layout: "full", images: ["web-tsifra-sites-board-2.webp"], caption: "시즌 2: 토론 에피소드, 미신과 사례, 상담 신청 폼." }, { layout: "full", images: ["web-tsifra-sites-board-3.webp"], caption: "시즌 1: 에피소드 선택, 스피커, 영상과 GigaChat 요약." }, { layout: "full", images: ["web-tsifra-sites-board-4.webp"], caption: "모든 에피소드는 SberPro 아티클로 이어집니다(홍보와 깊이). 미신과 사례는 별도의 영상과 아티클." }],
+    blocks: [{ layout: "full", images: ["web-tsifra-sites-board-1.webp"], caption: "두 시즌, 같은 비주얼 원칙: 시즌 1은 밝은 그린 스튜디오, 시즌 2는 더 깊은 유리." }, { layout: "full", images: ["web-tsifra-sites-board-2.webp"], caption: "시즌 2: 토론 에피소드, 오해와 실제 사례, 상담 신청 폼." }, { layout: "full", images: ["web-tsifra-sites-board-3.webp"], caption: "시즌 1: 에피소드 선택, 스피커, 영상과 GigaChat 요약." }, { layout: "full", images: ["web-tsifra-sites-board-4.webp"], caption: "모든 에피소드는 SberPro 아티클로 이어집니다(홍보와 깊이). 오해와 실제 사례는 별도의 영상과 아티클." }],
     details: [],
     gallery: ['web-tsifra-sites-board-1.webp', 'web-tsifra-sites-board-2.webp', 'web-tsifra-sites-board-3.webp', 'web-tsifra-sites-board-4.webp'],
     link: 'https://sber.pro/special/tsifra-v-dele-2-sezon/',
     story: [
-      ['01 / 과제', '팟캐스트에는 집이 필요합니다.', '영상 시리즈의 에피소드와 스피커를 담고 시청자를 SberPro로 데려올 사이트가 필요했습니다.'],
-      ['02 / 접근', '영상, 웹, 아티클을 하나의 시스템으로.', '두 시즌 사이트와 모든 그래픽을 디자인했습니다: 에피소드·스피커 카드, 미신과 사례, 각 에피소드가 이어지는 아티클 커버.'],
+      ['01 / 과제', '팟캐스트 전용 웹사이트 구축', '영상 시리즈의 에피소드와 스피커를 담고 시청자를 SberPro로 데려올 사이트가 필요했습니다.'],
+      ['02 / 접근', '영상, 웹, 아티클을 잇는 구조', '두 시즌 사이트와 모든 그래픽을 디자인했습니다: 에피소드·스피커 카드, 오해와 실제 사례, 각 에피소드가 이어지는 아티클 커버.'],
       ['03 / 결과', '두 시즌 사이트와 콘텐츠 순환.', '에피소드가 SberPro 아티클로 트래픽을 보내, 팟캐스트가 홍보이자 깊이 있는 콘텐츠로 작동합니다.']
     ]
   },
@@ -963,7 +963,7 @@ const caseStudiesKo = {
     intro: 'SberBusiness 신용카드를 위한 3D 프로모션 영상입니다.',
     role: '크리에이티브 리드 · 프로젝트 전면 재구성 · 콘셉트·스케치·컬러',
     output: '3D 프로모션 영상 · 캠페인 프레임 · Behance 조회수 5K+ · 좋아요 320+',
-    blocks: [{ layout: "full", images: ["v-cc-g1.mp4"], caption: "최종 영상: 부드러운 그린 오브젝트 속 카드." }, { layout: "full", images: ["credit-card-process.webp"], caption: "문제가 많던 프로젝트를 다시 세웠습니다. 무드보드, 스토리보드, 모션 썸네일, 블록아웃 피드백, 화면 디자인, 최종 컬러." }, { layout: "third", images: ["v-cc-g2.mp4", "v-cc-g3.mp4", "v-cc-g4.mp4"], caption: "모션 디테일: 유예 기간 다이얼, 유리 위 조건, 캐시백." }, { layout: "full", images: ["credit-card-board-2.webp"], caption: "최종 프레임." }],
+    blocks: [{ layout: "full", images: ["v-cc-g1.mp4"], caption: "최종 영상: 부드러운 그린 오브젝트 속 카드." }, { layout: "full", images: ["credit-card-process.webp"], caption: "기존 프로젝트의 방향을 전면 재설계했습니다. 무드보드, 스토리보드, 모션 썸네일, 블록아웃 피드백, 화면 디자인, 최종 컬러." }, { layout: "third", images: ["v-cc-g2.mp4", "v-cc-g3.mp4", "v-cc-g4.mp4"], caption: "모션 디테일: 유예 기간 다이얼, 유리 위 조건, 캐시백." }, { layout: "full", images: ["credit-card-board-2.webp"], caption: "최종 프레임." }],
     gallery: ['credit-card-process.webp', 'credit-card-board-2.webp'],
     link: 'https://www.behance.net/gallery/180911795/SberBusiness-Credit-Card',
     story: [
@@ -1220,8 +1220,8 @@ const caseStudiesKo = {
     links: [{ label: '시즌 1 ↗', href: 'https://sber.pro/special/tsifra-v-dele-episode-1/' }, { label: '시즌 2 ↗', href: 'https://sber.pro/special/tsifra-v-dele-2-sezon/' }],
     story: [
       ["01 / 세트", "스튜디오부터 디자인.", "조명 라인, 컬러 팔레트, 테이블과 소품까지 스튜디오 콘셉트를 만들어 누가 출연하든 시리즈의 모든 장면이 같은 룩을 갖도록 했습니다."],
-      ["02 / 촬영·그래픽", "촬영을 디렉팅하고 그래픽을 설계.", "현장에서 구도와 조명을 관리하고, 오프닝 스토리보드와 두 시즌의 모든 화면 그래픽(출연자 자막, 숫자, 데이터 차트, 전환)을 디자인했습니다."],
-      ["03 / 웹", "웹까지 하나로.", "두 시즌의 랜딩페이지, 에피소드 공지, 배너가 같은 비주얼 시스템을 이어가 촬영, 모션, 웹이 하나의 미디어 제품으로 읽힙니다."]
+      ["02 / 촬영·그래픽", "촬영 디렉션과 그래픽 디자인", "현장에서 구도와 조명을 관리하고, 오프닝 스토리보드와 두 시즌의 모든 화면 그래픽(출연자 자막, 숫자, 데이터 차트, 전환)을 디자인했습니다."],
+      ["03 / 웹", "웹까지 하나로.", "두 시즌의 랜딩페이지, 에피소드 공지, 배너가 같은 비주얼 시스템을 이어가 촬영, 모션, 웹이 하나의 브랜드 경험으로 이어집니다."]
     ]
   }
 };
@@ -1229,6 +1229,7 @@ const caseStudiesKo = {
 const caseStudies = document.documentElement.lang === 'ko' ? caseStudiesKo : caseStudiesEn;
 
 function openProjectCase(card) {
+  try { if (card.dataset.case) history.replaceState(null, '', '#case-' + card.dataset.case); } catch (e) {}
   if (!casePanel || !categoriesSection) return;
   const title = (card.querySelector('h3')?.firstChild?.textContent || 'PROJECT').trim();
   const image = card.querySelector('img');
@@ -1382,6 +1383,7 @@ function openProjectCase(card) {
 
 function closeProjectCase({ restoreFocus = true } = {}) {
   if (!casePanel || !categoriesSection) return;
+  try { if (location.hash.startsWith('#case-')) history.replaceState(null, '', location.pathname); } catch (e) {}
   categoriesSection.classList.remove('is-case-open');
   root.classList.remove('case-open');
   casePanel.classList.remove('is-open');
@@ -1932,11 +1934,7 @@ if ('IntersectionObserver' in window && cardVideos.length && !reduceMotion) {
     const go = () => {
       const card = document.querySelector('.project-card[data-case="' + work.dataset.case + '"]');
       if (!card) return;
-      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      card.classList.remove('is-spotlight');
-      void card.offsetWidth;
-      card.classList.add('is-spotlight');
-      window.setTimeout(() => card.classList.remove('is-spotlight'), 3200);
+      card.click();
     };
     work.style.cursor = 'pointer';
     work.addEventListener('click', go);
