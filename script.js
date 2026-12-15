@@ -376,7 +376,7 @@ const caseStudiesEn = {
     intro: 'A reusable visual system for consistent Telegram content production.',
     role: 'Visual system design · Art direction · Documentation',
     output: 'Banner layouts · 3D object rules · Color, material and lighting principles',
-    blocks: [{ layout: "full", images: ["telegram-guide-hero.webp"], caption: "Overview: one look for a channel made by many people." }, { layout: "full", images: ["telegram-guide-board.webp"], caption: "Main object, dark and light scenes with exact material ratios, posts and applications." }, { layout: "full", images: ["telegram-guide-posts.webp"], caption: "Three years of the channel: 2024, 2025 and 2026 posts made in the system as it grew." }],
+    blocks: [{ layout: "full", images: ["telegram-guide-hero.webp"], caption: "Overview: one look for a channel made by many people." }, { layout: "full", images: ["telegram-guide-board.webp"], caption: "Main object, dark and light scenes with exact material ratios, posts and applications." }, { layout: "full", images: ["telegram-guide-phones.webp"], caption: "Posts in the channel: wide covers, square cards and portrait posts." }, { layout: "full", images: ["telegram-guide-posts.webp"], caption: "Three years of the channel: 2024, 2025 and 2026, uncropped." }],
     details: ['d-telegram-guide-1.webp', 'd-telegram-guide-2.webp', 'd-telegram-guide-3.webp', 'd-telegram-guide-4.webp', 'd-telegram-guide-5.webp', 'd-telegram-guide-6.webp'],
     gallery: ['telegram-guide-hero.webp', 'telegram-guide-board.webp', 'telegram-guide-posts.webp'],
     story: [
@@ -446,8 +446,8 @@ const caseStudiesEn = {
     intro: 'A 3D promotional video for the SberBusiness Credit Card.',
     role: 'Creative lead · Rebuilt the project from scratch · Concept, sketches and color',
     output: '3D promotional video · Campaign frames · 5K+ views and 320+ appreciations on Behance',
-    blocks: [{ layout: "full", images: ["credit-card-board-1.webp"], caption: "Process: moodboard, storyboard sketches, motion thumbnails and notes on the studio blockout. The project came to me broken and was rebuilt from here." }, { layout: "full", images: ["credit-card-board-2.webp"], caption: "Final frames: the card in a world of soft green objects, the grace period dial, 100 days and cashback." }],
-    gallery: ['credit-card-board-1.webp', 'credit-card-board-2.webp'],
+    blocks: [{ layout: "full", images: ["v-cc-g1.mp4"], caption: "Final film: the card in a world of soft green objects." }, { layout: "full", images: ["credit-card-process.webp"], caption: "The project came to me broken. Moodboard, storyboard, motion thumbnails, notes on the studio blockout, screen design and final colour." }, { layout: "third", images: ["v-cc-g2.mp4", "v-cc-g3.mp4", "v-cc-g4.mp4"], caption: "Motion details: grace period dial, terms on glass, cashback." }, { layout: "full", images: ["credit-card-board-2.webp"], caption: "Final frames." }],
+    gallery: ['credit-card-process.webp', 'credit-card-board-2.webp'],
     link: 'https://www.behance.net/gallery/180911795/SberBusiness-Credit-Card',
     story: [
       ['01 / ROLE', 'Creative lead.', 'I led the concept and the visual direction of the film.'],
@@ -460,8 +460,8 @@ const caseStudiesEn = {
     intro: 'A promotional video for SberTreasury.',
     role: 'Creative lead · Concept, sketches and color · Led the team',
     output: 'Promotional video · Visual and motion direction · 7K+ views and 850 appreciations on Behance',
-    blocks: [{ layout: "full", images: ["treasury-board-1.webp"], caption: "Process: sketch, blockout, motion paths, grey styleframes, then the early look and the tests that led to the teal glass system." }, { layout: "full", images: ["treasury-board-2.webp"], caption: "Final frames: data as light through glass, the asterisk logo reveal, interface scenes and the film’s world on the product page." }],
-    gallery: ['treasury-board-1.webp', 'treasury-board-2.webp'],
+    blocks: [{ layout: "full", images: ["v-tr-s02.mp4"], caption: "Final film, scene 02: data moving as light through glass." }, { layout: "full", images: ["treasury-process.webp"], caption: "How I led it: idea sketch, blockout and camera, product route, grey styleframes, the early purple look, glass tests and the final teal system." }, { layout: "half", images: ["v-tr-early.mp4", "v-tr-s07.mp4"], caption: "Before and after: the studio’s first look, and the glass test that set the direction." }, { layout: "third", images: ["v-tr-g1.mp4", "v-tr-g2.mp4", "v-tr-g3.mp4"], caption: "Final motion: the city of data, the interface scene and the logo reveal." }, { layout: "full", images: ["treasury-board-2.webp"], caption: "Final frames and the film’s world on the product page." }],
+    gallery: ['treasury-process.webp', 'treasury-board-2.webp'],
     link: 'https://www.behance.net/gallery/197925245/SberTreasury-promotional-video',
     story: [
       ['01 / ROLE', 'Creative direction.', 'I directed the visual approach of a promo film about a complex financial service.'],
@@ -474,7 +474,7 @@ const caseStudiesEn = {
     intro: 'A branded motion project for Sber Business Spasibo.',
     role: 'Brand-side art direction · Style references · Voice and music selection · Edit review',
     output: 'Branded promotional video · Motion direction · 9.8K views and 1,000+ appreciations on Behance',
-    blocks: [{ layout: "full", images: ["spasibo-board-1.webp"], caption: "Style references with the studio and the final key frame: I steered the look from references to glass and teal light." }, { layout: "full", images: ["spasibo-board-2.webp"], caption: "Key frames, vertical cuts and data frames." }],
+    blocks: [{ layout: "full", images: ["v-sp-g1.mp4"], caption: "Final film: glass bonus coins." }, { layout: "full", images: ["spasibo-board-1.webp"], caption: "Style references with the studio and the final key frame: I steered the look from references to glass and teal light." }, { layout: "phones", images: ["v-sp-g2.mp4", "v-sp-g3.mp4"], caption: "Vertical cuts for social and app stories." }, { layout: "full", images: ["spasibo-board-2.webp"], caption: "Key frames from storyboard to final." }],
     gallery: ['spasibo-board-1.webp', 'spasibo-board-2.webp'],
     link: 'https://www.behance.net/gallery/199125553/Sber-Business-Spasibo',
     story: [
@@ -893,7 +893,7 @@ const caseStudiesKo = {
     intro: '반복 제작되는 텔레그램 콘텐츠를 위한 비주얼 시스템입니다.',
     role: '비주얼 시스템 설계 · 아트 디렉션 · 문서화',
     output: '배너 레이아웃 · 3D 오브젝트 규칙 · 컬러·재질·조명 원칙',
-    blocks: [{ layout: "full", images: ["telegram-guide-hero.webp"], caption: "개요: 여러 사람이 만드는 채널을 위한 하나의 룩." }, { layout: "full", images: ["telegram-guide-board.webp"], caption: "메인 오브젝트, 정확한 재질 비율의 다크·라이트 씬, 포스트와 적용 사례." }, { layout: "full", images: ["telegram-guide-posts.webp"], caption: "채널의 3년: 시스템과 함께 성장한 2024·2025·2026년 포스트." }],
+    blocks: [{ layout: "full", images: ["telegram-guide-hero.webp"], caption: "개요: 여러 사람이 만드는 채널을 위한 하나의 룩." }, { layout: "full", images: ["telegram-guide-board.webp"], caption: "메인 오브젝트, 정확한 재질 비율의 다크·라이트 씬, 포스트와 적용 사례." }, { layout: "full", images: ["telegram-guide-phones.webp"], caption: "채널 속 포스트: 와이드 커버, 정사각 카드, 세로 포스트." }, { layout: "full", images: ["telegram-guide-posts.webp"], caption: "채널의 3년: 2024·2025·2026, 원본 비율 그대로." }],
     details: ['d-telegram-guide-1.webp', 'd-telegram-guide-2.webp', 'd-telegram-guide-3.webp', 'd-telegram-guide-4.webp', 'd-telegram-guide-5.webp', 'd-telegram-guide-6.webp'],
     gallery: ['telegram-guide-hero.webp', 'telegram-guide-board.webp', 'telegram-guide-posts.webp'],
     story: [
@@ -963,8 +963,8 @@ const caseStudiesKo = {
     intro: 'SberBusiness 신용카드를 위한 3D 프로모션 영상입니다.',
     role: '크리에이티브 리드 · 프로젝트 전면 재구성 · 콘셉트·스케치·컬러',
     output: '3D 프로모션 영상 · 캠페인 프레임 · Behance 조회수 5K+ · 좋아요 320+',
-    blocks: [{ layout: "full", images: ["credit-card-board-1.webp"], caption: "과정: 무드보드, 스토리보드 스케치, 모션 썸네일, 스튜디오 블록아웃 리뷰. 문제가 많던 프로젝트를 이 단계부터 다시 만들었습니다." }, { layout: "full", images: ["credit-card-board-2.webp"], caption: "최종 프레임: 부드러운 그린 오브젝트 속 카드, 유예 기간 다이얼, 100일, 캐시백." }],
-    gallery: ['credit-card-board-1.webp', 'credit-card-board-2.webp'],
+    blocks: [{ layout: "full", images: ["v-cc-g1.mp4"], caption: "최종 영상: 부드러운 그린 오브젝트 속 카드." }, { layout: "full", images: ["credit-card-process.webp"], caption: "문제가 많던 프로젝트를 다시 세웠습니다. 무드보드, 스토리보드, 모션 썸네일, 블록아웃 피드백, 화면 디자인, 최종 컬러." }, { layout: "third", images: ["v-cc-g2.mp4", "v-cc-g3.mp4", "v-cc-g4.mp4"], caption: "모션 디테일: 유예 기간 다이얼, 유리 위 조건, 캐시백." }, { layout: "full", images: ["credit-card-board-2.webp"], caption: "최종 프레임." }],
+    gallery: ['credit-card-process.webp', 'credit-card-board-2.webp'],
     link: 'https://www.behance.net/gallery/180911795/SberBusiness-Credit-Card',
     story: [
       ['01 / 역할', '크리에이티브 리드.', '영상의 콘셉트와 비주얼 방향을 이끌었습니다.'],
@@ -977,8 +977,8 @@ const caseStudiesKo = {
     intro: 'SberTreasury 서비스를 위한 프로모션 영상입니다.',
     role: '크리에이티브 리드 · 콘셉트·스케치·컬러 · 팀 리드',
     output: '프로모션 영상 · 비주얼·모션 디렉션 · Behance 조회수 7K+ · 좋아요 850',
-    blocks: [{ layout: "full", images: ["treasury-board-1.webp"], caption: "과정: 스케치, 블록아웃, 동선 설계, 그레이 스타일프레임, 그리고 초기 버전과 청록 유리 시스템으로 이어진 테스트." }, { layout: "full", images: ["treasury-board-2.webp"], caption: "최종 프레임: 유리를 통과하는 빛으로 표현한 데이터, 로고 리빌, 인터페이스 씬, 제품 페이지 적용." }],
-    gallery: ['treasury-board-1.webp', 'treasury-board-2.webp'],
+    blocks: [{ layout: "full", images: ["v-tr-s02.mp4"], caption: "최종 영상, 씬 02: 유리를 통과하는 빛으로 움직이는 데이터." }, { layout: "full", images: ["treasury-process.webp"], caption: "진행 과정: 아이디어 스케치, 블록아웃과 카메라, 제품 동선, 그레이 스타일프레임, 초기 보라 룩, 유리 테스트, 최종 청록 시스템." }, { layout: "half", images: ["v-tr-early.mp4", "v-tr-s07.mp4"], caption: "전과 후: 스튜디오의 첫 룩, 그리고 방향을 정한 유리 테스트." }, { layout: "third", images: ["v-tr-g1.mp4", "v-tr-g2.mp4", "v-tr-g3.mp4"], caption: "최종 모션: 데이터 도시, 인터페이스 씬, 로고 리빌." }, { layout: "full", images: ["treasury-board-2.webp"], caption: "최종 프레임과 제품 페이지 적용." }],
+    gallery: ['treasury-process.webp', 'treasury-board-2.webp'],
     link: 'https://www.behance.net/gallery/197925245/SberTreasury-promotional-video',
     story: [
       ['01 / 역할', '크리에이티브 디렉션.', '복잡한 금융 서비스를 다룬 프로모션 영상의 비주얼 방향을 디렉팅했습니다.'],
@@ -991,7 +991,7 @@ const caseStudiesKo = {
     intro: 'Sber Business Spasibo를 위한 브랜드 모션 프로젝트입니다.',
     role: '브랜드 측 아트 디렉션 · 스타일 레퍼런스 · 보이스·음악 선정 · 편집 검수',
     output: '브랜드 프로모션 영상 · 모션 디렉션 · Behance 조회수 9.8K · 좋아요 1,000+',
-    blocks: [{ layout: "full", images: ["spasibo-board-1.webp"], caption: "스튜디오와 함께 찾은 스타일 레퍼런스와 최종 키 프레임: 레퍼런스에서 유리와 청록빛까지 룩을 이끌었습니다." }, { layout: "full", images: ["spasibo-board-2.webp"], caption: "키 프레임, 세로 버전, 데이터 프레임." }],
+    blocks: [{ layout: "full", images: ["v-sp-g1.mp4"], caption: "최종 영상: 유리 보너스 코인." }, { layout: "full", images: ["spasibo-board-1.webp"], caption: "스튜디오와 함께 찾은 스타일 레퍼런스와 최종 키 프레임." }, { layout: "phones", images: ["v-sp-g2.mp4", "v-sp-g3.mp4"], caption: "소셜·앱 스토리용 세로 버전." }, { layout: "full", images: ["spasibo-board-2.webp"], caption: "스토리보드부터 최종까지의 키 프레임." }],
     gallery: ['spasibo-board-1.webp', 'spasibo-board-2.webp'],
     link: 'https://www.behance.net/gallery/199125553/Sber-Business-Spasibo',
     story: [
@@ -1292,6 +1292,13 @@ function openProjectCase(card) {
       const media = document.createElement('div');
       media.className = 'case-block__media';
       block.images.forEach((file) => {
+        if (/\.mp4$/.test(file)) {
+          const v = document.createElement('video');
+          v.src = assetBase + file; v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true;
+          v.setAttribute('playsinline', ''); v.preload = 'metadata';
+          media.append(v);
+          return;
+        }
         const img = new Image();
         img.src = assetBase + file;
         img.alt = block.caption;
