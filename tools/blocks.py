@@ -30,10 +30,12 @@ B = {
  'protech': [
   ('full', ['web-protech-board-1.webp'], 'Desktop: the key visual, one line of light through the dark, and the formats and speakers block.', '데스크톱: 어둠을 가르는 빛의 선을 담은 키 비주얼과 행사 구성·연사 블록.'),
   ('full', ['web-protech-board-2.webp'], 'Mobile: first screen, focus tracks with the livestream player, speaker cards.', '모바일: 첫 화면, 주요 주제와 생중계 플레이어, 연사 카드.'),
+  ('full', ['web-protech-board-3.webp'], 'Key visual system: the title slide, a clean background for screens, the stream player and glass topic cards.', '키 비주얼 시스템: 타이틀 슬라이드, 화면용 배경, 생중계 플레이어, 글래스 주제 카드.'),
  ],
  'cdto': [
   ('full', ['web-cdto-board-1.webp'], 'First screen on desktop and mobile: a custom glass visual carries the study title.', '데스크톱과 모바일 첫 화면: 직접 만든 유리 비주얼이 연구 타이틀을 받쳐 줍니다.'),
   ('full', ['web-cdto-board-2.webp'], 'Page structure: research methods, data as 3D glass objects, expert quotes, the key number and a GigaChat summary.', '페이지 구조: 연구 방법, 3D 유리 오브젝트로 만든 데이터, 전문가 인용, 핵심 수치, GigaChat 요약.'),
+  ('full', ['web-cdto-board-3.webp'], 'Detail: each stat is its own 3D glass object — IT background 76%, age 30–50, 10+ years in the field.', '디테일: 각 수치를 하나의 3D 유리 오브젝트로 — IT 배경 76%, 나이 30–50세, 경력 10년 이상.'),
  ],
  'architecture': [
   ('full', ['web-business-architecture.webp'], 'First screen: abstract strategy turned into one calm image and a clear headline.', '첫 화면: 추상적인 전략을 하나의 차분한 이미지와 명확한 헤드라인으로.'),
@@ -43,6 +45,7 @@ B = {
  'succession': [
   ('full', ['web-succession-board-1.webp'], 'Desktop: a photo-led first screen, the numbers set large on dark, and hero stories with quotes.', '데스크톱: 사진이 이끄는 첫 화면, 어두운 배경 위의 큰 숫자, 인용과 함께하는 주인공 이야기.'),
   ('full', ['web-succession-board-2.webp'], 'Mobile: the same editorial rhythm in one column.', '모바일: 같은 에디토리얼 리듬을 한 열로.'),
+  ('full', ['web-succession-board-3.webp'], 'Typography: the number as the headline, a legal guide card, quote cards and a rules list that fades in rhythm.', '타이포그래피: 헤드라인이 된 숫자, 법률 가이드 카드, 인용 카드, 리듬감 있게 흐려지는 규칙 리스트.'),
  ],
  'video-system': [
   ('full', ['g-video-04.webp'], 'Guide cover: one entry point for every video format.', '가이드 표지: 모든 영상 포맷의 하나의 입구.'),
