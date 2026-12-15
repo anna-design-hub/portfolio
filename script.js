@@ -212,9 +212,9 @@ const caseStudiesEn = {
     intro: "A B2B landing page that takes companies from a first GenAI experiment to a working system.",
     role: "Web design · Key visual · Pricing tables · Case layouts",
     output: "B2B landing · Delivery options · Cases · Lead form",
-    blocks: [{ layout: "full", images: ["web-genai-board-1.webp"], caption: "One aurora key visual carried from the hero into story cards, product cards and result numbers." }],
+    blocks: [{ layout: "full", images: ["web-genai-board-1.webp"], caption: "Hero: the aurora key visual and the offer in one line." }, { layout: "full", images: ["web-genai-board-2.webp"], caption: "Page structure: delivery options, real cases, podcast and lead form, related stories." }],
     details: [],
-    gallery: ['web-genai-board-1.webp'],
+    gallery: ['web-genai-board-1.webp', 'web-genai-board-2.webp'],
     link: 'https://sber.pro/special/gen-ai/',
     story: [
       ["01 / BRIEF", "Make an enterprise offer readable.", "GigaChat Business needed one page that explains what you get, how it is delivered and what it changed for real companies."],
@@ -227,9 +227,9 @@ const caseStudiesEn = {
     intro: "A product site for AI tools in climate and social adaptation: five modules, one visual world.",
     role: "Web design · 3D key visuals · Module system",
     output: "Product page · 4 module visuals · Video block · Lead form",
-    blocks: [{ layout: "full", images: ["web-sustainability-board-1.webp"], caption: "Five modules, five 3D objects in one world of glass and moss." }, { layout: "full", images: ["web-sustainability-board-2.webp"], caption: "The page: moss panorama hero, glass-particle video, product picker and the full scroll." }],
+    blocks: [{ layout: "full", images: ["web-sustainability-board-1.webp"], caption: "Hero: the moss panorama and the product picker." }, { layout: "full", images: ["web-sustainability-board-2.webp"], caption: "Page structure: video, one 3D object per module, lead form." }, { layout: "full", images: ["web-sustainability-board-3.webp"], caption: "Five modules, five 3D objects in one world of glass and moss." }],
     details: [],
-    gallery: ['web-sustainability-board-1.webp', 'web-sustainability-board-2.webp'],
+    gallery: ['web-sustainability-board-1.webp', 'web-sustainability-board-2.webp', 'web-sustainability-board-3.webp'],
     link: 'https://sber.pro/special/ii-resheniya-dlya-ustoichivogo-razvitiya/',
     story: [
       ["01 / BRIEF", "Many products, one page.", "Several AI products for sustainable development had to sit side by side without the page turning into a catalogue."],
@@ -242,9 +242,9 @@ const caseStudiesEn = {
     intro: "One cover language for the whole SberPro special-projects catalogue.",
     role: "Art direction · Cover system · 3D visuals",
     output: "Unified catalogue · Cover rules · 3D glass covers",
-    blocks: [{ layout: "full", images: ["web-special-covers-board-1.webp"], caption: "Before, every special project had its own cover style. Now the catalogue reads as one media: glass, teal light, one object per story." }],
+    blocks: [{ layout: "full", images: ["web-special-covers-board-1.webp"], caption: "The catalogue: every cover in one language." }, { layout: "full", images: ["web-special-covers-board-2.webp"], caption: "15 covers: glass, teal light, one object per story." }],
     details: [],
-    gallery: ['web-special-covers-board-1.webp'],
+    gallery: ['web-special-covers-board-1.webp', 'web-special-covers-board-2.webp'],
     link: 'https://sber.pro/special/',
     story: [
       ["01 / BRIEF", "A catalogue that looked like many brands.", "Special projects were made at different times by different people, so the catalogue page looked random."],
@@ -257,9 +257,9 @@ const caseStudiesEn = {
     intro: "The site and visual identity for a leadership podcast by SberPro and SberUniversity.",
     role: "Key visual · Web design · Telegram cards",
     output: "Season site · Episode pages · 3D glass key visuals · Social cards",
-    blocks: [{ layout: "full", images: ["web-zaimi-slot-board-1.webp"], caption: "Glass microphone key visual, 3D glass season numerals, guest cards and the season photo collage." }],
+    blocks: [{ layout: "full", images: ["web-zaimi-slot-board-1.webp"], caption: "Hero: the glass microphone key visual." }, { layout: "full", images: ["web-zaimi-slot-board-2.webp"], caption: "Page structure: episode switcher, season story, season archive." }, { layout: "full", images: ["web-zaimi-slot-board-3.webp"], caption: "Details: key visual, 3D glass season numerals, guest card, photo collage." }],
     details: [],
-    gallery: ['web-zaimi-slot-board-1.webp'],
+    gallery: ['web-zaimi-slot-board-1.webp', 'web-zaimi-slot-board-2.webp', 'web-zaimi-slot-board-3.webp'],
     link: 'https://sber.pro/special/zaymi-slot-podkast-dlya-tekh-kto-tsenit-vremya/',
     story: [
       ["01 / BRIEF", "A podcast that needs to be seen.", "Audio content had to stand out on a business media site and in Telegram, season after season."],
@@ -272,14 +272,29 @@ const caseStudiesEn = {
     intro: "An editorial special project on how businesses use technology to survive the holiday peak.",
     role: "Web design · AI visuals · Editorial layout",
     output: "Special project page · Data cards · Quote slider · Article grid",
-    blocks: [{ layout: "full", images: ["web-algorithms-board-1.webp"], caption: "Clean glass among living nature: the key visual, data cards and article visuals in one language." }],
+    blocks: [{ layout: "full", images: ["web-algorithms-board-1.webp"], caption: "Hero: a glass sphere among daisies and moss." }, { layout: "full", images: ["web-algorithms-board-2.webp"], caption: "Page structure: data cards, expert quotes, article grid." }],
     details: [],
-    gallery: ['web-algorithms-board-1.webp'],
+    gallery: ['web-algorithms-board-1.webp', 'web-algorithms-board-2.webp'],
     link: 'https://sber.pro/special/algoritmi-protiv-haosa/',
     story: [
       ["01 / BRIEF", "Make a seasonal topic feel calm.", "The holiday rush is chaos for retail, HoReCa and logistics; the page had to show technology as the calm answer."],
       ["02 / APPROACH", "Glass, stone and flowers.", "I built the visual idea on clean glass objects among living nature and used it for the hero, data cards and every article."],
       ["03 / OUTPUT", "A launched editorial special project.", "Hero, data cards, expert quotes and an article grid in one visual language."]
+    ]
+  },
+  editorial: {
+    eyebrow: 'SBERPRO / EDITORIAL WEB',
+    intro: 'Five SberPro editorial special projects: data stories, interactive tools and tests, each with its own key visual inside one system.',
+    role: 'Web design · Key visuals · Interactive layouts',
+    output: '5 live special projects · Data story · Prompt library · Interactive tests',
+    blocks: [{ layout: "full", images: ["web-editorial-board-1.webp"], caption: "Five editorial special projects in one system." }],
+    details: [],
+    gallery: ['web-editorial-board-1.webp'],
+    link: 'https://sber.pro/special/',
+    story: [
+      ['01 / BRIEF', 'Many topics, one media.', 'Growth scenarios, a GigaChat prompt library, human–AI interaction, new AI roles and a trust builder each needed their own page.'],
+      ['02 / APPROACH', 'One system, own key visual.', 'I designed every page and its key visual in the same glass-and-light language, so different formats still read as SberPro.'],
+      ['03 / OUTPUT', 'Five launched special projects.', 'Data stories, an interactive tool and tests, live on sber.pro.']
     ]
   },
   protech: {
@@ -699,9 +714,9 @@ const caseStudiesKo = {
     intro: "기업이 생성형 AI를 첫 실험에서 실제 시스템으로 옮기도록 돕는 B2B 랜딩 페이지.",
     role: "웹 디자인 · 키 비주얼 · 요금제 표 · 사례 레이아웃",
     output: "B2B 랜딩 · 도입 방식 · 사례 · 상담 신청 폼",
-    blocks: [{ layout: "full", images: ["web-genai-board-1.webp"], caption: "오로라 키 비주얼의 다크 인터페이스: 도입 방식, 실제 사례, 관련 콘텐츠를 하나의 시스템으로." }],
+    blocks: [{ layout: "full", images: ["web-genai-board-1.webp"], caption: "첫 화면: 오로라 키 비주얼과 한 줄 제안." }, { layout: "full", images: ["web-genai-board-2.webp"], caption: "페이지 구조: 도입 방식, 실제 사례, 팟캐스트와 상담 폼, 관련 콘텐츠." }],
     details: [],
-    gallery: ['web-genai-board-1.webp'],
+    gallery: ['web-genai-board-1.webp', 'web-genai-board-2.webp'],
     link: 'https://sber.pro/special/gen-ai/',
     story: [
       ["01 / 과제", "복잡한 기업용 제안을 읽기 쉽게.", "GigaChat Business가 무엇을, 어떤 방식으로 제공하고 실제 기업에 어떤 변화를 만들었는지 한 페이지에 담아야 했습니다."],
@@ -714,9 +729,9 @@ const caseStudiesKo = {
     intro: "기후·사회 적응을 위한 AI 제품 사이트: 다섯 개의 모듈, 하나의 비주얼 세계.",
     role: "웹 디자인 · 3D 키 비주얼 · 모듈 시스템",
     output: "제품 페이지 · 모듈 비주얼 4종 · 영상 블록 · 상담 폼",
-    blocks: [{ layout: "full", images: ["web-sustainability-board-1.webp"], caption: "다섯 개의 모듈, 유리와 이끼로 만든 하나의 세계 속 다섯 개의 3D 오브젝트." }, { layout: "full", images: ["web-sustainability-board-2.webp"], caption: "페이지 구성: 이끼 파노라마 첫 화면, 유리 입자 영상, 제품 선택, 전체 스크롤." }],
+    blocks: [{ layout: "full", images: ["web-sustainability-board-1.webp"], caption: "첫 화면: 이끼 파노라마와 제품 선택." }, { layout: "full", images: ["web-sustainability-board-2.webp"], caption: "페이지 구조: 영상, 모듈마다 하나의 3D 오브젝트, 상담 폼." }, { layout: "full", images: ["web-sustainability-board-3.webp"], caption: "다섯 개의 모듈, 유리와 이끼로 만든 하나의 세계." }],
     details: [],
-    gallery: ['web-sustainability-board-1.webp', 'web-sustainability-board-2.webp'],
+    gallery: ['web-sustainability-board-1.webp', 'web-sustainability-board-2.webp', 'web-sustainability-board-3.webp'],
     link: 'https://sber.pro/special/ii-resheniya-dlya-ustoichivogo-razvitiya/',
     story: [
       ["01 / 과제", "여러 제품을 한 페이지에.", "지속가능한 발전을 위한 여러 AI 제품을 카탈로그처럼 보이지 않게 나란히 보여 줘야 했습니다."],
@@ -729,9 +744,9 @@ const caseStudiesKo = {
     intro: "SberPro 스페셜 프로젝트 카탈로그 전체를 위한 하나의 커버 언어.",
     role: "아트 디렉션 · 커버 시스템 · 3D 비주얼",
     output: "통일된 카탈로그 · 커버 규칙 · 3D 유리 커버",
-    blocks: [{ layout: "full", images: ["web-special-covers-board-1.webp"], caption: "예전에는 프로젝트마다 커버 스타일이 달랐습니다. 이제 카탈로그는 하나의 미디어로 읽힙니다: 유리, 청록빛, 이야기마다 하나의 오브젝트." }],
+    blocks: [{ layout: "full", images: ["web-special-covers-board-1.webp"], caption: "카탈로그: 모든 커버가 하나의 언어로." }, { layout: "full", images: ["web-special-covers-board-2.webp"], caption: "커버 15개: 유리, 청록빛, 이야기마다 하나의 오브젝트." }],
     details: [],
-    gallery: ['web-special-covers-board-1.webp'],
+    gallery: ['web-special-covers-board-1.webp', 'web-special-covers-board-2.webp'],
     link: 'https://sber.pro/special/',
     story: [
       ["01 / 과제", "여러 브랜드처럼 보이던 카탈로그.", "스페셜 프로젝트가 서로 다른 시기에 다른 사람에 의해 만들어져 카탈로그가 산만해 보였습니다."],
@@ -744,9 +759,9 @@ const caseStudiesKo = {
     intro: "SberPro와 SberUniversity의 리더십 팟캐스트를 위한 사이트와 비주얼 아이덴티티.",
     role: "키 비주얼 · 웹 디자인 · 텔레그램 카드",
     output: "시즌 사이트 · 에피소드 페이지 · 3D 유리 키 비주얼 · 소셜 카드",
-    blocks: [{ layout: "full", images: ["web-zaimi-slot-board-1.webp"], caption: "시즌 사이트: 3D 유리 마이크 키 비주얼, 에피소드 선택, 시즌 소개, 지난 시즌 아카이브." }],
+    blocks: [{ layout: "full", images: ["web-zaimi-slot-board-1.webp"], caption: "첫 화면: 유리 마이크 키 비주얼." }, { layout: "full", images: ["web-zaimi-slot-board-2.webp"], caption: "페이지 구조: 에피소드 선택, 시즌 소개, 시즌 아카이브." }, { layout: "full", images: ["web-zaimi-slot-board-3.webp"], caption: "디테일: 키 비주얼, 3D 유리 시즌 숫자, 게스트 카드, 사진 콜라주." }],
     details: [],
-    gallery: ['web-zaimi-slot-board-1.webp'],
+    gallery: ['web-zaimi-slot-board-1.webp', 'web-zaimi-slot-board-2.webp', 'web-zaimi-slot-board-3.webp'],
     link: 'https://sber.pro/special/zaymi-slot-podkast-dlya-tekh-kto-tsenit-vremya/',
     story: [
       ["01 / 과제", "보이는 팟캐스트.", "오디오 콘텐츠가 비즈니스 미디어 사이트와 텔레그램에서 시즌마다 눈에 띄어야 했습니다."],
@@ -759,14 +774,29 @@ const caseStudiesKo = {
     intro: "연말 성수기를 기술로 이겨 내는 기업들에 관한 에디토리얼 스페셜 프로젝트.",
     role: "웹 디자인 · AI 비주얼 · 에디토리얼 레이아웃",
     output: "스페셜 프로젝트 페이지 · 데이터 카드 · 인용 슬라이더 · 아티클 그리드",
-    blocks: [{ layout: "full", images: ["web-algorithms-board-1.webp"], caption: "유리와 살아 있는 자연이라는 비주얼 아이디어: 시즌의 혼돈에 맞선 차분한 기술, 첫 화면부터 모든 아티클 카드까지." }],
+    blocks: [{ layout: "full", images: ["web-algorithms-board-1.webp"], caption: "첫 화면: 데이지와 이끼 사이의 유리 구." }, { layout: "full", images: ["web-algorithms-board-2.webp"], caption: "페이지 구조: 데이터 카드, 전문가 인용, 아티클 그리드." }],
     details: [],
-    gallery: ['web-algorithms-board-1.webp'],
+    gallery: ['web-algorithms-board-1.webp', 'web-algorithms-board-2.webp'],
     link: 'https://sber.pro/special/algoritmi-protiv-haosa/',
     story: [
       ["01 / 과제", "시즌 주제를 차분하게.", "연말 성수기는 리테일, 외식, 물류에 혼돈입니다. 페이지는 기술을 차분한 해답으로 보여 줘야 했습니다."],
       ["02 / 접근", "유리, 돌, 꽃.", "살아 있는 자연 속 깨끗한 유리 오브젝트로 비주얼 아이디어를 만들고 첫 화면, 데이터 카드, 모든 아티클에 적용했습니다."],
       ["03 / 결과", "공개된 에디토리얼 스페셜 프로젝트.", "첫 화면, 데이터 카드, 전문가 인용, 아티클 그리드를 하나의 비주얼 언어로."]
+    ]
+  },
+  editorial: {
+    eyebrow: 'SBERPRO / 에디토리얼 웹',
+    intro: 'SberPro의 에디토리얼 스페셜 프로젝트 5종: 데이터 스토리, 인터랙티브 도구와 테스트, 각자의 키 비주얼을 하나의 시스템 안에서.',
+    role: '웹 디자인 · 키 비주얼 · 인터랙티브 레이아웃',
+    output: '공개된 스페셜 프로젝트 5종 · 데이터 스토리 · 프롬프트 라이브러리 · 인터랙티브 테스트',
+    blocks: [{ layout: "full", images: ["web-editorial-board-1.webp"], caption: "다섯 개의 에디토리얼 스페셜 프로젝트, 하나의 시스템." }],
+    details: [],
+    gallery: ['web-editorial-board-1.webp'],
+    link: 'https://sber.pro/special/',
+    story: [
+      ['01 / 과제', '여러 주제, 하나의 미디어.', '성장 시나리오, GigaChat 프롬프트 라이브러리, 인간과 AI의 상호작용, 새로운 AI 직무, 신뢰 구축 도구가 각자의 페이지를 필요로 했습니다.'],
+      ['02 / 접근', '하나의 시스템, 각자의 키 비주얼.', '모든 페이지와 키 비주얼을 같은 유리와 빛의 언어로 디자인해 서로 다른 포맷도 SberPro로 읽히게 했습니다.'],
+      ['03 / 결과', '공개된 스페셜 프로젝트 5종.', '데이터 스토리, 인터랙티브 도구와 테스트가 sber.pro에 공개되어 있습니다.']
     ]
   },
   protech: {
