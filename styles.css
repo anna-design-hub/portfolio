@@ -2020,8 +2020,8 @@ html.case-open .categories .project-index { opacity: 0; pointer-events: none; }
 @media (max-width: 800px) {
   .work--01 { left: 4vw !important; right: auto !important; top: 8vh !important; width: 44vw !important; }
   .work--02 { right: 4vw !important; left: auto !important; top: 13vh !important; width: 40vw !important; }
-  .work--05 { left: 6vw !important; right: auto !important; top: 78vh !important; width: 38vw !important; }
-  .work--06 { right: 5vw !important; left: auto !important; top: 80vh !important; width: 40vw !important; }
+  .work--05 { left: 6vw !important; right: auto !important; top: 72vh !important; width: 34vw !important; }
+  .work--06 { right: 5vw !important; left: auto !important; top: 74vh !important; width: 36vw !important; }
   .work--03, .work--04, .work--07, .work--08, .work--09 { display: none !important; }
   .work figcaption { display: none !important; }
 }
