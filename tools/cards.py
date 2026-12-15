@@ -39,9 +39,21 @@ CATEGORIES = [
             ('live', SBER + 'konstruktor-doveriya/', 'landscape', 'cover-live-trust.webp',
              'TRUST BUILDER', '신뢰 구축 도구',
              'INTERACTIVE STORY · WEB', '인터랙티브 스토리 · 웹'),
-            ('live', SBER + 'ii-resheniya-dlya-ustoichivogo-razvitiya/', 'landscape', 'cover-live-sustainability.webp',
+            ('case', 'genai', 'landscape', 'cover-genai.webp',
+             'GENERATIVE AI FOR BUSINESS', '기업을 위한 생성형 AI',
+             'B2B LANDING · KEY VISUAL · WEB', 'B2B 랜딩 · 키 비주얼 · 웹'),
+            ('case', 'sustainability', 'landscape', 'cover-sustainability.webp',
              'AI FOR SUSTAINABLE DEVELOPMENT', '지속가능한 발전을 위한 AI',
-             'B2B PRODUCT PAGE · MODULAR', 'B2B 제품 페이지 · 모듈형'),
+             'PRODUCT SITE · 3D · MODULAR', '제품 사이트 · 3D · 모듈형'),
+            ('case', 'special-covers', 'landscape', 'cover-special-covers.webp',
+             'SPECIAL PROJECTS COVER SYSTEM', '스페셜 프로젝트 커버 시스템',
+             'COVER SYSTEM · 3D · ART DIRECTION', '커버 시스템 · 3D · 아트 디렉션'),
+            ('case', 'zaimi-slot', 'landscape', 'cover-zaimi-slot.webp',
+             'TAKE A SLOT · LEADERSHIP PODCAST', 'ZAIMI SLOT · 리더십 팟캐스트',
+             'PODCAST · KEY VISUAL · WEB · TELEGRAM', '팟캐스트 · 키 비주얼 · 웹 · 텔레그램'),
+            ('case', 'algorithms', 'landscape', 'cover-algorithms.webp',
+             'ALGORITHMS VS CHAOS', '알고리즘 vs 혼돈',
+             'EDITORIAL · AI VISUALS · WEB', '에디토리얼 · AI 비주얼 · 웹'),
         ],
     },
     {
@@ -124,7 +136,7 @@ KOREA_NOTE = ('Concept work, not client commissions. Made to show how I would ap
               '클라이언트 의뢰가 아닌 콘셉트 작업입니다. 한국 브랜드라면 어떻게 접근할지 보여주기 위해 만들었습니다.')
 
 
-COVERS = {'mortgage': 'cover-mortgage.webp', 'credit-card': 'cover-credit-card.webp', 'spasibo': 'cover-spasibo.webp', 'law-115': 'cover-law-115.webp', 'ai-photo-guide': 'cover-ai-photo-guide.webp', 'succession': 'cover-succession.webp', 'architecture': 'cover-architecture.webp', 'cdto': 'cover-cdto.webp', 'protech': 'cover-protech.webp', 'photo-guide': 'cover-photo-guide.webp', 'presentation': 'cover-presentation.webp', 'forum': 'cover-forum-stage.webp', 'treasury': 'cover-treasury.webp', 'telegram-guide': 'cover-telegram-guide.webp', 'video-system': 'cover-video-system.webp'}
+COVERS = {'mortgage': 'cover-mortgage.webp', 'credit-card': 'cover-credit-card.webp', 'spasibo': 'cover-spasibo.webp', 'law-115': 'cover-law-115.webp', 'ai-photo-guide': 'cover-ai-photo-guide.webp', 'succession': 'cover-succession.webp', 'architecture': 'cover-architecture.webp', 'cdto': 'cover-cdto.webp', 'protech': 'cover-protech.webp', 'genai': 'cover-genai.webp', 'sustainability': 'cover-sustainability.webp', 'special-covers': 'cover-special-covers.webp', 'zaimi-slot': 'cover-zaimi-slot.webp', 'algorithms': 'cover-algorithms.webp', 'photo-guide': 'cover-photo-guide.webp', 'presentation': 'cover-presentation.webp', 'forum': 'cover-forum-stage.webp', 'treasury': 'cover-treasury.webp', 'telegram-guide': 'cover-telegram-guide.webp', 'video-system': 'cover-video-system.webp'}
 
 ANIM = {'video-system': 'anim-video-system.mp4', 'photo-guide': 'anim-photo-guide.mp4', 
         'succession': 'anim-succession.mp4', 'ai-photo-guide': 'anim-ai-photo-guide.mp4', 'protech': 'anim-protech.mp4'}
@@ -216,9 +228,9 @@ def nav_links(lang):
 SECTION_ORDER = ['category-art', 'category-digital', 'category-brand', 'category-korea']
 CARD_ORDER = {
     'category-art': ['tsifra', 'law-115', 'forum', 'spasibo', 'treasury', 'credit-card', 'mortgage'],
-    'category-digital': ['cdto', 'protech', 'architecture', 'biblioteka-promptov', 'succession', 'stsenarii-rosta',
-                         'novie-ii-professii', 'vzaimodeistvie-cheloveka', 'tsifra#8',
-                         'konstruktor-doveriya', 'ustoichivogo-razvitiya'],
+    'category-digital': ['cdto', 'protech', 'genai', 'special-covers', 'sustainability', 'zaimi-slot', 'architecture',
+                         'succession', 'algorithms', 'biblioteka-promptov', 'stsenarii-rosta',
+                         'novie-ii-professii', 'vzaimodeistvie-cheloveka', 'tsifra#8', 'konstruktor-doveriya'],
     'category-brand': ['video-system', 'telegram-guide', 'ai-photo-guide', 'presentation', 'photo-guide'],
     'category-korea': ['korea-ai-photo', 'concept-product', 'anu-day1'],
 }
