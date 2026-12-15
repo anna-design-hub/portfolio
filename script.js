@@ -284,12 +284,12 @@ const caseStudiesEn = {
   },
   editorial: {
     eyebrow: 'SBERPRO / EDITORIAL WEB',
-    intro: 'Five SberPro editorial special projects: data stories, interactive tools and tests, each with its own key visual inside one system.',
+    intro: 'SberPro editorial special projects: data stories, interactive tools, tests and long reads, each with its own key visual inside one system.',
     role: 'Web design · Key visuals · Interactive layouts',
     output: '5 live special projects · Data story · Prompt library · Interactive tests',
-    blocks: [{ layout: "full", images: ["web-editorial-board-1.webp"], caption: "Five editorial special projects in one system." }],
+    blocks: [{ layout: "full", images: ["web-editorial-board-1.webp"], caption: "Five editorial special projects in one system." }, { layout: "full", images: ["web-algorithms-board-1.webp"], caption: "Hero: a glass sphere among daisies and moss." }, { layout: "full", images: ["web-algorithms-board-2.webp"], caption: "Page structure: data cards, expert quotes, article grid." }, { layout: "full", images: ["web-business-architecture.webp"], caption: "First screen: abstract strategy turned into one calm image and a clear headline." }, { layout: "full", images: ["d-architecture-1.webp"], caption: "Headline over AI-generated ribbons: structure as the visual metaphor." }, { layout: "full", images: ["d-architecture-2.webp"], caption: "Detail: light and depth of the hero visual." }],
     details: [],
-    gallery: ['web-editorial-board-1.webp'],
+    gallery: ['web-editorial-board-1.webp', 'web-algorithms-board-1.webp', 'web-algorithms-board-2.webp', 'web-business-architecture.webp', 'd-architecture-1.webp', 'd-architecture-2.webp'],
     link: 'https://sber.pro/special/',
     story: [
       ['01 / BRIEF', 'Many topics, one media.', 'Growth scenarios, a GigaChat prompt library, human–AI interaction, new AI roles and a trust builder each needed their own page.'],
@@ -801,12 +801,12 @@ const caseStudiesKo = {
   },
   editorial: {
     eyebrow: 'SBERPRO / 에디토리얼 웹',
-    intro: 'SberPro의 에디토리얼 스페셜 프로젝트 5종: 데이터 스토리, 인터랙티브 도구와 테스트, 각자의 키 비주얼을 하나의 시스템 안에서.',
+    intro: 'SberPro의 에디토리얼 스페셜 프로젝트: 데이터 스토리, 인터랙티브 도구, 테스트, 롱리드, 각자의 키 비주얼을 하나의 시스템 안에서.',
     role: '웹 디자인 · 키 비주얼 · 인터랙티브 레이아웃',
     output: '공개된 스페셜 프로젝트 5종 · 데이터 스토리 · 프롬프트 라이브러리 · 인터랙티브 테스트',
-    blocks: [{ layout: "full", images: ["web-editorial-board-1.webp"], caption: "다섯 개의 에디토리얼 스페셜 프로젝트, 하나의 시스템." }],
+    blocks: [{ layout: "full", images: ["web-editorial-board-1.webp"], caption: "다섯 개의 에디토리얼 스페셜 프로젝트, 하나의 시스템." }, { layout: "full", images: ["web-algorithms-board-1.webp"], caption: "첫 화면: 데이지와 이끼 사이의 유리 구." }, { layout: "full", images: ["web-algorithms-board-2.webp"], caption: "페이지 구조: 데이터 카드, 전문가 인용, 아티클 그리드." }, { layout: "full", images: ["web-business-architecture.webp"], caption: "첫 화면: 추상적인 전략을 하나의 차분한 이미지와 명확한 헤드라인으로." }, { layout: "full", images: ["d-architecture-1.webp"], caption: "AI로 만든 리본 위의 헤드라인: 구조를 시각적 은유로." }, { layout: "full", images: ["d-architecture-2.webp"], caption: "디테일: 메인 비주얼의 빛과 깊이." }],
     details: [],
-    gallery: ['web-editorial-board-1.webp'],
+    gallery: ['web-editorial-board-1.webp', 'web-algorithms-board-1.webp', 'web-algorithms-board-2.webp', 'web-business-architecture.webp', 'd-architecture-1.webp', 'd-architecture-2.webp'],
     link: 'https://sber.pro/special/',
     story: [
       ['01 / 과제', '여러 주제, 하나의 미디어.', '성장 시나리오, GigaChat 프롬프트 라이브러리, 인간과 AI의 상호작용, 새로운 AI 직무, 신뢰 구축 도구가 각자의 페이지를 필요로 했습니다.'],

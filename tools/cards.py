@@ -9,9 +9,6 @@ CATEGORIES = [
         'id': 'category-digital', 'index': '01', 'title': 'DIGITAL / WEB',
         'feature': ('cover-architecture.webp', 'Designing the Business of the Future cover'),
         'cards': [
-            ('case', 'architecture', 'portrait', 'web-business-architecture.webp',
-             'DESIGNING THE BUSINESS OF THE FUTURE', '미래 비즈니스 설계',
-             'INFORMATION DESIGN · WEB · AI VISUALS', '정보 디자인 · 웹 · AI 비주얼'),
             ('case', 'cdto', 'landscape', 'web-cdto.webp',
              'THE CDTO ROLE', 'CDTO 역할 연구',
              'RESEARCH · DATA · WEB', '리서치 · 데이터 · 웹'),
@@ -36,9 +33,6 @@ CATEGORIES = [
             ('case', 'zaimi-slot', 'landscape', 'cover-zaimi-slot.webp',
              'TAKE A SLOT · LEADERSHIP PODCAST', 'ZAIMI SLOT · 리더십 팟캐스트',
              'PODCAST · KEY VISUAL · WEB · TELEGRAM', '팟캐스트 · 키 비주얼 · 웹 · 텔레그램'),
-            ('case', 'algorithms', 'landscape', 'cover-algorithms.webp',
-             'ALGORITHMS VS CHAOS', '알고리즘 vs 혼돈',
-             'EDITORIAL · AI VISUALS · WEB', '에디토리얼 · AI 비주얼 · 웹'),
             ('case', 'editorial', 'landscape', 'cover-live-growth.webp',
              'EDITORIAL SPECIAL PROJECTS', '에디토리얼 스페셜 프로젝트',
              'DATA STORY · INTERACTIVE · WEB', '데이터 스토리 · 인터랙티브 · 웹'),
@@ -127,7 +121,7 @@ KOREA_NOTE = ('Concept work, not client commissions. Made to show how I would ap
 COVERS = {'mortgage': 'cover-mortgage.webp', 'credit-card': 'cover-credit-card.webp', 'spasibo': 'cover-spasibo.webp', 'law-115': 'cover-law-115.webp', 'ai-photo-guide': 'cover-ai-photo-guide.webp', 'succession': 'cover-succession.webp', 'architecture': 'cover-architecture.webp', 'cdto': 'cover-cdto.webp', 'protech': 'cover-protech.webp', 'tsifra-sites': 'cover-tsifra-sites.webp', 'editorial': 'cover-live-growth.webp', 'genai': 'cover-genai.webp', 'sustainability': 'cover-sustainability.webp', 'special-covers': 'cover-special-covers.webp', 'zaimi-slot': 'cover-zaimi-slot.webp', 'algorithms': 'cover-algorithms.webp', 'photo-guide': 'cover-photo-guide.webp', 'presentation': 'cover-presentation.webp', 'forum': 'cover-forum-stage.webp', 'treasury': 'cover-treasury.webp', 'telegram-guide': 'cover-telegram-guide.webp', 'video-system': 'cover-video-system.webp'}
 
 ANIM = {'video-system': 'anim-video-system.mp4', 'photo-guide': 'anim-photo-guide.mp4', 
-        'succession': 'anim-succession.mp4', 'ai-photo-guide': 'anim-ai-photo-guide.mp4', 'protech': 'anim-protech.mp4'}
+        'succession': 'anim-succession.mp4', 'ai-photo-guide': 'anim-ai-photo-guide.mp4', 'protech': 'anim-protech.mp4', 'tsifra-sites': 'anim-tsifra-sites.mp4'}
 
 LIVE_KEYS = {'stsenarii-rosta': 'live-growth', 'biblioteka-promptov': 'live-prompts', 'sberprotech-2026': 'live-tech2026',
              'vzaimodeistvie-cheloveka': 'live-human-ai', 'novie-ii-professii': 'live-ai-roles',
@@ -216,8 +210,8 @@ def nav_links(lang):
 SECTION_ORDER = ['category-art', 'category-digital', 'category-brand', 'category-korea']
 CARD_ORDER = {
     'category-art': ['tsifra', 'law-115', 'forum', 'spasibo', 'treasury', 'credit-card', 'mortgage'],
-    'category-digital': ['cdto', 'tsifra-sites', 'protech', 'sustainability', 'zaimi-slot', 'genai', 'special-covers',
-                         'algorithms', 'architecture', 'succession', 'editorial'],
+    'category-digital': ['cdto', 'protech', 'tsifra-sites', 'special-covers', 'succession', 'genai',
+                         'zaimi-slot', 'sustainability', 'editorial'],
     'category-brand': ['video-system', 'telegram-guide', 'ai-photo-guide', 'presentation', 'photo-guide'],
     'category-korea': ['korea-ai-photo', 'concept-product', 'anu-day1'],
 }
