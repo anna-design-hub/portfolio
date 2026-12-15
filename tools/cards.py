@@ -24,9 +24,9 @@ CATEGORIES = [
             ('live', SBER + 'biblioteka-promptov-dlya-gigachat/', 'landscape', 'cover-live-prompts.webp',
              'GIGACHAT PROMPT LIBRARY', 'GigaChat 프롬프트 라이브러리',
              'INTERACTIVE TOOL · WEB', '인터랙티브 도구 · 웹'),
-            ('live', 'https://sber.pro/events/sberprotech-2026-online/', 'landscape', 'cover-live-tech2026.webp',
+            ('case', 'protech', 'landscape', 'cover-protech.webp',
              'SBERPRO TECH 2026', 'SberPro Tech 2026',
-             'EVENT · WEB', '이벤트 · 웹'),
+             'EVENT SITE · KEY VISUAL · LIVESTREAM', '행사 사이트 · 키 비주얼 · 생중계'),
             ('live', SBER + 'kak-proektirovat-vzaimodeistvie-cheloveka-i-ii/', 'landscape', 'cover-live-human-ai.webp',
              'DESIGNING HUMAN–AI INTERACTION', '인간과 AI의 상호작용 설계',
              'EDITORIAL · WEB', '에디토리얼 · 웹'),
@@ -124,7 +124,7 @@ KOREA_NOTE = ('Concept work, not client commissions. Made to show how I would ap
               '클라이언트 의뢰가 아닌 콘셉트 작업입니다. 한국 브랜드라면 어떻게 접근할지 보여주기 위해 만들었습니다.')
 
 
-COVERS = {'mortgage': 'cover-mortgage.webp', 'credit-card': 'cover-credit-card.webp', 'spasibo': 'cover-spasibo.webp', 'law-115': 'cover-law-115.webp', 'ai-photo-guide': 'cover-ai-photo-guide.webp', 'succession': 'cover-succession.webp', 'architecture': 'cover-architecture.webp', 'cdto': 'cover-cdto.webp', 'photo-guide': 'cover-photo-guide.webp', 'presentation': 'cover-presentation.webp', 'forum': 'cover-forum-stage.webp', 'treasury': 'cover-treasury.webp', 'telegram-guide': 'cover-telegram-guide.webp', 'video-system': 'cover-video-system.webp'}
+COVERS = {'mortgage': 'cover-mortgage.webp', 'credit-card': 'cover-credit-card.webp', 'spasibo': 'cover-spasibo.webp', 'law-115': 'cover-law-115.webp', 'ai-photo-guide': 'cover-ai-photo-guide.webp', 'succession': 'cover-succession.webp', 'architecture': 'cover-architecture.webp', 'cdto': 'cover-cdto.webp', 'protech': 'cover-protech.webp', 'photo-guide': 'cover-photo-guide.webp', 'presentation': 'cover-presentation.webp', 'forum': 'cover-forum-stage.webp', 'treasury': 'cover-treasury.webp', 'telegram-guide': 'cover-telegram-guide.webp', 'video-system': 'cover-video-system.webp'}
 
 ANIM = {'video-system': 'anim-video-system.mp4', 'photo-guide': 'anim-photo-guide.mp4', 
         'succession': 'anim-succession.mp4', 'ai-photo-guide': 'anim-ai-photo-guide.mp4'}
@@ -216,8 +216,8 @@ def nav_links(lang):
 SECTION_ORDER = ['category-art', 'category-digital', 'category-brand', 'category-korea']
 CARD_ORDER = {
     'category-art': ['tsifra', 'law-115', 'forum', 'spasibo', 'treasury', 'credit-card', 'mortgage'],
-    'category-digital': ['cdto', 'architecture', 'biblioteka-promptov', 'succession', 'stsenarii-rosta',
-                         'novie-ii-professii', 'vzaimodeistvie-cheloveka', 'sberprotech-2026', 'tsifra#8',
+    'category-digital': ['cdto', 'protech', 'architecture', 'biblioteka-promptov', 'succession', 'stsenarii-rosta',
+                         'novie-ii-professii', 'vzaimodeistvie-cheloveka', 'tsifra#8',
                          'konstruktor-doveriya', 'ustoichivogo-razvitiya'],
     'category-brand': ['video-system', 'telegram-guide', 'ai-photo-guide', 'presentation', 'photo-guide'],
     'category-korea': ['korea-ai-photo', 'concept-product', 'anu-day1'],

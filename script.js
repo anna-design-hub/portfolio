@@ -207,6 +207,21 @@ const caseStudiesEn = {
       ['03 / OUTPUT', 'Text and image designed together.', 'Long-form content, desktop and mobile layouts and the custom AI visuals were built as one piece, not added on top of each other.']
     ]
   },
+  protech: {
+    eyebrow: 'SBERPRO / EVENT WEB',
+    intro: 'The website for SberPro Tech 2026, the fifth SberPro conference on digital business transformation.',
+    role: 'Key visual · Web design · Livestream page · Speaker cards',
+    output: 'Event landing page · Livestream player · Programme · Responsive interface',
+    blocks: [{ layout: "full", images: ["web-protech-board-1.webp"], caption: "First screen on desktop and mobile: one line of light through the dark carries the conference title." }, { layout: "full", images: ["web-protech-board-2.webp"], caption: "Page structure: focus tracks on glass cards, the livestream player, formats and speaker cards, the programme." }],
+    details: [],
+    gallery: ['web-protech-board-1.webp', 'web-protech-board-2.webp'],
+    link: 'https://sber.pro/events/sberprotech-2026-online/',
+    story: [
+      ['01 / BRIEF', 'One page for the whole conference.', 'The online conference needed a single page for registration, the livestream, the programme and the speakers.'],
+      ['02 / APPROACH', 'A key visual first, then the system.', 'I made the key visual, a line of light through the dark, and carried it into the livestream player, the focus-track cards and the speaker cards.'],
+      ['03 / OUTPUT', 'A launched event site.', 'Desktop and mobile layouts, the player screen and the programme in one visual language.']
+    ]
+  },
   cdto: {
     eyebrow: 'SBERPRO × TADVISER / DIGITAL WEB',
     intro: 'A website for the SberPro × TAdviser study on the role of the CDTO.',
@@ -602,6 +617,21 @@ const caseStudiesKo = {
       ['01 / 과제', '추상적인 전략을 쉽게 읽히도록.', '밀도 높고 추상적인 주제를 사용자가 빠르게 이해할 수 있는 페이지 구조와 강한 첫인상이 필요했습니다.'],
       ['02 / 접근', '구조와 비주얼을 함께 설계.', '콘텐츠를 하나의 읽기 시나리오로 재구성하고 반응형 레이아웃을 설계했습니다. 첫 화면과 주요 섹션의 AI 비주얼도 직접 제작했습니다.'],
       ['03 / 결과', '텍스트와 이미지를 함께 설계.', '긴 원고, 데스크톱·모바일 레이아웃, AI 비주얼을 따로 덧붙이지 않고 처음부터 하나로 만들었습니다.']
+    ]
+  },
+  protech: {
+    eyebrow: 'SBERPRO / EVENT WEB',
+    intro: 'SberPro의 다섯 번째 디지털 전환 콘퍼런스 SberPro Tech 2026의 웹사이트입니다.',
+    role: '키 비주얼 · 웹 디자인 · 생중계 페이지 · 연사 카드',
+    output: '행사 랜딩페이지 · 생중계 플레이어 · 프로그램 · 반응형 인터페이스',
+    blocks: [{ layout: "full", images: ["web-protech-board-1.webp"], caption: "데스크톱과 모바일 첫 화면: 어둠을 가르는 한 줄의 빛이 콘퍼런스 타이틀을 받쳐 줍니다." }, { layout: "full", images: ["web-protech-board-2.webp"], caption: "페이지 구조: 유리 카드로 만든 주요 주제, 생중계 플레이어, 행사 구성과 연사 카드, 프로그램." }],
+    details: [],
+    gallery: ['web-protech-board-1.webp', 'web-protech-board-2.webp'],
+    link: 'https://sber.pro/events/sberprotech-2026-online/',
+    story: [
+      ['01 / 과제', '콘퍼런스 전체를 한 페이지에.', '온라인 콘퍼런스의 등록, 생중계, 프로그램, 연사를 한 페이지에 담아야 했습니다.'],
+      ['02 / 접근', '키 비주얼부터, 그다음 시스템.', '어둠을 가르는 빛의 선을 키 비주얼로 만들고, 생중계 플레이어와 주제 카드, 연사 카드까지 같은 언어로 확장했습니다.'],
+      ['03 / 결과', '공개된 행사 웹사이트.', '데스크톱·모바일 레이아웃, 플레이어 화면, 프로그램을 하나의 비주얼 언어로 완성했습니다.']
     ]
   },
   cdto: {
