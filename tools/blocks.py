@@ -27,6 +27,10 @@ B = {
   ('full', ['forum-3d-opening.webp'], '3D opening film. Creative lead: Anna Kuzina. Animation and production: Multiways.', '3D 오프닝 영상. 크리에이티브 리드: 안나 쿠지나, 애니메이션·제작: Multiways.'),
   ('full', ['motion-feature.webp'], 'Broadcast package for the forum series: countdowns, pauses, speaker plates and product screens.', '포럼 시리즈 방송 패키지: 카운트다운, 휴식 화면, 연사 플레이트, 상품 화면.'),
  ],
+ 'protech': [
+  ('full', ['web-protech-board-1.webp'], 'Desktop: the key visual, one line of light through the dark, and the formats and speakers block.', '데스크톱: 어둠을 가르는 빛의 선을 담은 키 비주얼과 행사 구성·연사 블록.'),
+  ('full', ['web-protech-board-2.webp'], 'Mobile: first screen, focus tracks with the livestream player, speaker cards.', '모바일: 첫 화면, 주요 주제와 생중계 플레이어, 연사 카드.'),
+ ],
  'cdto': [
   ('full', ['web-cdto-board-1.webp'], 'First screen on desktop and mobile: a custom glass visual carries the study title.', '데스크톱과 모바일 첫 화면: 직접 만든 유리 비주얼이 연구 타이틀을 받쳐 줍니다.'),
   ('full', ['web-cdto-board-2.webp'], 'Page structure: research methods, data as 3D glass objects, expert quotes, the key number and a GigaChat summary.', '페이지 구조: 연구 방법, 3D 유리 오브젝트로 만든 데이터, 전문가 인용, 핵심 수치, GigaChat 요약.'),
@@ -37,8 +41,8 @@ B = {
   ('full', ['d-architecture-2.webp'], 'Detail: light and depth of the hero visual.', '디테일: 메인 비주얼의 빛과 깊이.'),
  ],
  'succession': [
-  ('full', ['d-succession-1.webp'], 'Real people first: the founders and heirs from the stories lead the page.', '실제 인물이 먼저: 이야기 속 창업자와 후계자가 페이지를 이끕니다.'),
-  ('half', ['web-succession.webp', 'd-succession-3.webp'], 'First screen and the editorial lead: photography, data and text in one rhythm.', '첫 화면과 리드 문단: 사진, 데이터, 텍스트가 하나의 리듬으로.'),
+  ('full', ['web-succession-board-1.webp'], 'Desktop: a photo-led first screen, the numbers set large on dark, and hero stories with quotes.', '데스크톱: 사진이 이끄는 첫 화면, 어두운 배경 위의 큰 숫자, 인용과 함께하는 주인공 이야기.'),
+  ('full', ['web-succession-board-2.webp'], 'Mobile: the same editorial rhythm in one column.', '모바일: 같은 에디토리얼 리듬을 한 열로.'),
  ],
  'video-system': [
   ('full', ['g-video-04.webp'], 'Guide cover: one entry point for every video format.', '가이드 표지: 모든 영상 포맷의 하나의 입구.'),
