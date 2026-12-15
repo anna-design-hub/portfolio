@@ -81,9 +81,6 @@ CATEGORIES = [
             ('case', 'spasibo', 'portrait', 'motion-spasibo.webp',
              'SBER BUSINESS SPASIBO', 'Sber Business Spasibo',
              'BRAND MOTION · CREATIVE DIRECTION', '브랜드 모션 · 크리에이티브 디렉션'),
-            ('case', 'mortgage', 'landscape', 'motion-mortgage.webp',
-             'MORTGAGE LOANS FOR ORGANISATIONS', '법인 모기지 대출',
-             '3D VIDEO · CLIENT-SIDE CURATION', '3D 영상 · 클라이언트 측 큐레이션'),
         ],
     },
     {
@@ -209,7 +206,7 @@ def nav_links(lang):
 # ---- Ordering by importance (strongest first). Keys: case id, or a unique part of a live URL.
 SECTION_ORDER = ['category-art', 'category-digital', 'category-brand', 'category-korea']
 CARD_ORDER = {
-    'category-art': ['tsifra', 'law-115', 'forum', 'spasibo', 'treasury', 'credit-card', 'mortgage'],
+    'category-art': ['tsifra', 'law-115', 'forum', 'spasibo', 'treasury', 'credit-card'],
     'category-digital': ['cdto', 'protech', 'tsifra-sites', 'special-covers', 'succession', 'genai',
                          'zaimi-slot', 'sustainability', 'editorial'],
     'category-brand': ['video-system', 'telegram-guide', 'ai-photo-guide', 'presentation', 'photo-guide'],
