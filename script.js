@@ -242,7 +242,7 @@ const caseStudiesEn = {
     intro: "One cover language for the whole SberPro special-projects catalogue.",
     role: "Art direction · Cover system · 3D visuals",
     output: "Unified catalogue · Cover rules · 3D glass covers",
-    blocks: [{ layout: "full", images: ["web-special-covers-board-1.webp"], caption: "The catalogue: every cover in one language." }, { layout: "full", images: ["web-special-covers-board-2.webp"], caption: "15 covers: glass, teal light, one object per story." }],
+    blocks: [{ layout: "full", images: ["web-special-covers-board-1.webp"], caption: "After: the catalogue covers in one language. Before: 2020–2022 covers in mixed styles." }, { layout: "full", images: ["web-special-covers-board-2.webp"], caption: "The live catalogue on sber.pro." }],
     details: [],
     gallery: ['web-special-covers-board-1.webp', 'web-special-covers-board-2.webp'],
     link: 'https://sber.pro/special/',
@@ -295,6 +295,21 @@ const caseStudiesEn = {
       ['01 / BRIEF', 'Many topics, one media.', 'Growth scenarios, a GigaChat prompt library, human–AI interaction, new AI roles and a trust builder each needed their own page.'],
       ['02 / APPROACH', 'One system, own key visual.', 'I designed every page and its key visual in the same glass-and-light language, so different formats still read as SberPro.'],
       ['03 / OUTPUT', 'Five launched special projects.', 'Data stories, an interactive tool and tests, live on sber.pro.']
+    ]
+  },
+  'tsifra-sites': {
+    eyebrow: 'SBERPRO × KOD DUROVA / PODCAST WEB',
+    intro: 'Two season sites for the Tsifra v dele video podcast: episodes, speakers, myths & cases, and a path from every episode to a full SberPro article.',
+    role: 'Web design · Series graphics · Site structure',
+    output: '2 season sites · Episode pages · Speaker cards · Article covers',
+    blocks: [{ layout: "full", images: ["web-tsifra-sites-board-1.webp"], caption: "Two seasons, one system: a bright green studio look for season 1, darker glass for season 2." }, { layout: "full", images: ["web-tsifra-sites-board-2.webp"], caption: "Season 2: discussion episodes, myths & cases, lead form." }, { layout: "full", images: ["web-tsifra-sites-board-3.webp"], caption: "Season 1: episode switcher, speakers, the video and a GigaChat summary." }, { layout: "full", images: ["web-tsifra-sites-board-4.webp"], caption: "Every episode leads to a SberPro article (PR and depth); myths & cases are separate videos and articles." }],
+    details: [],
+    gallery: ['web-tsifra-sites-board-1.webp', 'web-tsifra-sites-board-2.webp', 'web-tsifra-sites-board-3.webp', 'web-tsifra-sites-board-4.webp'],
+    link: 'https://sber.pro/special/tsifra-v-dele-2-sezon/',
+    story: [
+      ['01 / BRIEF', 'A podcast needs a home.', 'The video series needed sites that hold episodes and speakers and bring viewers to SberPro.'],
+      ['02 / APPROACH', 'One system for video, web and articles.', 'I designed both season sites and all the graphics: episode and speaker cards, myths & cases, and covers for the articles each episode leads to.'],
+      ['03 / OUTPUT', 'Two season sites and a content loop.', 'Episodes drive traffic to full SberPro articles, so the podcast works as PR and as depth.']
     ]
   },
   protech: {
@@ -744,7 +759,7 @@ const caseStudiesKo = {
     intro: "SberPro 스페셜 프로젝트 카탈로그 전체를 위한 하나의 커버 언어.",
     role: "아트 디렉션 · 커버 시스템 · 3D 비주얼",
     output: "통일된 카탈로그 · 커버 규칙 · 3D 유리 커버",
-    blocks: [{ layout: "full", images: ["web-special-covers-board-1.webp"], caption: "카탈로그: 모든 커버가 하나의 언어로." }, { layout: "full", images: ["web-special-covers-board-2.webp"], caption: "커버 15개: 유리, 청록빛, 이야기마다 하나의 오브젝트." }],
+    blocks: [{ layout: "full", images: ["web-special-covers-board-1.webp"], caption: "이후: 하나의 언어로 정리된 커버. 이전: 2020–2022년, 제각각인 스타일." }, { layout: "full", images: ["web-special-covers-board-2.webp"], caption: "sber.pro에 공개된 카탈로그." }],
     details: [],
     gallery: ['web-special-covers-board-1.webp', 'web-special-covers-board-2.webp'],
     link: 'https://sber.pro/special/',
@@ -797,6 +812,21 @@ const caseStudiesKo = {
       ['01 / 과제', '여러 주제, 하나의 미디어.', '성장 시나리오, GigaChat 프롬프트 라이브러리, 인간과 AI의 상호작용, 새로운 AI 직무, 신뢰 구축 도구가 각자의 페이지를 필요로 했습니다.'],
       ['02 / 접근', '하나의 시스템, 각자의 키 비주얼.', '모든 페이지와 키 비주얼을 같은 유리와 빛의 언어로 디자인해 서로 다른 포맷도 SberPro로 읽히게 했습니다.'],
       ['03 / 결과', '공개된 스페셜 프로젝트 5종.', '데이터 스토리, 인터랙티브 도구와 테스트가 sber.pro에 공개되어 있습니다.']
+    ]
+  },
+  'tsifra-sites': {
+    eyebrow: 'SBERPRO × KOD DUROVA / 팟캐스트 웹',
+    intro: '영상 팟캐스트 Tsifra v dele의 두 시즌 사이트: 에피소드, 스피커, 미신과 사례, 그리고 모든 에피소드에서 SberPro 아티클로 이어지는 흐름.',
+    role: '웹 디자인 · 시리즈 그래픽 · 사이트 구조',
+    output: '시즌 사이트 2종 · 에피소드 페이지 · 스피커 카드 · 아티클 커버',
+    blocks: [{ layout: "full", images: ["web-tsifra-sites-board-1.webp"], caption: "두 시즌, 하나의 시스템: 시즌 1은 밝은 그린 스튜디오, 시즌 2는 더 깊은 유리." }, { layout: "full", images: ["web-tsifra-sites-board-2.webp"], caption: "시즌 2: 토론 에피소드, 미신과 사례, 상담 신청 폼." }, { layout: "full", images: ["web-tsifra-sites-board-3.webp"], caption: "시즌 1: 에피소드 선택, 스피커, 영상과 GigaChat 요약." }, { layout: "full", images: ["web-tsifra-sites-board-4.webp"], caption: "모든 에피소드는 SberPro 아티클로 이어집니다(홍보와 깊이). 미신과 사례는 별도의 영상과 아티클." }],
+    details: [],
+    gallery: ['web-tsifra-sites-board-1.webp', 'web-tsifra-sites-board-2.webp', 'web-tsifra-sites-board-3.webp', 'web-tsifra-sites-board-4.webp'],
+    link: 'https://sber.pro/special/tsifra-v-dele-2-sezon/',
+    story: [
+      ['01 / 과제', '팟캐스트에는 집이 필요합니다.', '영상 시리즈의 에피소드와 스피커를 담고 시청자를 SberPro로 데려올 사이트가 필요했습니다.'],
+      ['02 / 접근', '영상, 웹, 아티클을 하나의 시스템으로.', '두 시즌 사이트와 모든 그래픽을 디자인했습니다: 에피소드·스피커 카드, 미신과 사례, 각 에피소드가 이어지는 아티클 커버.'],
+      ['03 / 결과', '두 시즌 사이트와 콘텐츠 순환.', '에피소드가 SberPro 아티클로 트래픽을 보내, 팟캐스트가 홍보이자 깊이 있는 콘텐츠로 작동합니다.']
     ]
   },
   protech: {
