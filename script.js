@@ -1229,7 +1229,7 @@ const caseStudiesKo = {
 const caseStudies = document.documentElement.lang === 'ko' ? caseStudiesKo : caseStudiesEn;
 
 function openProjectCase(card) {
-  try { if (card.dataset.case) history.replaceState(null, '', '#case-' + card.dataset.case); } catch (e) {}
+  setTimeout(() => { try { if (card.dataset.case) history.replaceState(null, '', '#' + card.dataset.case); } catch (e) {} }, 0);
   if (!casePanel || !categoriesSection) return;
   const title = (card.querySelector('h3')?.firstChild?.textContent || 'PROJECT').trim();
   const image = card.querySelector('img');
@@ -1383,7 +1383,7 @@ function openProjectCase(card) {
 
 function closeProjectCase({ restoreFocus = true } = {}) {
   if (!casePanel || !categoriesSection) return;
-  try { if (location.hash.startsWith('#case-')) history.replaceState(null, '', location.pathname); } catch (e) {}
+  try { if (location.hash.length > 1) history.replaceState(null, '', location.pathname); } catch (e) {}
   categoriesSection.classList.remove('is-case-open');
   root.classList.remove('case-open');
   casePanel.classList.remove('is-open');
@@ -1919,7 +1919,7 @@ if ('IntersectionObserver' in window && cardVideos.length && !reduceMotion) {
 // Deep links: #tsifra, #law-115, #forum ... open that case directly
 (function () {
   function go() {
-    const id = decodeURIComponent(location.hash.slice(1));
+    const id = decodeURIComponent(location.hash.slice(1)).replace(/^case-/, '');
     if (!id) return;
     const card = document.querySelector('.project-card[data-case="' + id.replace(/"/g, '') + '"]');
     if (card) openProjectCase(card);
