@@ -14,8 +14,8 @@ def main(feed_ko, nav_ko, fill):
  ('content="Visual systems, key visuals, motion and web for B2B and tech brands. Open to project work."',
   'content="B2B·테크 브랜드를 위한 비주얼 시스템, 키비주얼, 모션, 웹. 프로젝트 협업 가능."'),
  ('<title>Anna Kuzina — Art Director</title>', '<title>Anna Kuzina — 아트 디렉터</title>'),
- ('<link rel="stylesheet" href="./styles.css?v=54" />',
-  '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />\n    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />\n    <link rel="stylesheet" href="../styles.css?v=54" />'),
+ ('<link rel="stylesheet" href="./styles.css?v=55" />',
+  '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />\n    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />\n    <link rel="stylesheet" href="../styles.css?v=55" />'),
  ('<link rel="canonical" href="https://anna-design-hub.github.io/portfolio/" />', '<link rel="canonical" href="https://anna-design-hub.github.io/portfolio/ko/" />'),
  ('<meta property="og:url" content="https://anna-design-hub.github.io/portfolio/" />', '<meta property="og:url" content="https://anna-design-hub.github.io/portfolio/ko/" />'),
  ('<a href="#about">ABOUT</a>', '<a href="#about">소개</a>'),
@@ -63,7 +63,7 @@ def main(feed_ko, nav_ko, fill):
  ('<a href="#top">BACK TO TOP ↑</a>', '<a href="#top">맨 위로 ↑</a>'),
  ('aria-label="Close project details">CLOSE ×</button>', 'aria-label="닫기">닫기 ×</button>'),
  ('VIEW PROJECT ↗</a>', '프로젝트 보기 ↗</a>'),
- ('<script src="./script.js?v=54"></script>', '<script src="../script.js?v=54"></script>'),
+ ('<script src="./script.js?v=55"></script>', '<script src="../script.js?v=55"></script>'),
 ]
   T += [
    ('decoding="async" alt="Tsifra v dele studio shoot" />', 'decoding="async" alt="Tsifra v dele 스튜디오 촬영" />'),
@@ -74,7 +74,7 @@ def main(feed_ko, nav_ko, fill):
    ('decoding="async" alt="SberBusiness Forums 2023" />', 'decoding="async" alt="SberBusiness 포럼 2023" />'),
    ('decoding="async" alt="SberPro Tech 2026 key visual" />', 'decoding="async" alt="SberPro Tech 2026 키 비주얼" />'),
    ('decoding="async" alt="AI for Sustainable Development site" />', 'decoding="async" alt="지속가능한 발전을 위한 AI 사이트" />'),
-   ('decoding="async" alt="SberBusiness Credit Card film" />', 'decoding="async" alt="SberBusiness 신용카드 영상" />'),
+   ('decoding="async" alt="Executive presentation system" />', 'decoding="async" alt="경영진 프레젠테이션 시스템" />'),
    ('aria-label="Open Tsifra v dele studio shoot"', 'aria-label="Tsifra v dele 스튜디오 촬영 열기"'),
    ('aria-label="Open The CDTO Role research website"', 'aria-label="CDTO 역할 리서치 웹사이트 열기"'),
    ('aria-label="Open SberBusiness Spasibo film"', 'aria-label="SberBusiness Spasibo 영상 열기"'),
@@ -83,7 +83,7 @@ def main(feed_ko, nav_ko, fill):
    ('aria-label="Open SberBusiness Forums 2023"', 'aria-label="SberBusiness 포럼 2023 열기"'),
    ('aria-label="Open SberPro Tech 2026 key visual"', 'aria-label="SberPro Tech 2026 키 비주얼 열기"'),
    ('aria-label="Open AI for Sustainable Development site"', 'aria-label="지속가능한 발전을 위한 AI 사이트 열기"'),
-   ('aria-label="Open SberBusiness Credit Card film"', 'aria-label="SberBusiness 신용카드 영상 열기"'),
+   ('aria-label="Open Executive presentation system"', 'aria-label="경영진 프레젠테이션 시스템 열기"'),
   ]
   T += [
    ('<a href="#category-korea" data-category="korea">KOREA / SELF-INITIATED</a>', '<a href="#category-korea" data-category="korea">KOREA / 자체 프로젝트</a>'),
