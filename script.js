@@ -219,7 +219,7 @@ const caseStudiesEn = {
     story: [
       ['01 / BRIEF', 'One page for the whole conference.', 'The online conference needed a single page for registration, the livestream, the programme and the speakers.'],
       ['02 / APPROACH', 'A key visual first, then the system.', 'I made the key visual, a line of light through the dark, and carried it into the livestream player, the focus-track cards and the speaker cards.'],
-      ['03 / OUTPUT', 'A launched event site.', 'Desktop and mobile layouts, the player screen and the programme in one visual language.']
+      ['03 / OUTPUT', 'A launched event site.', 'Desktop and mobile layouts, the player screen and the programme in one visual language. About 7,000 people watched the livestream.']
     ]
   },
   cdto: {
@@ -631,7 +631,7 @@ const caseStudiesKo = {
     story: [
       ['01 / 과제', '콘퍼런스 전체를 한 페이지에.', '온라인 콘퍼런스의 등록, 생중계, 프로그램, 연사를 한 페이지에 담아야 했습니다.'],
       ['02 / 접근', '키 비주얼부터, 그다음 시스템.', '어둠을 가르는 빛의 선을 키 비주얼로 만들고, 생중계 플레이어와 주제 카드, 연사 카드까지 같은 언어로 확장했습니다.'],
-      ['03 / 결과', '공개된 행사 웹사이트.', '데스크톱·모바일 레이아웃, 플레이어 화면, 프로그램을 하나의 비주얼 언어로 완성했습니다.']
+      ['03 / 결과', '공개된 행사 웹사이트.', '데스크톱·모바일 레이아웃, 플레이어 화면, 프로그램을 하나의 비주얼 언어로 완성했습니다. 생중계 시청자는 약 7,000명이었습니다.']
     ]
   },
   cdto: {
@@ -1038,7 +1038,11 @@ function openProjectCase(card) {
   casePanelOutput.textContent = data.output;
   const cardVideo = card.querySelector('video');
   casePanelVisual?.querySelector('video')?.remove();
-  if (cardVideo) {
+  const ownWorkOnly = !!(data.blocks && data.blocks.length);
+  if (casePanelVisual) casePanelVisual.style.display = ownWorkOnly ? 'none' : '';
+  if (ownWorkOnly) {
+    casePanelImage.hidden = true;
+  } else if (cardVideo) {
     const panelVideo = document.createElement('video');
     Object.assign(panelVideo, { src: cardVideo.currentSrc || cardVideo.src, poster: cardVideo.poster || cardVideo.dataset.poster, muted: true, loop: true, autoplay: true, playsInline: true });
     casePanelImage.hidden = true;
