@@ -362,7 +362,7 @@ const caseStudiesEn = {
     intro: 'A content system that turns many video formats into one set of production principles, templates and references.',
     role: 'Art direction · Visual system design · Interactive guide · Team and partner leadership',
     output: '2023 · Approx. 6 months · Production system · Reusable assets · Filming, graphics and sound standards',
-    blocks: [{ layout: "full", images: ["g-video-04.webp"], caption: "Guide cover: one entry point for every video format." }, { layout: "full", images: ["g-video-03.webp"], caption: "Product video standard: close-ups, wide shots, benefits and calls to action defined in advance." }, { layout: "full", images: ["g-video-01.webp"], caption: "System map: formats, graphics, sound and reusable assets in one browsable file." }, { layout: "full", images: ["g-video-02.webp"], caption: "Design layer: titles, packshots and logo animations ready to reuse." }],
+    blocks: [{ layout: "full", images: ["video-system-board.webp"], caption: "The system on one board: cover, system map, product video standard and design layer." }],
     gallery: ['video-system.webp', 'g-video-04.webp', 'g-video-01.webp', 'g-video-03.webp', 'g-video-02.webp'],
     galleryGrid: true,
     story: [
@@ -376,7 +376,7 @@ const caseStudiesEn = {
     intro: 'A reusable visual system for consistent Telegram content production.',
     role: 'Visual system design · Art direction · Documentation',
     output: 'Banner layouts · 3D object rules · Color, material and lighting principles',
-    blocks: [{ layout: "full", images: ["d-telegram-guide-1.webp"], caption: "Main object: glass, metal and light define the channel’s look." }, { layout: "half", images: ["d-telegram-guide-2.webp", "d-telegram-guide-6.webp"], caption: "Dark and light scenes with exact material ratios, so any maker can repeat them." }, { layout: "half", images: ["d-telegram-guide-3.webp", "d-telegram-guide-4.webp"], caption: "Posts built from the system: photo, 3D and type in one frame." }, { layout: "full", images: ["g-tg-03.webp"], caption: "Applications: banners and covers for different topics, one recognizable style." }],
+    blocks: [{ layout: "full", images: ["telegram-guide-board.webp"], caption: "Main object, dark and light scenes with exact material ratios, posts and applications." }],
     details: ['d-telegram-guide-1.webp', 'd-telegram-guide-2.webp', 'd-telegram-guide-3.webp', 'd-telegram-guide-4.webp', 'd-telegram-guide-5.webp', 'd-telegram-guide-6.webp'],
     gallery: ['guide-telegram.webp', 'g-tg-01.webp', 'g-tg-02.webp', 'g-tg-03.webp'],
     story: [
@@ -390,7 +390,7 @@ const caseStudiesEn = {
     intro: 'A guide that lets internal teams and external partners generate business imagery with AI to one shared standard.',
     role: 'AI visual direction · Prompt system design · Image curation',
     output: 'Prompt structure · People, space, action and angle variations · Selection criteria',
-    blocks: [{ layout: "full", images: ["g-ai-03.webp"], caption: "Result: a business scene generated to the guide’s rules for light, people and space." }, { layout: "full", images: ["g-ai-04.webp"], caption: "Same rules, different scene: consistency across makers." }, { layout: "full", images: ["g-ai-01.webp"], caption: "Prompt structure: the guide explains each part of the prompt and why it is there." }, { layout: "full", images: ["g-ai-02.webp"], caption: "Variations: settings, actions and camera angles to choose from." }],
+    blocks: [{ layout: "full", images: ["ai-photo-guide-board.webp"], caption: "Results, the prompt structure and the variation blocks that keep every maker consistent." }],
     gallery: ['guide-ai-photo.webp', 'g-ai-01.webp', 'g-ai-03.webp', 'g-ai-04.webp', 'g-ai-02.webp'],
     story: [
       ['01 / NEED', 'Move from random prompts to repeatable results.', 'The team needed a shared way to generate business imagery across different people, spaces, actions and camera angles.'],
@@ -403,7 +403,7 @@ const caseStudiesEn = {
     intro: 'A framework for judging stock and AI imagery by light, color, people, spaces and real usage criteria.',
     role: 'Photo direction · Image curation · Documentation',
     output: 'Selection criteria · Style references · Good and bad examples',
-    blocks: [{ layout: "full", images: ["g-photo-01.webp"], caption: "Overview: light, color, people and space as the four selection criteria." }, { layout: "half", images: ["g-photo-02.webp", "g-photo-03.webp"], caption: "Sections on people and technology imagery with good and bad examples." }],
+    blocks: [{ layout: "full", images: ["photo-guide-board.webp"], caption: "Four selection criteria and good/bad examples for people and technology imagery." }],
     gallery: ['guide-photo-selection.webp', 'g-photo-01.webp', 'g-photo-02.webp', 'g-photo-03.webp'],
     galleryGrid: true,
     story: [
@@ -417,7 +417,7 @@ const caseStudiesEn = {
     intro: 'A presentation framework that helps executives and key stakeholders read strategy, research and data quickly.',
     role: 'Information architecture · Data storytelling · Presentation design',
     output: 'Reusable slide templates · Layout rules · Narrative structure',
-    blocks: [{ layout: "half", images: ["g-deck-01.webp", "g-deck-05.webp"], caption: "Strategy and metrics: one key message per slide, numbers as the hero." }, { layout: "half", images: ["g-deck-04.webp", "g-deck-07.webp"], caption: "Dark and light templates for different audiences." }, { layout: "half", images: ["g-deck-08.webp", "g-deck-10.webp"], caption: "Research and effectiveness decks: data storytelling with charts and diagrams." }, { layout: "half", images: ["g-deck-03.webp", "g-deck-06.webp"], caption: "Discussion and media slides built from the same grid." }],
+    blocks: [{ layout: "full", images: ["presentation-board.webp"], caption: "Strategy, metrics, research and media decks built on one grid, in dark and light." }],
     gallery: ['presentation-strategy.webp', 'g-deck-01.webp', 'g-deck-05.webp', 'g-deck-04.webp', 'g-deck-07.webp', 'g-deck-08.webp', 'g-deck-10.webp', 'g-deck-03.webp', 'g-deck-06.webp'],
     galleryGrid: true,
     story: [
@@ -474,8 +474,8 @@ const caseStudiesEn = {
     intro: 'A branded motion project for Sber Business Spasibo.',
     role: 'Brand-side art direction · Style references · Voice and music selection · Edit review',
     output: 'Branded promotional video · Motion direction · 9.8K views and 1,000+ appreciations on Behance',
-    blocks: [],
-    gallery: [],
+    blocks: [{ layout: "full", images: ["spasibo-board-1.webp"], caption: "Style references with the studio and the final key frame: I steered the look from references to glass and teal light." }, { layout: "full", images: ["spasibo-board-2.webp"], caption: "Key frames, vertical cuts and data frames." }],
+    gallery: ['spasibo-board-1.webp', 'spasibo-board-2.webp'],
     link: 'https://www.behance.net/gallery/199125553/Sber-Business-Spasibo',
     story: [
       ['01 / ROLE', 'Creative direction.', 'I was responsible for the creative direction of the film.'],
@@ -879,7 +879,7 @@ const caseStudiesKo = {
     intro: '다양한 영상 포맷을 하나의 제작 원칙, 템플릿, 레퍼런스 체계로 정리한 콘텐츠 시스템입니다.',
     role: '아트 디렉션 · 비주얼 시스템 설계 · 인터랙티브 가이드 · 팀·외부 프로덕션 총괄',
     output: '2023 · 약 6개월 · 영상 제작 시스템 · 재사용 에셋 · 촬영·그래픽·사운드 기준',
-    blocks: [{ layout: "full", images: ["g-video-04.webp"], caption: "가이드 표지: 모든 영상 포맷의 하나의 입구." }, { layout: "full", images: ["g-video-03.webp"], caption: "제품 영상 기준: 클로즈업, 와이드, 혜택, 콜투액션을 미리 정의했습니다." }, { layout: "full", images: ["g-video-01.webp"], caption: "시스템 맵: 포맷, 그래픽, 사운드, 재사용 에셋을 하나의 파일에." }, { layout: "full", images: ["g-video-02.webp"], caption: "디자인 레이어: 바로 재사용할 수 있는 타이틀, 팩샷, 로고 애니메이션." }],
+    blocks: [{ layout: "full", images: ["video-system-board.webp"], caption: "하나의 보드로 본 시스템: 표지, 시스템 맵, 제품 영상 기준, 디자인 레이어." }],
     gallery: ['video-system.webp', 'g-video-04.webp', 'g-video-01.webp', 'g-video-03.webp', 'g-video-02.webp'],
     galleryGrid: true,
     story: [
@@ -893,7 +893,7 @@ const caseStudiesKo = {
     intro: '반복 제작되는 텔레그램 콘텐츠를 위한 비주얼 시스템입니다.',
     role: '비주얼 시스템 설계 · 아트 디렉션 · 문서화',
     output: '배너 레이아웃 · 3D 오브젝트 규칙 · 컬러·재질·조명 원칙',
-    blocks: [{ layout: "full", images: ["d-telegram-guide-1.webp"], caption: "메인 오브젝트: 유리, 금속, 빛이 채널의 룩을 정합니다." }, { layout: "half", images: ["d-telegram-guide-2.webp", "d-telegram-guide-6.webp"], caption: "재질 비율까지 정한 어두운 장면과 밝은 장면, 누구나 반복할 수 있도록." }, { layout: "half", images: ["d-telegram-guide-3.webp", "d-telegram-guide-4.webp"], caption: "시스템으로 만든 게시물: 사진, 3D, 타이포가 한 프레임에." }, { layout: "full", images: ["g-tg-03.webp"], caption: "적용 사례: 주제는 달라도 알아볼 수 있는 하나의 스타일." }],
+    blocks: [{ layout: "full", images: ["telegram-guide-board.webp"], caption: "메인 오브젝트, 정확한 재질 비율의 다크·라이트 씬, 포스트와 적용 사례." }],
     details: ['d-telegram-guide-1.webp', 'd-telegram-guide-2.webp', 'd-telegram-guide-3.webp', 'd-telegram-guide-4.webp', 'd-telegram-guide-5.webp', 'd-telegram-guide-6.webp'],
     gallery: ['guide-telegram.webp', 'g-tg-01.webp', 'g-tg-02.webp', 'g-tg-03.webp'],
     story: [
@@ -907,7 +907,7 @@ const caseStudiesKo = {
     intro: '내부 팀과 외부 파트너가 같은 기준으로 AI 비즈니스 이미지를 만들 수 있도록 정리한 가이드입니다.',
     role: 'AI 비주얼 디렉션 · 프롬프트 체계 설계 · 이미지 큐레이션',
     output: '프롬프트 구조 · 인물·공간·행동·앵글 기준 · 검수 원칙',
-    blocks: [{ layout: "full", images: ["g-ai-03.webp"], caption: "결과물: 빛, 인물, 공간 규칙에 맞춰 생성한 비즈니스 장면." }, { layout: "full", images: ["g-ai-04.webp"], caption: "같은 규칙, 다른 장면: 제작자가 달라도 일관성 유지." }, { layout: "full", images: ["g-ai-01.webp"], caption: "프롬프트 구조: 각 요소가 왜 필요한지 설명합니다." }, { layout: "full", images: ["g-ai-02.webp"], caption: "변형 기준: 공간, 행동, 카메라 앵글 선택지." }],
+    blocks: [{ layout: "full", images: ["ai-photo-guide-board.webp"], caption: "결과 이미지, 프롬프트 구조, 누가 만들어도 일관되게 하는 변형 블록." }],
     gallery: ['guide-ai-photo.webp', 'g-ai-01.webp', 'g-ai-03.webp', 'g-ai-04.webp', 'g-ai-02.webp'],
     story: [
       ['01 / 과제', '즉흥적인 프롬프트에서 일관된 결과로.', 'AI 이미지를 만드는 사람마다 결과물의 품질과 스타일이 달라지는 문제가 있었습니다.'],
@@ -920,7 +920,7 @@ const caseStudiesKo = {
     intro: '빛, 색감, 인물, 공간과 실제 사용 맥락으로 스톡·AI 이미지를 판단하는 에디토리얼 사진 선택 가이드입니다.',
     role: '포토 디렉션 · 이미지 큐레이션 · 문서화',
     output: '선택 기준 · 스타일 레퍼런스 · 적합·부적합 사례',
-    blocks: [{ layout: "full", images: ["g-photo-01.webp"], caption: "개요: 빛, 색, 인물, 공간 네 가지 선택 기준." }, { layout: "half", images: ["g-photo-02.webp", "g-photo-03.webp"], caption: "인물과 기술 이미지 섹션, 적합·부적합 사례와 함께." }],
+    blocks: [{ layout: "full", images: ["photo-guide-board.webp"], caption: "네 가지 선택 기준과 사람·기술 이미지의 좋은 예와 나쁜 예." }],
     gallery: ['guide-photo-selection.webp', 'g-photo-01.webp', 'g-photo-02.webp', 'g-photo-03.webp'],
     galleryGrid: true,
     story: [
@@ -934,7 +934,7 @@ const caseStudiesKo = {
     intro: '전략, 리서치, 데이터를 경영진과 주요 이해관계자가 빠르게 이해할 수 있도록 설계한 B2B 프레젠테이션 체계입니다.',
     role: '정보 구조 · 데이터 스토리텔링 · 프레젠테이션 디자인',
     output: '재사용 템플릿 · 레이아웃 규칙 · 내러티브 구조',
-    blocks: [{ layout: "half", images: ["g-deck-01.webp", "g-deck-05.webp"], caption: "전략과 지표: 슬라이드마다 하나의 메시지, 숫자가 주인공." }, { layout: "half", images: ["g-deck-04.webp", "g-deck-07.webp"], caption: "청중에 따라 고르는 어두운 템플릿과 밝은 템플릿." }, { layout: "half", images: ["g-deck-08.webp", "g-deck-10.webp"], caption: "리서치와 성과 자료: 차트와 다이어그램으로 하는 데이터 스토리텔링." }, { layout: "half", images: ["g-deck-03.webp", "g-deck-06.webp"], caption: "같은 그리드로 만든 토론·미디어 슬라이드." }],
+    blocks: [{ layout: "full", images: ["presentation-board.webp"], caption: "하나의 그리드로 만든 전략·지표·리서치·미디어 덱, 다크와 라이트." }],
     gallery: ['presentation-strategy.webp', 'g-deck-01.webp', 'g-deck-05.webp', 'g-deck-04.webp', 'g-deck-07.webp', 'g-deck-08.webp', 'g-deck-10.webp', 'g-deck-03.webp', 'g-deck-06.webp'],
     galleryGrid: true,
     story: [
@@ -991,8 +991,8 @@ const caseStudiesKo = {
     intro: 'Sber Business Spasibo를 위한 브랜드 모션 프로젝트입니다.',
     role: '브랜드 측 아트 디렉션 · 스타일 레퍼런스 · 보이스·음악 선정 · 편집 검수',
     output: '브랜드 프로모션 영상 · 모션 디렉션 · Behance 조회수 9.8K · 좋아요 1,000+',
-    blocks: [],
-    gallery: [],
+    blocks: [{ layout: "full", images: ["spasibo-board-1.webp"], caption: "스튜디오와 함께 찾은 스타일 레퍼런스와 최종 키 프레임: 레퍼런스에서 유리와 청록빛까지 룩을 이끌었습니다." }, { layout: "full", images: ["spasibo-board-2.webp"], caption: "키 프레임, 세로 버전, 데이터 프레임." }],
+    gallery: ['spasibo-board-1.webp', 'spasibo-board-2.webp'],
     link: 'https://www.behance.net/gallery/199125553/Sber-Business-Spasibo',
     story: [
       ['01 / 역할', '크리에이티브 디렉션.', '영상의 크리에이티브 디렉션을 맡았습니다.'],
