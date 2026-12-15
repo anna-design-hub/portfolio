@@ -28,9 +28,11 @@ B = {
   ('full', ['motion-feature.webp'], 'Broadcast package for the forum series: countdowns, pauses, speaker plates and product screens.', '포럼 시리즈 방송 패키지: 카운트다운, 휴식 화면, 연사 플레이트, 상품 화면.'),
  ],
  'cdto': [
-  ('full', ['web-cdto.webp'], 'First screen: the study title set over an AI-generated glass visual.', '첫 화면: AI로 만든 유리 비주얼 위에 놓인 연구 타이틀.'),
-  ('full', ['d-cdto-1.webp'], 'Typography as the image: the headline lives inside the visual, not on top of it.', '이미지가 된 타이포: 헤드라인이 비주얼 위가 아니라 안에 있습니다.'),
-  ('full', ['d-cdto-2.webp'], 'Glass detail: light and material carry the research mood.', '유리 디테일: 빛과 재질이 연구의 분위기를 만듭니다.'),
+  ('full', ['web-cdto-hero.webp'], 'First screen and method: the study title over a custom glass visual, then the three research methods in one row.', '첫 화면과 연구 방법: 직접 만든 유리 비주얼 위의 타이틀, 그 아래 세 가지 연구 방법을 한 줄로.'),
+  ('full', ['web-cdto-numbers.webp'], 'Data as objects: age, background and experience turned into 3D infographics instead of a table.', '오브젝트가 된 데이터: 나이, 전공, 경력을 표 대신 3D 인포그래픽으로 보여 줍니다.'),
+  ('full', ['web-cdto-quotes.webp'], 'Expert quotes in a slider, and the study\'s conclusion set as one large statement.', '슬라이더로 넘기는 전문가 인용과, 큰 문장 하나로 정리한 연구 결론.'),
+  ('half', ['web-cdto-70.webp', 'web-cdto-gigachat.webp'], 'The key number set like a headline, and a GigaChat summary for readers short on time.', '헤드라인처럼 놓은 핵심 수치, 시간이 없는 독자를 위한 GigaChat 요약.'),
+  ('full', ['web-cdto-mobile.webp'], 'Mobile: the same hierarchy rebuilt for one column.', '모바일: 같은 위계를 한 열로 다시 구성했습니다.'),
  ],
  'architecture': [
   ('full', ['web-business-architecture.webp'], 'First screen: abstract strategy turned into one calm image and a clear headline.', '첫 화면: 추상적인 전략을 하나의 차분한 이미지와 명확한 헤드라인으로.'),

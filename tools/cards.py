@@ -33,9 +33,9 @@ CATEGORIES = [
             ('live', SBER + 'novie-ii-professii-kak-rukovoditelyu-upravlyat-gibridnimi-komandami/', 'landscape', 'cover-live-ai-roles.webp',
              'NEW AI ROLES &amp; HYBRID TEAMS', '새로운 AI 직무와 하이브리드 팀',
              'EDITORIAL · DATA VIZ · TEST', '에디토리얼 · 데이터 시각화 · 테스트'),
-            ('live', SBER + 'servis-bezopasnie-sdelki-sbera/', 'landscape', 'cover-live-safe-deals.webp',
-             'SBER SAFE DEALS', 'Sber 안전 거래 서비스',
-             'PRODUCT STORY · FINTECH', '제품 스토리 · 핀테크'),
+            ('case', 'tsifra#8', 'landscape', 'tsifra-site-s2.webp',
+             'TSIFRA V DELE · SEASON SITES', 'TSIFRA V DELE · 시즌 웹사이트',
+             'LANDING · EPISODE PAGES · WEB', '랜딩 · 에피소드 페이지 · 웹'),
             ('live', SBER + 'konstruktor-doveriya/', 'landscape', 'cover-live-trust.webp',
              'TRUST BUILDER', '신뢰 구축 도구',
              'INTERACTIVE STORY · WEB', '인터랙티브 스토리 · 웹'),
@@ -184,12 +184,15 @@ def build_feed(lang):
             meta = f'<div class="project-card__meta"><h3>{title}</h3><p class="project-card__tags">{tags}</p></div>'
             rs = srcset(a, img, '(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 30vw')
             pic = f'<img src="{a}{img}"{rs} alt="{title}" loading="lazy" decoding="async" />'
+            block = ''
+            if kind == 'case' and '#' in ref:
+                ref, blk = ref.split('#'); block = f' data-block="{blk}"'
             key = ref if kind == 'case' else live_key(ref)
             if key in ANIM:
                 pic = (f'<video src="{a}{ANIM[key]}" data-poster="{a}{img}" muted loop playsinline preload="none" '
                        f'aria-label="{title}"></video>')
             if kind == 'case':
-                out.append(f'            <div class="project-card project-card--{shape}" data-case="{key}" tabindex="0" style="--card-index: {i}">{meta}{pic}</div>')
+                out.append(f'            <div class="project-card project-card--{shape}" data-case="{key}"{block} tabindex="0" style="--card-index: {i}">{meta}{pic}</div>')
             else:
                 live = '<span class="project-card__live">LIVE</span>'
                 out.append(f'            <div class="project-card project-card--{shape} project-card--live" data-case="{key}" tabindex="0" style="--card-index: {i}">{meta.replace("</p></div>", live + "</p></div>", 1)}{pic}</div>')
@@ -214,7 +217,7 @@ SECTION_ORDER = ['category-art', 'category-digital', 'category-brand', 'category
 CARD_ORDER = {
     'category-art': ['tsifra', 'law-115', 'forum', 'spasibo', 'treasury', 'credit-card', 'mortgage'],
     'category-digital': ['cdto', 'architecture', 'biblioteka-promptov', 'succession', 'stsenarii-rosta',
-                         'novie-ii-professii', 'vzaimodeistvie-cheloveka', 'sberprotech-2026', 'bezopasnie-sdelki',
+                         'novie-ii-professii', 'vzaimodeistvie-cheloveka', 'sberprotech-2026', 'tsifra#8',
                          'konstruktor-doveriya', 'ustoichivogo-razvitiya'],
     'category-brand': ['video-system', 'telegram-guide', 'ai-photo-guide', 'presentation', 'photo-guide'],
     'category-korea': ['korea-ai-photo', 'concept-product', 'anu-day1'],
