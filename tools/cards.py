@@ -228,8 +228,8 @@ def nav_links(lang):
 SECTION_ORDER = ['category-art', 'category-digital', 'category-brand', 'category-korea']
 CARD_ORDER = {
     'category-art': ['tsifra', 'law-115', 'forum', 'spasibo', 'treasury', 'credit-card', 'mortgage'],
-    'category-digital': ['cdto', 'protech', 'genai', 'special-covers', 'sustainability', 'zaimi-slot', 'architecture',
-                         'succession', 'algorithms', 'biblioteka-promptov', 'stsenarii-rosta',
+    'category-digital': ['sustainability', 'protech', 'zaimi-slot', 'cdto', 'genai', 'special-covers', 'algorithms',
+                         'architecture', 'succession', 'biblioteka-promptov', 'stsenarii-rosta',
                          'novie-ii-professii', 'vzaimodeistvie-cheloveka', 'tsifra#8', 'konstruktor-doveriya'],
     'category-brand': ['video-system', 'telegram-guide', 'ai-photo-guide', 'presentation', 'photo-guide'],
     'category-korea': ['korea-ai-photo', 'concept-product', 'anu-day1'],
