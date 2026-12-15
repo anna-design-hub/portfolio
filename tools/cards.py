@@ -104,7 +104,7 @@ CATEGORIES = [
 ]
 
 DESC = {
-    'category-digital': ('13 published SberPro web projects, from content structure to final interface.',
+    'category-digital': ('15+ published SberPro web projects, from content structure to final interface.',
                          'SberPro에서 공개한 웹 프로젝트. 콘텐츠 구조부터 최종 인터페이스까지.'),
     'category-brand': ('Practical guides and an executive presentation system for repeat production.',
                        '반복 제작을 위한 실무형 가이드와 경영진 프레젠테이션 시스템.'),

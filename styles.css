@@ -2017,3 +2017,11 @@ html.case-open .categories .project-index { opacity: 0; pointer-events: none; }
 .work figcaption { top: calc(100% + 8px) !important; bottom: auto !important; padding: 0 !important; background: none !important; color: #8f8f8c; font-size: 10px; letter-spacing: .14em; justify-content: flex-start !important; gap: 10px; white-space: nowrap; }
 .work figcaption span { color: #c8ff3d; }
 .work:hover figcaption { color: #f1f1ef; }
+@media (max-width: 800px) {
+  .work--01 { left: 4vw !important; right: auto !important; top: 8vh !important; width: 44vw !important; }
+  .work--02 { right: 4vw !important; left: auto !important; top: 13vh !important; width: 40vw !important; }
+  .work--05 { left: 6vw !important; right: auto !important; top: 78vh !important; width: 38vw !important; }
+  .work--06 { right: 5vw !important; left: auto !important; top: 80vh !important; width: 40vw !important; }
+  .work--03, .work--04, .work--07, .work--08, .work--09 { display: none !important; }
+  .work figcaption { display: none !important; }
+}
