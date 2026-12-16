@@ -101,8 +101,8 @@ CATEGORIES = [
 ]
 
 DESC = {
-    'category-digital': ('15+ published SberPro web projects, from content structure to final interface.',
-                         'SberPro에서 공개한 웹 프로젝트. 콘텐츠 구조부터 최종 인터페이스까지.'),
+    'category-digital': ('100+ SberPro web pages and landings, about 40 of them unique designs, from content structure to final interface.',
+                         'SberPro 웹페이지·랜딩 100개 이상, 그중 고유 디자인 약 40개. 콘텐츠 구조부터 최종 인터페이스까지.'),
     'category-brand': ('Practical guides and an executive presentation system for repeat production.',
                        '반복 제작을 위한 실무형 가이드와 경영진 프레젠테이션 시스템.'),
     'category-art': ('Events, video series and promo films I art-directed.',
