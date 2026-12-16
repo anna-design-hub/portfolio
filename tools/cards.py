@@ -118,7 +118,7 @@ KOREA_NOTE = ('ANU is my own launched product (16K followers in 4 months). The o
 COVERS = {'mortgage': 'cover-mortgage.webp', 'credit-card': 'cover-credit-card.webp', 'spasibo': 'cover-spasibo.webp', 'law-115': 'cover-law-115.webp', 'ai-photo-guide': 'cover-ai-photo-guide.webp', 'succession': 'cover-succession.webp', 'architecture': 'cover-architecture.webp', 'cdto': 'cover-cdto.webp', 'protech': 'cover-protech.webp', 'tsifra-sites': 'cover-tsifra-sites.webp', 'editorial': 'cover-live-growth.webp', 'genai': 'cover-genai.webp', 'sustainability': 'cover-sustainability.webp', 'special-covers': 'cover-special-covers.webp', 'zaimi-slot': 'cover-zaimi-slot.webp', 'algorithms': 'cover-algorithms.webp', 'photo-guide': 'cover-photo-guide.webp', 'presentation': 'cover-presentation.webp', 'forum': 'cover-forum-stage.webp', 'treasury': 'cover-treasury.webp', 'telegram-guide': 'cover-telegram-guide.webp', 'video-system': 'cover-video-system.webp'}
 
 ANIM = {'video-system': 'anim-video-system.mp4', 'photo-guide': 'anim-photo-guide.mp4', 
-        'succession': 'anim-succession.mp4', 'ai-photo-guide': 'anim-ai-photo-guide.mp4', 'protech': 'anim-protech.mp4', 'tsifra-sites': 'anim-tsifra-sites.mp4', 'spasibo': 'v-sp-g1.mp4', 'treasury': 'v-tr-s02.mp4', 'credit-card': 'v-cc-g1.mp4'}
+        'succession': 'anim-succession.mp4', 'ai-photo-guide': 'anim-ai-photo-guide.mp4', 'protech': 'anim-protech.mp4', 'tsifra-sites': 'anim-tsifra-sites.mp4', 'spasibo': 'v-sp-g1.mp4', 'treasury': 'v-tr-s02-hd.mp4', 'credit-card': 'v-cc-g1.mp4'}
 
 LIVE_KEYS = {'stsenarii-rosta': 'live-growth', 'biblioteka-promptov': 'live-prompts', 'sberprotech-2026': 'live-tech2026',
              'vzaimodeistvie-cheloveka': 'live-human-ai', 'novie-ii-professii': 'live-ai-roles',

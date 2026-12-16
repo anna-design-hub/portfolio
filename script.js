@@ -460,7 +460,7 @@ const caseStudiesEn = {
     intro: 'A promotional video for SberTreasury.',
     role: 'Creative lead · Concept, sketches and color · Led the team',
     output: 'Promotional video · Visual and motion direction · 7K+ views and 850 appreciations on Behance',
-    blocks: [{ layout: "full", images: ["v-tr-s02.mp4"], caption: "Final film, scene 02: data moving as light through glass." }, { layout: "full", images: ["treasury-process.webp"], caption: "How I led it: idea sketch, blockout and camera, product route, grey styleframes, the early purple look, glass tests and the final teal system." }, { layout: "half", images: ["v-tr-early.mp4", "v-tr-s07.mp4"], caption: "Before and after: the studio’s first look, and the glass test that set the direction." }, { layout: "third", images: ["v-tr-g1.mp4", "v-tr-g2.mp4", "v-tr-g3.mp4"], caption: "Final motion: the city of data, the interface scene and the logo reveal." }, { layout: "full", images: ["treasury-board-2.webp"], caption: "Final frames and the film’s world on the product page." }],
+    blocks: [{ layout: "full", images: ["v-tr-s02-hd.mp4"], caption: "Final film, scene 02: data moving as light through glass." }, { layout: "full", images: ["treasury-process.webp"], caption: "How I led it: idea sketch, blockout and camera, product route, grey styleframes, the early purple look, glass tests and the final teal system." }, { layout: "half", images: ["v-tr-early.mp4", "v-tr-s07.mp4"], caption: "Before and after: the studio’s first look, and the glass test that set the direction." }, { layout: "third", images: ["v-tr-g1.mp4", "v-tr-g2.mp4", "v-tr-g3.mp4"], caption: "Final motion: the city of data, the interface scene and the logo reveal." }, { layout: "full", images: ["treasury-board-2.webp"], caption: "Final frames and the film’s world on the product page." }],
     gallery: ['treasury-process.webp', 'treasury-board-2.webp'],
     link: 'https://www.behance.net/gallery/197925245/SberTreasury-promotional-video',
     story: [
@@ -977,7 +977,7 @@ const caseStudiesKo = {
     intro: 'SberTreasury 서비스를 위한 프로모션 영상입니다.',
     role: '크리에이티브 리드 · 콘셉트·스케치·컬러 · 팀 리드',
     output: '프로모션 영상 · 비주얼·모션 디렉션 · Behance 조회수 7K+ · 좋아요 850',
-    blocks: [{ layout: "full", images: ["v-tr-s02.mp4"], caption: "최종 영상, 씬 02: 유리를 통과하는 빛으로 움직이는 데이터." }, { layout: "full", images: ["treasury-process.webp"], caption: "진행 과정: 아이디어 스케치, 블록아웃과 카메라, 제품 동선, 그레이 스타일프레임, 초기 보라 룩, 유리 테스트, 최종 청록 시스템." }, { layout: "half", images: ["v-tr-early.mp4", "v-tr-s07.mp4"], caption: "전과 후: 스튜디오의 첫 룩, 그리고 방향을 정한 유리 테스트." }, { layout: "third", images: ["v-tr-g1.mp4", "v-tr-g2.mp4", "v-tr-g3.mp4"], caption: "최종 모션: 데이터 도시, 인터페이스 씬, 로고 리빌." }, { layout: "full", images: ["treasury-board-2.webp"], caption: "최종 프레임과 제품 페이지 적용." }],
+    blocks: [{ layout: "full", images: ["v-tr-s02-hd.mp4"], caption: "최종 영상, 씬 02: 유리를 통과하는 빛으로 움직이는 데이터." }, { layout: "full", images: ["treasury-process.webp"], caption: "진행 과정: 아이디어 스케치, 블록아웃과 카메라, 제품 동선, 그레이 스타일프레임, 초기 보라 룩, 유리 테스트, 최종 청록 시스템." }, { layout: "half", images: ["v-tr-early.mp4", "v-tr-s07.mp4"], caption: "전과 후: 스튜디오의 첫 룩, 그리고 방향을 정한 유리 테스트." }, { layout: "third", images: ["v-tr-g1.mp4", "v-tr-g2.mp4", "v-tr-g3.mp4"], caption: "최종 모션: 데이터 도시, 인터페이스 씬, 로고 리빌." }, { layout: "full", images: ["treasury-board-2.webp"], caption: "최종 프레임과 제품 페이지 적용." }],
     gallery: ['treasury-process.webp', 'treasury-board-2.webp'],
     link: 'https://www.behance.net/gallery/197925245/SberTreasury-promotional-video',
     story: [
