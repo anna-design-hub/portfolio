@@ -2041,3 +2041,6 @@ html.case-open .categories .project-index { opacity: 0; pointer-events: none; }
 .project-index__nav a::after { font-size: 13px !important; letter-spacing: .02em !important; text-transform: none; }
 .project-index__count, .project-index .project-card__title, .project-index small { font-size: 12px !important; }
 .category-panel .project-feature { aspect-ratio: 16 / 5.5 !important; }
+
+html[lang="ko"] .index__lead { max-width: 46ch; }
+html[lang="ko"] #page-title { line-height: 1.12; letter-spacing: -0.01em; }

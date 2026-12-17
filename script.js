@@ -138,7 +138,7 @@ soundButton.addEventListener('click', async () => {
   soundOn = !soundOn;
   soundButton.setAttribute('aria-pressed', String(soundOn));
   soundButton.setAttribute('aria-label', soundOn ? 'Disable sound design' : 'Enable sound design');
-  soundLabel.textContent = soundOn ? 'SOUND ON' : 'SOUND OFF';
+  soundLabel.textContent = document.documentElement.lang === 'ko' ? (soundOn ? '사운드 켜짐' : '사운드 꺼짐') : (soundOn ? 'SOUND ON' : 'SOUND OFF');
   if (soundOn) {
     const started = await startSound(false);
     if (started) {

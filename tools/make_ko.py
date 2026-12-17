@@ -14,8 +14,8 @@ def main(feed_ko, nav_ko, fill):
  ('content="Visual systems, key visuals, motion and web for B2B and tech brands. Open to project work."',
   'content="B2B·테크 브랜드를 위한 비주얼 시스템, 키비주얼, 모션, 웹. 프로젝트 협업 가능."'),
  ('<title>Anna Kuzina — Art Director</title>', '<title>Anna Kuzina — 아트 디렉터</title>'),
- ('<link rel="stylesheet" href="./styles.css?v=60" />',
-  '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />\n    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />\n    <link rel="stylesheet" href="../styles.css?v=60" />'),
+ ('<link rel="stylesheet" href="./styles.css?v=61" />',
+  '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />\n    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />\n    <link rel="stylesheet" href="../styles.css?v=61" />'),
  ('<link rel="canonical" href="https://anna-design-hub.github.io/portfolio/" />', '<link rel="canonical" href="https://anna-design-hub.github.io/portfolio/ko/" />'),
  ('<meta property="og:url" content="https://anna-design-hub.github.io/portfolio/" />', '<meta property="og:url" content="https://anna-design-hub.github.io/portfolio/ko/" />'),
  ('<a href="#about">ABOUT</a>', '<a href="#about">소개</a>'),
@@ -64,7 +64,7 @@ def main(feed_ko, nav_ko, fill):
  ('<a href="#top">BACK TO TOP ↑</a>', '<a href="#top">맨 위로 ↑</a>'),
  ('aria-label="Close project details">CLOSE ×</button>', 'aria-label="닫기">닫기 ×</button>'),
  ('VIEW PROJECT ↗</a>', '프로젝트 보기 ↗</a>'),
- ('<script src="./script.js?v=60"></script>', '<script src="../script.js?v=60"></script>'),
+ ('<script src="./script.js?v=61"></script>', '<script src="../script.js?v=61"></script>'),
 ]
   T += [
    ('decoding="async" alt="Tsifra v dele studio shoot" />', 'decoding="async" alt="Tsifra v dele 스튜디오 촬영" />'),
@@ -87,7 +87,24 @@ def main(feed_ko, nav_ko, fill):
    ('aria-label="Open Executive presentation system"', 'aria-label="경영진 프레젠테이션 시스템 열기"'),
   ]
   T += [
-   ('<a href="#category-korea" data-category="korea">KOREA / SELF-INITIATED</a>', '<a href="#category-korea" data-category="korea">KOREA / 자체 프로젝트</a>'),
+   ('<a href="#category-korea" data-category="korea">KOREA / SELF-INITIATED</a>', '<a href="#category-korea" data-category="korea">한국 · 자체 프로젝트</a>'),
+   ('<a href="#category-art" data-category="art">ART DIRECTION &amp; MOTION</a>', '<a href="#category-art" data-category="art">아트 디렉션 · 모션</a>'),
+   ('<a href="#category-digital" data-category="digital">DIGITAL / WEB</a>', '<a href="#category-digital" data-category="digital">디지털 · 웹</a>'),
+   ('<a href="#category-brand" data-category="brand">BRAND SYSTEMS</a>', '<a href="#category-brand" data-category="brand">브랜드 시스템</a>'),
+   ('<h1 id="page-title">SELECTED<br />VISUAL WORK</h1>', '<h1 id="page-title">선별한<br />비주얼 작업</h1>'),
+   ('<span class="page-loader__label">ANNA KUZINA / SELECTED WORK</span>', '<span class="page-loader__label">안나 쿠지나 / 주요 작업</span>'),
+   ('<p class="mark">ANNA KUZINA · ART DIRECTOR · KOREA</p>', '<p class="mark">안나 쿠지나 · 아트 디렉터 · 한국</p>'),
+   ('rel="noreferrer">BEHANCE</a>', 'rel="noreferrer">비핸스</a>'),
+   ('<span class="sound__label">SOUND ON</span>', '<span class="sound__label">사운드 켜짐</span>'),
+   ('<figcaption><span>01</span>TSIFRA V DELE / STUDIO</figcaption>', '<figcaption><span>01</span>TSIFRA V DELE / 스튜디오</figcaption>'),
+   ('<figcaption><span>02</span>CDTO / RESEARCH WEB</figcaption>', '<figcaption><span>02</span>CDTO / 리서치 웹</figcaption>'),
+   ('<figcaption><span>03</span>SPASIBO / 3D FILM</figcaption>', '<figcaption><span>03</span>SPASIBO / 3D 영상</figcaption>'),
+   ('<figcaption><span>04</span>VIDEO / SYSTEM</figcaption>', '<figcaption><span>04</span>영상 / 제작 시스템</figcaption>'),
+   ('<figcaption><span>05</span>GENERATIONS / EDITORIAL</figcaption>', '<figcaption><span>05</span>세대 / 에디토리얼</figcaption>'),
+   ('<figcaption><span>06</span>FORUM / EVENT</figcaption>', '<figcaption><span>06</span>포럼 / 행사</figcaption>'),
+   ('<figcaption><span>07</span>SBERPRO TECH / KEY VISUAL</figcaption>', '<figcaption><span>07</span>SBERPRO TECH / 키 비주얼</figcaption>'),
+   ('<figcaption><span>08</span>SUSTAINABILITY / 3D WEB</figcaption>', '<figcaption><span>08</span>지속가능성 / 3D 웹</figcaption>'),
+   ('<figcaption><span>09</span>PRESENTATIONS / SYSTEM</figcaption>', '<figcaption><span>09</span>프레젠테이션 / 시스템</figcaption>'),
   ]
   for a, b in T:
     n = s.count(a)
