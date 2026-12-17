@@ -2044,3 +2044,6 @@ html.case-open .categories .project-index { opacity: 0; pointer-events: none; }
 
 html[lang="ko"] .index__lead { max-width: 46ch; }
 html[lang="ko"] #page-title { line-height: 1.12; letter-spacing: -0.01em; }
+/* v62: first screen — only pictures; caption appears inside the card on hover */
+.work figcaption { top: auto !important; bottom: 0 !important; left: 0; right: 0; padding: 26px 14px 12px !important; background: linear-gradient(transparent, rgba(0,0,0,.75)) !important; color: #f1f1ef !important; border-radius: 0 0 10px 10px; justify-content: space-between !important; font-size: 11px; opacity: 0 !important; transform: translateY(6px) !important; transition: opacity .35s ease, transform .35s ease; pointer-events: none; }
+.work:hover figcaption, .work:focus-visible figcaption { opacity: 1 !important; transform: none !important; }
