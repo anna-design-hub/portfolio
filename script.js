@@ -196,20 +196,6 @@ categoryWorks.forEach((work, index) => {
 });
 
 const caseStudiesEn = {
-  handoff: {
-    eyebrow: 'SELF-INITIATED / INDEPENDENT CONCEPT',
-    intro: 'A concept campaign for a Korean customer support webinar: when should AI hand the conversation to a person? The brand, date and event are fictional.',
-    role: 'Visual concept · Copy and layout · AI-assisted imagery',
-    output: 'Webinar landing page · Mobile signup screen · Display ad · Feed ad',
-    blocks: [{ layout: 'full', images: ['handoff-landing.webp'], caption: 'Webinar landing page, 1440 × 720. Two glass speech bubbles mark the moment of the handoff: violet is AI, orange is the person.' }, { layout: 'half', images: ['handoff-mobile.webp', 'handoff-feed.webp'], caption: 'Mobile signup screen, 390 × 700, and feed ad, 1080 × 1350. The question leads, the signup button follows.' }, { layout: 'full', images: ['handoff-display.webp'], caption: 'Display ad, 1200 × 628: the same image with a shorter headline and a different crop.' }],
-    details: [],
-    gallery: [],
-    story: [
-      ['01 / IDEA', 'Show the handoff itself.', 'Show the moment an AI assistant passes a customer to a person, in one image that works across every format.'],
-      ['02 / APPROACH', 'Two bubbles, two materials.', 'Two overlapping speech bubbles with different textures stand for AI and the agent. Every format uses the same scene.'],
-      ['03 / OUTPUT', 'One question, four screens.', 'The mobile screen leads with the question. Feed and display ads reuse the image in other proportions, so the campaign is recognizable at a glance.']
-    ]
-  },
   architecture: {
     eyebrow: 'SBERPRO / DIGITAL WEB',
     intro: 'A SberPro long read on how modeling and AI are changing strategic planning.',
@@ -727,20 +713,6 @@ const caseStudiesEn = {
 };
 
 const caseStudiesKo = {
-  handoff: {
-    eyebrow: '자체 프로젝트 / 독립 콘셉트',
-    intro: '‘AI 상담, 언제 사람에게 넘겨야 할까?’를 주제로 한 고객 상담 웨비나 캠페인 콘셉트입니다. 브랜드와 행사, 일정은 모두 가상입니다.',
-    role: '비주얼 콘셉트 · 카피 및 레이아웃 · 생성형 AI 이미지 활용',
-    output: '웨비나 랜딩페이지 · 모바일 신청 화면 · 디스플레이 배너 · 피드 광고',
-    blocks: [{ layout: 'full', images: ['handoff-landing.webp'], caption: '웨비나 랜딩페이지, 1440 × 720. 유리 질감의 말풍선 두 개로 상담이 넘어가는 순간을 표현했습니다. 보라색은 AI, 주황색은 상담사입니다.' }, { layout: 'half', images: ['handoff-mobile.webp', 'handoff-feed.webp'], caption: '모바일 신청 화면 390 × 700, 피드 광고 1080 × 1350. 질문을 먼저 읽고 바로 신청할 수 있게 했습니다.' }, { layout: 'full', images: ['handoff-display.webp'], caption: '디스플레이 배너, 1200 × 628. 같은 이미지에 더 짧은 헤드라인과 다른 크롭을 적용했습니다.' }],
-    details: [],
-    gallery: [],
-    story: [
-      ['01 / 아이디어', '대화가 넘어가는 순간.', 'AI가 고객을 상담사에게 넘기는 순간을, 모든 매체에서 통하는 하나의 이미지로 보여주고자 했습니다.'],
-      ['02 / 접근', '말풍선 두 개, 두 가지 질감.', '서로 다른 질감의 말풍선이 살짝 겹치는 장면으로 AI와 상담사를 표현하고, 모든 매체에 같은 장면을 사용했습니다.'],
-      ['03 / 결과', '한 가지 질문, 네 가지 화면.', '모바일은 질문이 먼저 보이고, 피드와 배너는 같은 소재를 다른 비율로 배치해 짧게 봐도 같은 캠페인으로 읽힙니다.']
-    ]
-  },
   architecture: {
     eyebrow: 'SBERPRO / DIGITAL WEB',
     intro: '모델링과 AI가 전략 기획을 어떻게 바꾸는지 다룬 SberPro 롱리드입니다.',
@@ -1284,7 +1256,6 @@ const caseScale = document.documentElement.lang === 'ko' ? {
   "anu-day1": "판매 중인 자체 제품. 4개월 만에 팔로워 1.6만 명.",
   "korea-ai-photo": "클라이언트 의뢰가 아닌 자체 콘셉트.",
   "concept-product": "클라이언트 의뢰가 아닌 자체 콘셉트. 프레임 12장.",
-  "handoff": "클라이언트 의뢰가 아닌 독립 콘셉트. 네 가지 포맷, 하나의 캠페인."
 } : {
   "cdto": "Live research site, desktop and mobile. One of 100+ SberPro pages and landings, about 40 of them original designs.",
   "protech": "Live event site, desktop and mobile. The conference itself drew about 7,000 livestream viewers.",
@@ -1309,7 +1280,6 @@ const caseScale = document.documentElement.lang === 'ko' ? {
   "anu-day1": "My own product, on sale. 16K followers in 4 months.",
   "korea-ai-photo": "Self-initiated concept, not client work.",
   "concept-product": "Self-initiated concept, not client work. 12 frames.",
-  "handoff": "Independent concept, not client work. Four formats, one campaign."
 };
 // Task line for cases whose story does not start with the brief
 const caseTask = document.documentElement.lang === 'ko' ? {
