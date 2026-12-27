@@ -2048,3 +2048,112 @@ html[lang="ko"] .index__lead { max-width: 46ch; }
 .work img { box-shadow: none !important; border-radius: 0 !important; }
 .work figcaption { top: auto !important; bottom: 0 !important; left: 0; right: 0; padding: 30px 14px 11px !important; background: linear-gradient(transparent, rgba(0,0,0,.7)) !important; color: #f1f1ef !important; justify-content: flex-start !important; gap: 10px; font-size: 10px; letter-spacing: .1em; opacity: 0 !important; transform: translateY(6px) !important; transition: opacity .35s ease, transform .35s ease; pointer-events: none; }
 .work:hover figcaption, .work:focus-visible figcaption { opacity: 1 !important; transform: none !important; }
+
+/* v64 · first screen: what I do and how to order it */
+.index { width: min(40vw, 620px); }
+.index h1 { margin: 0 0 20px; line-height: .9; }
+.index__offer {
+  margin: 0 auto 20px;
+  max-width: none;
+  color: var(--white);
+  font-size: clamp(16px, 1.35vw, 21px);
+  font-weight: 500;
+  letter-spacing: -.01em;
+  line-height: 1.32;
+  text-wrap: balance;
+}
+.index .index__cta { margin: 0 0 30px; }
+.index nav { gap: 2px; margin-bottom: 0; }
+.index nav a { font-size: clamp(11px, .86vw, 14px); color: #a9a9a6; }
+.index__lead { text-wrap: balance; }
+html[lang="ko"] .index h1 { font-size: clamp(32px, 3.45vw, 58px); line-height: 1.14; letter-spacing: -.045em; word-break: keep-all; }
+html[lang="ko"] .index__offer { word-break: keep-all; letter-spacing: -.02em; }
+
+/* the three commercial directions are in colour from the start */
+.work.is-key img { filter: grayscale(0) saturate(.95) contrast(1.02) brightness(.86); }
+.project-grid--key .project-card img,
+.project-grid--key .project-card video { filter: grayscale(0) saturate(.96) contrast(1.02) brightness(.92); }
+
+.project-grid.project-grid--key { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; columns: auto; }
+.project-grid--key .project-card { margin: 0; }
+.project-grid--key .project-card img,
+.project-grid--key .project-card video { width: 100%; height: auto; min-height: 0; aspect-ratio: 16 / 9; object-fit: cover; }
+.project-grid--key .project-card h3 { font-size: clamp(17px, 1.35vw, 21px); }
+.project-grid--key .project-card .project-card__tags { color: #b4b4b0; line-height: 1.5; }
+
+/* open case: task, role, what I made, result */
+.case-panel__meta { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.case-panel__meta div { padding: 18px 16px 20px; }
+.case-panel__meta dt { font-size: 10px; letter-spacing: .1em; }
+.case-panel__meta dd { font-size: 14px; line-height: 1.5; letter-spacing: 0; color: #dededb; word-break: keep-all; overflow-wrap: break-word; }
+.case-panel__story section[hidden] { display: none; }
+.case-panel__story.is-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.case-panel__bar > span { margin-right: auto; }
+.case-panel__ask {
+  margin-right: 26px;
+  padding: 10px 0;
+  color: var(--white);
+  font-size: 11px;
+  letter-spacing: .08em;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.case-panel__ask:hover, .case-panel__ask:focus-visible { color: var(--lime); }
+.case-panel__contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 24px;
+  margin: 72px 0 24px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+.case-panel__scroll .case-panel__contact > p { flex: 1 1 100%; margin: 0; color: var(--white); font-size: clamp(24px, 2.4vw, 36px) !important; font-weight: 500; letter-spacing: -.035em; line-height: 1.1; word-break: keep-all; }
+.case-panel__mail { color: #b4b4b0; font-size: 14px; text-underline-offset: 4px; }
+.case-panel__mail:hover { color: var(--lime); }
+.case-panel a:focus-visible, .case-panel__contact a:focus-visible, .index a:focus-visible, .sound:focus-visible, .lang a:focus-visible { outline: 1px solid var(--lime); outline-offset: 4px; }
+
+@media (max-width: 1240px) { .case-panel__meta { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 800px) {
+  .index { width: min(86vw, 520px); }
+  .index h1 { font-size: clamp(34px, 9.6vw, 62px); }
+  html[lang="ko"] .index h1 { font-size: clamp(28px, 7.9vw, 54px); }
+  .index__offer { font-size: 17px; }
+  .index nav a { font-size: 12px; padding: 4px 0; }
+}
+@media (max-width: 540px) {
+  /* tiles keep to the top and bottom, the text stays clear */
+  .stage .work--01, .stage .work--05 { display: none !important; }
+  .stage .work--07, .stage .work--09 { display: block !important; }
+  .stage .work--02 { left: 4vw !important; right: auto !important; top: 26px !important; bottom: auto !important; width: 36vw !important; }
+  .stage .work--07 { left: auto !important; right: 4vw !important; top: 36px !important; bottom: auto !important; width: 46vw !important; }
+  .stage .work--09 { left: 4vw !important; right: auto !important; top: auto !important; bottom: 18px !important; width: 46vw !important; }
+  .stage .work--06 { left: auto !important; right: 4vw !important; top: auto !important; bottom: 32px !important; width: 36vw !important; }
+  .project-grid.project-grid--key { grid-template-columns: 1fr; }
+  .case-panel__meta { grid-template-columns: 1fr; }
+  .case-panel__story.is-two { grid-template-columns: 1fr; }
+  .case-panel__bar > span { display: none; }
+  .case-panel__ask { margin-right: auto; }
+  .case-panel__contact .about__button { width: 100%; text-align: center; }
+}
+
+@media (max-width: 540px) and (max-height: 760px) {
+  .index nav { display: none; }
+  .stage .work--02, .stage .work--06 { width: 30vw !important; }
+  .stage .work--07, .stage .work--09 { width: 36vw !important; }
+}
+/* the ProTech and slides tiles step aside for the headline */
+@media (min-width: 541px) {
+  .stage .work--07 { right: 18.5vw; top: 28vh; }
+  .stage .work--09 { right: 17vw; }
+}
+@media (min-width: 541px) and (max-width: 1100px) {
+  .stage .work--04 { left: 12vw; top: 30vh; }
+  .stage .work--07 { right: 14vw; top: 20vh; }
+  .stage .work--09 { right: 12vw; top: 72vh; }
+  .index { width: 60vw; }
+  .index h1 { font-size: 46px; }
+  html[lang="ko"] .index h1 { font-size: 38px; }
+}
+.nb { white-space: nowrap; }
+html[lang="en"] .index__offer .nb, .index__lead .nb { display: block; width: fit-content; margin-inline: auto; }

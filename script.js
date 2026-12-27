@@ -23,6 +23,9 @@ const casePanelTitle = document.querySelector('#case-panel-title');
 const casePanelIntro = document.querySelector('.case-panel__intro');
 const casePanelRole = document.querySelector('[data-case-role]');
 const casePanelOutput = document.querySelector('[data-case-output]');
+const casePanelTask = document.querySelector('[data-case-task]');
+const casePanelScale = document.querySelector('[data-case-scale]');
+const caseMailLinks = [...document.querySelectorAll('[data-case-mail]')];
 const casePanelImage = document.querySelector('.case-panel__visual img');
 const casePanelVisual = document.querySelector('.case-panel__visual');
 const casePanelStory = [...document.querySelectorAll('.case-panel__story section')];
@@ -137,7 +140,7 @@ document.addEventListener('keydown', unlockDefaultSound, { capture: true });
 soundButton.addEventListener('click', async () => {
   soundOn = !soundOn;
   soundButton.setAttribute('aria-pressed', String(soundOn));
-  soundButton.setAttribute('aria-label', soundOn ? 'Disable sound design' : 'Enable sound design');
+  soundButton.setAttribute('aria-label', document.documentElement.lang === 'ko' ? (soundOn ? '사운드 끄기' : '사운드 켜기') : (soundOn ? 'Turn sound off' : 'Turn sound on'));
   soundLabel.textContent = soundOn ? 'SOUND ON' : 'SOUND OFF';
   if (soundOn) {
     const started = await startSound(false);
@@ -193,6 +196,20 @@ categoryWorks.forEach((work, index) => {
 });
 
 const caseStudiesEn = {
+  handoff: {
+    eyebrow: 'SELF-INITIATED / INDEPENDENT CONCEPT',
+    intro: 'A concept campaign for a Korean customer support webinar: when should AI hand the conversation to a person? The brand, date and event are fictional.',
+    role: 'Visual concept · Copy and layout · AI-assisted imagery',
+    output: 'Webinar landing page · Mobile signup screen · Display ad · Feed ad',
+    blocks: [{ layout: 'full', images: ['handoff-landing.webp'], caption: 'Webinar landing page, 1440 × 720. Two glass speech bubbles mark the moment of the handoff: violet is AI, orange is the person.' }, { layout: 'half', images: ['handoff-mobile.webp', 'handoff-feed.webp'], caption: 'Mobile signup screen, 390 × 700, and feed ad, 1080 × 1350. The question leads, the signup button follows.' }, { layout: 'full', images: ['handoff-display.webp'], caption: 'Display ad, 1200 × 628: the same image with a shorter headline and a different crop.' }],
+    details: [],
+    gallery: [],
+    story: [
+      ['01 / IDEA', 'Show the handoff itself.', 'Show the moment an AI assistant passes a customer to a person, in one image that works across every format.'],
+      ['02 / APPROACH', 'Two bubbles, two materials.', 'Two overlapping speech bubbles with different textures stand for AI and the agent. Every format uses the same scene.'],
+      ['03 / OUTPUT', 'One question, four screens.', 'The mobile screen leads with the question. Feed and display ads reuse the image in other proportions, so the campaign is recognizable at a glance.']
+    ]
+  },
   architecture: {
     eyebrow: 'SBERPRO / DIGITAL WEB',
     intro: 'A SberPro long read on how modeling and AI are changing strategic planning.',
@@ -256,7 +273,7 @@ const caseStudiesEn = {
     eyebrow: "SBERPRO × SBERUNIVERSITY / PODCAST",
     intro: "The site and visual identity for a leadership podcast by SberPro and SberUniversity.",
     role: "Key visual · Web design · Telegram cards",
-    output: "Season site · Episode pages · 3D glass key visuals · Social cards · AKMR 2025 winner, B2B podcasts",
+    output: "Season site · Episode pages · 3D glass key visuals · Social cards",
     blocks: [{ layout: "full", images: ["web-zaimi-slot-board-1.webp"], caption: "Hero: the glass microphone key visual." }, { layout: "full", images: ["web-zaimi-slot-board-2.webp"], caption: "Page structure: episode switcher, season story, season archive." }, { layout: "full", images: ["web-zaimi-slot-board-3.webp"], caption: "Details: key visual, 3D glass season numerals, guest card, photo collage." }],
     details: [],
     gallery: ['web-zaimi-slot-board-1.webp', 'web-zaimi-slot-board-2.webp', 'web-zaimi-slot-board-3.webp'],
@@ -324,7 +341,7 @@ const caseStudiesEn = {
     story: [
       ['01 / BRIEF', 'One page for the whole conference.', 'The online conference needed a single page for registration, the livestream, the programme and the speakers.'],
       ['02 / APPROACH', 'A key visual first, then the system.', 'I made the key visual, a line of light through the dark, and carried it into the livestream player, the focus-track cards and the speaker cards.'],
-      ['03 / OUTPUT', 'A launched event site.', 'Desktop and mobile layouts, the player screen and the programme in one visual language. About 7,000 people watched the livestream.']
+      ['03 / OUTPUT', 'A launched event site.', 'Desktop and mobile layouts, the player screen and the programme in one visual language.']
     ]
   },
   cdto: {
@@ -445,7 +462,7 @@ const caseStudiesEn = {
     eyebrow: 'BEHANCE CASE / SBERBUSINESS',
     intro: 'A 3D promotional video for the SberBusiness Credit Card.',
     role: 'Creative lead · Rebuilt the project from scratch · Concept, sketches and color',
-    output: '3D promotional video · Campaign frames · 5K+ views and 320+ appreciations on Behance',
+    output: '3D promotional video · Campaign frames',
     blocks: [{ layout: "full", images: ["v-cc-g1.mp4"], caption: "Final film: the card in a world of soft green objects." }, { layout: "full", images: ["credit-card-process.webp"], caption: "The project came to me broken. Moodboard, storyboard, motion thumbnails, notes on the studio blockout, screen design and final colour." }, { layout: "third", images: ["v-cc-g2.mp4", "v-cc-g3.mp4", "v-cc-g4.mp4"], caption: "Motion details: grace period dial, terms on glass, cashback." }, { layout: "full", images: ["credit-card-board-2.webp"], caption: "Final frames." }],
     gallery: ['credit-card-process.webp', 'credit-card-board-2.webp'],
     link: 'https://www.behance.net/gallery/180911795/SberBusiness-Credit-Card',
@@ -459,7 +476,7 @@ const caseStudiesEn = {
     eyebrow: 'BEHANCE CASE / SBERBUSINESS',
     intro: 'A promotional video for SberTreasury.',
     role: 'Creative lead · Concept, sketches and color · Led the team',
-    output: 'Promotional video · Visual and motion direction · 7K+ views and 850 appreciations on Behance',
+    output: 'Promotional video · Visual and motion direction',
     blocks: [{ layout: "full", images: ["v-tr-s02-hd.mp4"], caption: "Final film, scene 02: data moving as light through glass." }, { layout: "full", images: ["treasury-process.webp"], caption: "How I led it: idea sketch, blockout and camera, product route, grey styleframes, the early purple look, glass tests and the final teal system." }, { layout: "half", images: ["v-tr-early.mp4", "v-tr-s07.mp4"], caption: "Before and after: the studio’s first look, and the glass test that set the direction." }, { layout: "third", images: ["v-tr-g1.mp4", "v-tr-g2.mp4", "v-tr-g3.mp4"], caption: "Final motion: the city of data, the interface scene and the logo reveal." }, { layout: "full", images: ["treasury-board-2.webp"], caption: "Final frames and the film’s world on the product page." }],
     gallery: ['treasury-process.webp', 'treasury-board-2.webp'],
     link: 'https://www.behance.net/gallery/197925245/SberTreasury-promotional-video',
@@ -473,7 +490,7 @@ const caseStudiesEn = {
     eyebrow: 'BEHANCE CASE / SBERBUSINESS',
     intro: 'A branded motion project for Sber Business Spasibo.',
     role: 'Brand-side art direction · Style references · Voice and music selection · Edit review',
-    output: 'Branded promotional video · Motion direction · 9.8K views and 1,000+ appreciations on Behance',
+    output: 'Branded promotional video · Motion direction',
     blocks: [{ layout: "full", images: ["v-sp-g1.mp4"], caption: "Final film: glass bonus coins." }, { layout: "full", images: ["spasibo-board-1.webp"], caption: "Style references with the studio and the final key frame: I steered the look from references to glass and teal light." }, { layout: "phones", images: ["v-sp-g2.mp4", "v-sp-g3.mp4"], caption: "Vertical cuts for social and app stories." }, { layout: "full", images: ["spasibo-board-2.webp"], caption: "Key frames from storyboard to final." }],
     gallery: ['spasibo-board-1.webp', 'spasibo-board-2.webp'],
     link: 'https://www.behance.net/gallery/199125553/Sber-Business-Spasibo',
@@ -544,7 +561,7 @@ const caseStudiesEn = {
     eyebrow: 'OWN PRODUCT / ANU',
     intro: 'A mobile-first guide that gets travelers through their first 24 hours in Korea, launched in English under my own brand, ANU.',
     role: 'Research · Content strategy · UX writing · Visual identity · Launch',
-    output: 'Launched product · 16K followers in 4 months · Interactive Figma guide · Clickable PDF · Notion version',
+    output: 'Launched product · Interactive Figma guide · Clickable PDF · Notion version',
     blocks: [{ layout: "full", images: ["anu-day1-final.webp"], caption: "The product page: a first-day route for travelers landing in Korea." }, { layout: "full", images: ["anu-day1.webp"], caption: "Inside the guide: step-by-step routes instead of articles." }, { layout: "full", images: ["anu-day1-design.webp"], caption: "Design system for the mobile-first guide." }],
     link: 'https://anukorea.gumroad.com/l/day1',
     gallery: ['anu-day1.webp', 'anu-day1-design.webp'],
@@ -710,6 +727,20 @@ const caseStudiesEn = {
 };
 
 const caseStudiesKo = {
+  handoff: {
+    eyebrow: '자체 프로젝트 / 독립 콘셉트',
+    intro: '‘AI 상담, 언제 사람에게 넘겨야 할까?’를 주제로 한 고객 상담 웨비나 캠페인 콘셉트입니다. 브랜드와 행사, 일정은 모두 가상입니다.',
+    role: '비주얼 콘셉트 · 카피 및 레이아웃 · 생성형 AI 이미지 활용',
+    output: '웨비나 랜딩페이지 · 모바일 신청 화면 · 디스플레이 배너 · 피드 광고',
+    blocks: [{ layout: 'full', images: ['handoff-landing.webp'], caption: '웨비나 랜딩페이지, 1440 × 720. 유리 질감의 말풍선 두 개로 상담이 넘어가는 순간을 표현했습니다. 보라색은 AI, 주황색은 상담사입니다.' }, { layout: 'half', images: ['handoff-mobile.webp', 'handoff-feed.webp'], caption: '모바일 신청 화면 390 × 700, 피드 광고 1080 × 1350. 질문을 먼저 읽고 바로 신청할 수 있게 했습니다.' }, { layout: 'full', images: ['handoff-display.webp'], caption: '디스플레이 배너, 1200 × 628. 같은 이미지에 더 짧은 헤드라인과 다른 크롭을 적용했습니다.' }],
+    details: [],
+    gallery: [],
+    story: [
+      ['01 / 아이디어', '대화가 넘어가는 순간.', 'AI가 고객을 상담사에게 넘기는 순간을, 모든 매체에서 통하는 하나의 이미지로 보여주고자 했습니다.'],
+      ['02 / 접근', '말풍선 두 개, 두 가지 질감.', '서로 다른 질감의 말풍선이 살짝 겹치는 장면으로 AI와 상담사를 표현하고, 모든 매체에 같은 장면을 사용했습니다.'],
+      ['03 / 결과', '한 가지 질문, 네 가지 화면.', '모바일은 질문이 먼저 보이고, 피드와 배너는 같은 소재를 다른 비율로 배치해 짧게 봐도 같은 캠페인으로 읽힙니다.']
+    ]
+  },
   architecture: {
     eyebrow: 'SBERPRO / DIGITAL WEB',
     intro: '모델링과 AI가 전략 기획을 어떻게 바꾸는지 다룬 SberPro 롱리드입니다.',
@@ -773,7 +804,7 @@ const caseStudiesKo = {
     eyebrow: "SBERPRO × SBERUNIVERSITY / 팟캐스트",
     intro: "SberPro와 SberUniversity의 리더십 팟캐스트를 위한 사이트와 비주얼 아이덴티티.",
     role: "키 비주얼 · 웹 디자인 · 텔레그램 카드",
-    output: "시즌 사이트 · 에피소드 페이지 · 3D 유리 키 비주얼 · 소셜 카드 · AKMR 2025 B2B 팟캐스트 부문 수상",
+    output: "시즌 사이트 · 에피소드 페이지 · 3D 유리 키 비주얼 · 소셜 카드",
     blocks: [{ layout: "full", images: ["web-zaimi-slot-board-1.webp"], caption: "첫 화면: 유리 마이크 키 비주얼." }, { layout: "full", images: ["web-zaimi-slot-board-2.webp"], caption: "페이지 구조: 에피소드 선택, 시즌 소개, 시즌 아카이브." }, { layout: "full", images: ["web-zaimi-slot-board-3.webp"], caption: "디테일: 키 비주얼, 3D 유리 시즌 숫자, 게스트 카드, 사진 콜라주." }],
     details: [],
     gallery: ['web-zaimi-slot-board-1.webp', 'web-zaimi-slot-board-2.webp', 'web-zaimi-slot-board-3.webp'],
@@ -841,7 +872,7 @@ const caseStudiesKo = {
     story: [
       ['01 / 과제', '콘퍼런스 전체를 한 페이지에.', '온라인 콘퍼런스의 등록, 생중계, 프로그램, 연사를 한 페이지에 담아야 했습니다.'],
       ['02 / 접근', '키 비주얼부터, 그다음 시스템.', '어둠을 가르는 빛의 선을 키 비주얼로 만들고, 생중계 플레이어와 주제 카드, 연사 카드까지 같은 언어로 확장했습니다.'],
-      ['03 / 결과', '공개된 행사 웹사이트.', '데스크톱·모바일 레이아웃, 플레이어 화면, 프로그램을 하나의 비주얼 언어로 완성했습니다. 생중계 시청자는 약 7,000명이었습니다.']
+      ['03 / 결과', '공개된 행사 웹사이트.', '데스크톱·모바일 레이아웃, 플레이어 화면, 프로그램을 하나의 비주얼 언어로 완성했습니다.']
     ]
   },
   cdto: {
@@ -962,7 +993,7 @@ const caseStudiesKo = {
     eyebrow: 'BEHANCE CASE / SBERBUSINESS',
     intro: 'SberBusiness 신용카드를 위한 3D 프로모션 영상입니다.',
     role: '크리에이티브 리드 · 프로젝트 전면 재구성 · 콘셉트·스케치·컬러',
-    output: '3D 프로모션 영상 · 캠페인 프레임 · Behance 조회수 5K+ · 좋아요 320+',
+    output: '3D 프로모션 영상 · 캠페인 프레임',
     blocks: [{ layout: "full", images: ["v-cc-g1.mp4"], caption: "최종 영상: 부드러운 그린 오브젝트 속 카드." }, { layout: "full", images: ["credit-card-process.webp"], caption: "기존 프로젝트의 방향을 전면 재설계했습니다. 무드보드, 스토리보드, 모션 썸네일, 블록아웃 피드백, 화면 디자인, 최종 컬러." }, { layout: "third", images: ["v-cc-g2.mp4", "v-cc-g3.mp4", "v-cc-g4.mp4"], caption: "모션 디테일: 유예 기간 다이얼, 유리 위 조건, 캐시백." }, { layout: "full", images: ["credit-card-board-2.webp"], caption: "최종 프레임." }],
     gallery: ['credit-card-process.webp', 'credit-card-board-2.webp'],
     link: 'https://www.behance.net/gallery/180911795/SberBusiness-Credit-Card',
@@ -976,7 +1007,7 @@ const caseStudiesKo = {
     eyebrow: 'BEHANCE CASE / SBERBUSINESS',
     intro: 'SberTreasury 서비스를 위한 프로모션 영상입니다.',
     role: '크리에이티브 리드 · 콘셉트·스케치·컬러 · 팀 리드',
-    output: '프로모션 영상 · 비주얼·모션 디렉션 · Behance 조회수 7K+ · 좋아요 850',
+    output: '프로모션 영상 · 비주얼·모션 디렉션',
     blocks: [{ layout: "full", images: ["v-tr-s02-hd.mp4"], caption: "최종 영상, 씬 02: 유리를 통과하는 빛으로 움직이는 데이터." }, { layout: "full", images: ["treasury-process.webp"], caption: "진행 과정: 아이디어 스케치, 블록아웃과 카메라, 제품 동선, 그레이 스타일프레임, 초기 보라 룩, 유리 테스트, 최종 청록 시스템." }, { layout: "half", images: ["v-tr-early.mp4", "v-tr-s07.mp4"], caption: "전과 후: 스튜디오의 첫 룩, 그리고 방향을 정한 유리 테스트." }, { layout: "third", images: ["v-tr-g1.mp4", "v-tr-g2.mp4", "v-tr-g3.mp4"], caption: "최종 모션: 데이터 도시, 인터페이스 씬, 로고 리빌." }, { layout: "full", images: ["treasury-board-2.webp"], caption: "최종 프레임과 제품 페이지 적용." }],
     gallery: ['treasury-process.webp', 'treasury-board-2.webp'],
     link: 'https://www.behance.net/gallery/197925245/SberTreasury-promotional-video',
@@ -990,7 +1021,7 @@ const caseStudiesKo = {
     eyebrow: 'BEHANCE CASE / SBERBUSINESS',
     intro: 'Sber Business Spasibo를 위한 브랜드 모션 프로젝트입니다.',
     role: '브랜드 측 아트 디렉션 · 스타일 레퍼런스 · 보이스·음악 선정 · 편집 검수',
-    output: '브랜드 프로모션 영상 · 모션 디렉션 · Behance 조회수 9.8K · 좋아요 1,000+',
+    output: '브랜드 프로모션 영상 · 모션 디렉션',
     blocks: [{ layout: "full", images: ["v-sp-g1.mp4"], caption: "최종 영상: 유리 보너스 코인." }, { layout: "full", images: ["spasibo-board-1.webp"], caption: "스튜디오와 함께 찾은 스타일 레퍼런스와 최종 키 프레임." }, { layout: "phones", images: ["v-sp-g2.mp4", "v-sp-g3.mp4"], caption: "소셜·앱 스토리용 세로 버전." }, { layout: "full", images: ["spasibo-board-2.webp"], caption: "스토리보드부터 최종까지의 키 프레임." }],
     gallery: ['spasibo-board-1.webp', 'spasibo-board-2.webp'],
     link: 'https://www.behance.net/gallery/199125553/Sber-Business-Spasibo',
@@ -1061,7 +1092,7 @@ const caseStudiesKo = {
     eyebrow: 'OWN PRODUCT / ANU',
     intro: '여행자가 한국에서의 첫 24시간을 헤매지 않도록 만든 모바일 퍼스트 가이드입니다. 제 브랜드 ANU로 영어권 여행자를 위해 출시했습니다.',
     role: '리서치 · 콘텐츠 전략 · UX 라이팅 · 비주얼 아이덴티티 · 출시',
-    output: '직접 출시한 제품 · 4개월 만에 팔로워 1.6만 명 · 인터랙티브 Figma 가이드 · 클릭형 PDF · Notion 버전',
+    output: '직접 출시한 제품 · 인터랙티브 Figma 가이드 · 클릭형 PDF · Notion 버전',
     blocks: [{ layout: "full", images: ["anu-day1-final.webp"], caption: "제품 페이지: 한국에 도착한 여행자를 위한 첫날 경로." }, { layout: "full", images: ["anu-day1.webp"], caption: "가이드 내부: 글 대신 단계별 경로." }, { layout: "full", images: ["anu-day1-design.webp"], caption: "모바일 퍼스트 가이드의 디자인 시스템." }],
     link: 'https://anukorea.gumroad.com/l/day1',
     gallery: ['anu-day1.webp', 'anu-day1-design.webp'],
@@ -1228,6 +1259,78 @@ const caseStudiesKo = {
 
 const caseStudies = document.documentElement.lang === 'ko' ? caseStudiesKo : caseStudiesEn;
 
+// Top of every open case: result / scale (only facts confirmed in the source material)
+const caseScale = document.documentElement.lang === 'ko' ? {
+  "cdto": "공개된 리서치 사이트(데스크톱·모바일). SberPro 웹페이지·랜딩 100개 이상, 고유 디자인 약 40개 중 하나입니다.",
+  "protech": "공개된 행사 사이트(데스크톱·모바일). 콘퍼런스 생중계 시청자는 약 7,000명이었습니다.",
+  "presentation": "전략, 리서치, 지표, 미디어 자료에 함께 쓰는 하나의 슬라이드 체계. 다크·라이트 버전.",
+  "genai": "공개된 B2B 랜딩페이지(데스크톱·모바일).",
+  "sustainability": "공개된 제품 사이트. 다섯 개 모듈을 하나의 시스템으로 구성.",
+  "special-covers": "sber.pro 스페셜 프로젝트 카탈로그 전체에 적용된 하나의 룩.",
+  "zaimi-slot": "팟캐스트가 AKMR 2025 B2B 팟캐스트 부문에서 수상했습니다.",
+  "editorial": "sber.pro에 공개된 스페셜 프로젝트 5종.",
+  "tsifra-sites": "공개된 시즌 사이트 2종.",
+  "succession": "공개된 롱리드(데스크톱·모바일).",
+  "video-system": "내부 팀 6명과 외부 제작사가 함께 쓰는 제작 기준.",
+  "telegram-guide": "여러 제작자가 운영하는 채널을 위한 하나의 가이드.",
+  "ai-photo-guide": "내부 팀과 외부 파트너가 함께 사용.",
+  "photo-guide": "에디터와 디자이너가 함께 쓰는 선택 기준.",
+  "forum": "약 6개월, 여러 도시. 무대·방송·온라인까지.",
+  "law-115": "하나의 비주얼 언어로 완성한 9편.",
+  "tsifra": "스튜디오 세트부터 웹사이트까지, 2개 시즌.",
+  "credit-card": "완성된 영상. Behance 조회수 5K+, 좋아요 320+.",
+  "treasury": "완성된 영상. Behance 조회수 7K+, 좋아요 850.",
+  "spasibo": "완성된 영상. Behance 조회수 9.8K, 좋아요 1,000+.",
+  "anu-day1": "판매 중인 자체 제품. 4개월 만에 팔로워 1.6만 명.",
+  "korea-ai-photo": "클라이언트 의뢰가 아닌 자체 콘셉트.",
+  "concept-product": "클라이언트 의뢰가 아닌 자체 콘셉트. 프레임 12장.",
+  "handoff": "클라이언트 의뢰가 아닌 독립 콘셉트. 네 가지 포맷, 하나의 캠페인."
+} : {
+  "cdto": "Live research site, desktop and mobile. One of 100+ SberPro pages and landings, about 40 of them original designs.",
+  "protech": "Live event site, desktop and mobile. The conference itself drew about 7,000 livestream viewers.",
+  "presentation": "One slide system reused for strategy, research, metrics and media decks, in dark and light versions.",
+  "genai": "Live B2B landing page, desktop and mobile.",
+  "sustainability": "Live product site: five modules in one system.",
+  "special-covers": "One look across the whole special-projects catalogue, live on sber.pro.",
+  "zaimi-slot": "The podcast won the AKMR 2025 award in the B2B podcasts category.",
+  "editorial": "Five special projects live on sber.pro.",
+  "tsifra-sites": "Two season sites, live.",
+  "succession": "Live long read, desktop and mobile.",
+  "video-system": "Shared standard for a six-person in-house team and external productions.",
+  "telegram-guide": "One guide for a channel made by many people.",
+  "ai-photo-guide": "Used by the in-house team and external partners.",
+  "photo-guide": "Shared criteria for editors and designers.",
+  "forum": "Several cities, on stage, on air and online, over about six months.",
+  "law-115": "Nine finished episodes in one visual language.",
+  "tsifra": "Two seasons, from the studio set to the website.",
+  "credit-card": "Finished film. 5K+ views and 320+ appreciations on Behance.",
+  "treasury": "Finished film. 7K+ views and 850 appreciations on Behance.",
+  "spasibo": "Finished film. 9.8K views and 1,000+ appreciations on Behance.",
+  "anu-day1": "My own product, on sale. 16K followers in 4 months.",
+  "korea-ai-photo": "Self-initiated concept, not client work.",
+  "concept-product": "Self-initiated concept, not client work. 12 frames.",
+  "handoff": "Independent concept, not client work. Four formats, one campaign."
+};
+// Task line for cases whose story does not start with the brief
+const caseTask = document.documentElement.lang === 'ko' ? {
+  "credit-card": "SberBusiness 신용카드를 위한 3D 프로모션 영상. 기존 프로젝트를 처음부터 다시 만들어야 했습니다.",
+  "treasury": "복잡한 금융 서비스를 설명하는 프로모션 영상.",
+  "spasibo": "브랜드 스타일을 지키는 SberBusiness Spasibo 프로모션 영상.",
+  "tsifra": "대기업의 기술 활용을 다루는 2개 시즌 영상 시리즈. 스튜디오부터 웹까지 하나의 룩이 필요했습니다.",
+  "korea-ai-photo": "한국 시장을 위한 AI 비즈니스 사진을 실제 촬영처럼 디렉팅하기.",
+  "concept-product": "프레임마다 하나의 캠페인 메시지에서 출발하는 제품 이미지 만들기."
+} : {
+  "credit-card": "A 3D promo film for the SberBusiness credit card. The project had to be rebuilt from scratch.",
+  "treasury": "A promo film that explains a complex financial service.",
+  "spasibo": "A promo film for SberBusiness Spasibo that stays true to the brand style.",
+  "tsifra": "A two-season video series on technology in big business, with one look from the studio to the web.",
+  "korea-ai-photo": "Direct AI business photography for the Korean market with the same care as a real shoot.",
+  "concept-product": "Show product imagery where every frame starts from one campaign idea."
+};
+
+const behindCase = [document.querySelector('.stage'), document.querySelector('.categories__feed'), document.querySelector('.project-index'), document.querySelector('.about')].filter(Boolean);
+function setBehindInert(on) { behindCase.forEach((node) => node.toggleAttribute('inert', on)); }
+
 function openProjectCase(card) {
   setTimeout(() => { try { if (card.dataset.case) history.replaceState(null, '', '#' + card.dataset.case); } catch (e) {} }, 0);
   if (!casePanel || !categoriesSection) return;
@@ -1247,6 +1350,17 @@ function openProjectCase(card) {
   casePanelIntro.textContent = data.intro;
   casePanelRole.textContent = data.role;
   casePanelOutput.textContent = data.output;
+  const ownTask = caseTask[card.dataset.case];
+  if (casePanelTask) casePanelTask.textContent = ownTask || data.story[0][2];
+  if (casePanelScale) {
+    casePanelScale.textContent = caseScale[card.dataset.case] || data.story[2][1];
+  }
+  // the brief already stands at the top as the task, so it is not repeated below
+  casePanelStory[0].hidden = !ownTask;
+  casePanelStory[0].parentElement.classList.toggle('is-two', !ownTask);
+  caseMailLinks.forEach((link) => {
+    link.href = 'mailto:kyzia0002@gmail.com?subject=' + encodeURIComponent(link.dataset.subject + ': ' + title);
+  });
   const cardVideo = card.querySelector('video');
   casePanelVisual?.querySelector('video')?.remove();
   const ownWorkOnly = !!(data.blocks && data.blocks.length);
@@ -1266,7 +1380,7 @@ function openProjectCase(card) {
   }
   data.story.forEach((part, index) => {
     const section = casePanelStory[index];
-    section.querySelector('span').textContent = part[0];
+    section.querySelector('span').textContent = caseTask[card.dataset.case] ? part[0] : part[0].replace(/^0\d/, '0' + index);
     section.querySelector('h3').textContent = part[1];
     section.querySelector('p').textContent = part[2];
   });
@@ -1372,6 +1486,7 @@ function openProjectCase(card) {
   casePanel.classList.add('is-open');
   casePanel.setAttribute('aria-hidden', 'false');
   casePanel.removeAttribute('inert');
+  setBehindInert(true);
   casePanelScroll.scrollTop = 0;
   if (card.dataset.block) {
     const target = casePanel.querySelectorAll('.case-block')[Number(card.dataset.block)];
@@ -1389,6 +1504,7 @@ function closeProjectCase({ restoreFocus = true } = {}) {
   casePanel.classList.remove('is-open');
   casePanel.setAttribute('aria-hidden', 'true');
   casePanel.setAttribute('inert', '');
+  setBehindInert(false);
   projectCards.forEach((card) => {
     card.classList.remove('is-selected');
     card.setAttribute('aria-expanded', 'false');
@@ -1413,7 +1529,8 @@ casePanelClose?.addEventListener('click', () => closeProjectCase());
 document.addEventListener('click', (event) => {
   if (!casePanel?.classList.contains('is-open')) return;
   if (event.target.closest('.project-card[data-case]')) return;
-  if (event.target.closest('a[href], button')) return;
+  if (event.target.closest('a[href], button, .case-panel__contact, .case-panel__meta')) return;
+  if (String(window.getSelection?.() || '').length) return;
   closeProjectCase({ restoreFocus: false });
 });
 document.addEventListener('keydown', (event) => {
@@ -1872,6 +1989,7 @@ if ('IntersectionObserver' in window && cardVideos.length && !reduceMotion) {
   rail.append(head);
   const items = [];
   categoryPanels.forEach((panel) => {
+    if (panel.id === 'category-key') return;
     const cards = [...panel.querySelectorAll('.project-card[data-case]')];
     if (!cards.length) return;
     const group = document.createElement('div');
@@ -1909,7 +2027,7 @@ if ('IntersectionObserver' in window && cardVideos.length && !reduceMotion) {
   document.body.append(rail);
   document.addEventListener('case:open', (event) => {
     items.forEach(({ card, button }) => {
-      const on = card === event.detail;
+      const on = card.dataset.case === event.detail.dataset.case;
       button.classList.toggle('is-current', on);
       if (on) button.scrollIntoView({ block: 'nearest' });
     });
